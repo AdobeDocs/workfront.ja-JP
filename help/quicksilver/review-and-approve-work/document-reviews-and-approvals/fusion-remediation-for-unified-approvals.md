@@ -54,7 +54,7 @@ Fusion migration assessment skillは、Adobe Workfront Fusion MCP サーバー�
 AI エージェント型プラットフォームにスキルを1回インストールしてから、新しい会話を開始して使用します。
 
 * **クロード**: カスタマイズ/スキルでスキルファイルをアップロードします。 詳しくは、Claude ドキュメントの「[Claudeでスキルを使用する](https://support.claude.com/en/articles/12512180-use-skills)」を参照してください。
-* **ChatGPT**: プラグイン/スキルでスキルをアップロードします。 詳しくは、ChatGPT ドキュメントの[ChatGPTのスキル ](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)を参照してください。
+* **ChatGPT**: プラグイン/スキルでスキルをアップロードします。 詳しくは、ChatGPT ドキュメントの[ChatGPTのスキル &#x200B;](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)を参照してください。
 * **Copilot**: Copilot エージェントまたはワークスペースにスキルを追加します。 詳しくは、次の記事を参照してください。
   * [既存のスキルを担当者に追加する](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/skills-add-existing) （Microsoft Copilot Studio ドキュメント）
   * [GitHub Copilot ドキュメントのGitHub Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills)のエージェントスキルの追加
