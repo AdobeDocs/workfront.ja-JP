@@ -30,7 +30,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
 workflow-type: tm+mt
 source-wordcount: '1394'
 ht-degree: 33%
@@ -81,7 +81,7 @@ Adobe Workfront計画領域でレコードタイプを選択すると、その�
 この記事では、レコードビューに関する次の情報について説明します。
 
 * [ビューの作成と編集](#create-or-edit-record-views)
-* [&#x200B; ビューでリアルタイム プレゼンス指標を有効にする](#enable-the-real-time-presence-indicator-in-a-view)
+* [ ビューでリアルタイム プレゼンス指標を有効にする](#enable-the-real-time-presence-indicator-in-a-view)
   <!--* [Add a view as a favorite](#add-a-view-as-a-favorite) - not possible yet-->
 
 Workfront Planning レコード ビューの管理の詳細については、次の記事も参照してください。
@@ -140,7 +140,7 @@ Workfront Planning レコード ビューの管理の詳細については、次
 </tbody> 
 </table>
 
-Workfrontのアクセス要件について詳しくは、[Workfront ドキュメント &#x200B;](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md)のアクセス要件を参照してください。
+Workfrontのアクセス要件について詳しくは、[Workfront ドキュメント ](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md)のアクセス要件を参照してください。
 
 +++
 
@@ -234,6 +234,23 @@ Old:
   >
   >一部のビュー要素は、すべてのビューで使用できるわけではありません。
 
+<!--    
+<div class="preview">
+
+* Record views are organized in the following sections, by default: 
+
+    * **My views**: Views you created. 
+    * **Shared views**: Views shared with you by others. 
+    * **System views**: Views created by the system. System views are available only for list views. 
+
+    You cannot rename of modify default view sections. 
+
+* You can create custom sections for your views and move your views or the views shared with you to the custom sections. You cannot move system views to a custom view. 
+
+</div>
+-->
+
+<!--above - check for casing, right now it shows capital "V" for these sections-->
 
 ## レコードビューの類似点と相違点
 
@@ -276,7 +293,7 @@ Old:
 * タイムライン
 * カレンダー
 
-リスト ビューについて詳しくは、[&#x200B; リスト ビューの管理](/help/quicksilver/planning/views/manage-the-list-view.md)を参照してください。
+リスト ビューについて詳しくは、[ リスト ビューの管理](/help/quicksilver/planning/views/manage-the-list-view.md)を参照してください。
 
 {{step1-to-planning}}
 
@@ -291,7 +308,7 @@ Old:
 
    デフォルトでは、選択したタイプのすべてのレコードがテーブルビューに表示されます。
 
-1. 現在のビュー名の横にあるドロップダウンアイコン ![&#x200B; ドロップダウンアイコン &#x200B;](assets/drop-down-icon.png)をクリックし、**+新しいビュー**&#x200B;をクリックします。
+1. 現在のビュー名の横にあるドロップダウンアイコン ![ ドロップダウンアイコン ](assets/drop-down-icon.png)をクリックし、**+新しいビュー**&#x200B;をクリックします。
 
 1. 次のタイプのビューから選択します。
 
@@ -299,7 +316,9 @@ Old:
    * タイムライン
    * カレンダー
 
-1. 表示タイプを選択し、**作成**&#x200B;をクリックします。 ドロップダウンメニューに新しいビューが追加されます。
+1. 表示タイプを選択し、**作成**&#x200B;をクリックします。 新しいビューがドロップダウンメニュー<!--<span class="preview">in the **My views** section</span>-->に追加されます。
+
+   <!--<span class="preview">Shared views are listed under the **Shared views** section. </span>-->
 
    >[!TIP]
    >
@@ -310,8 +329,19 @@ Old:
    >それ以外の場合は、「タイムライン」および「カレンダー」オプションは淡色表示になります。
    >  
 
-   ![&#x200B; ビューボックスを作成](assets/create-view-box.png)
+   ![ ビューボックスを作成](assets/create-view-box.png)
 
+   <!--
+    1. <span class="preview">(Optional) From a view you created or that is shared with you, hover over the name of the view, then click the **More** menu ![More menu](assets/more-menu.png) > **Move to section** > choose a section to move the view to another section</span>
+        <span class="preview">Or</span>
+        <span class="preview">Click **New section** to create a section.</span>
+        <span class="preview">The **New section** box opens.</span>
+    1. <span class="preview">(Conditional) In the **New section** box, add a name for the section, then click **Create**.</span>
+        <span class="preview">![New section box for views](assets/new-section-box-with-create-button.png)</span>
+        <span class="preview">The view you selected is placed under the new section. You can move views between sections any time.</span>
+        <span class="preview">Sections you create are visible only to you. Other users can create their own sections.</span>
+    1. <span class="preview">(Optional) Hover over the name of a section, click the **More** menu ![More menu](assets/more-menu.png), then click **Rename** to rename a section.</span>
+    -->
 1. （オプション）既存のビューを編集するには、現在のビュー名の右側にあるドロップダウンメニューをクリックし、**検索** フィールドにビュー名を入力して、キーボードのEnter キーを押します。
 
    >[!TIP]
@@ -321,7 +351,7 @@ Old:
    >* Windowsの場合はCTRL+K
    >* Macの⌘+K
    >
-   >![&#x200B; グローバル検索ボックス &#x200B;](assets/global-search-box.png)
+   >![ グローバル検索ボックス ](assets/global-search-box.png)
 
 1. （オプション）ビューのドロップダウンメニューから、ビューを環境設定の順にドラッグ&amp;ドロップします。
 
@@ -359,7 +389,7 @@ Old:
 
    ビュー名をダブルクリックし、新しい名前を入力していきます。<!--ensure there is not another saving step here?!-->
 
-1. （オプション）「**フルスクリーン**」アイコン ![&#x200B; フルスクリーンアイコン &#x200B;](assets/open-full-screen-icon.png)をクリックしてフルスクリーンで任意のビューを開き、**フルスクリーンを終了** アイコン ![&#x200B; フルスクリーンアイコンを終了](assets/exit-full-screen-icon.png)またはキーボードのEscapeをクリックしてフルスクリーンを終了します。
+1. （オプション）「**フルスクリーン**」アイコン ![ フルスクリーンアイコン ](assets/open-full-screen-icon.png)をクリックしてフルスクリーンで任意のビューを開き、**フルスクリーンを終了** アイコン ![ フルスクリーンアイコンを終了](assets/exit-full-screen-icon.png)またはキーボードのEscapeをクリックしてフルスクリーンを終了します。
 
 1. （オプション）特定のタイプのビューを管理するには、次の記事を参照してください。
 

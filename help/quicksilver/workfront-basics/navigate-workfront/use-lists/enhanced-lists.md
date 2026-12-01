@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 311e830b96b3b2529301f1b8350037928512d411
+source-git-commit: d8cb4b6666f9b113ebe1b085e0045fd1090f6b8d
 workflow-type: tm+mt
-source-wordcount: '3609'
+source-wordcount: '3716'
 ht-degree: 2%
 ---
 # 拡張リストの使用
@@ -100,8 +100,18 @@ ht-degree: 2%
 | Adobe クラウドストレージのドキュメント | プロジェクト、タスク、イシュー、ポートフォリオ、プログラム、テンプレート、テンプレートタスク/ドキュメント |
 | シナリオプラン <!--and initiatives-->のリスト | メインメニュー/シナリオ |
 | 目標と進捗状況インジケーターのリスト | <ul><li>メインメニュー/目標</li><li>メインメニュー/目標/進行状況インジケーター</li></ul> |
-
-
+<!--
+| <span class="preview">List of iterations</span> | <span class="preview">Team > Iterations</span> |
+| <span class="preview">List of risks on a project</span> | <span class="preview">Project > Risks</span> |
+| <span class="preview">List of schedules</span> | <span class="preview">Setup > Schedules</span> |
+| <span class="preview">List of group schedules</span> | <span class="preview">Setup > Groups > Group > Schedules</span> |
+| <span class="preview">List of access levels</span> | <span class="preview">Setup > Access Levels</span> |
+| <span class="preview">List of Email Templates</span> | <span class="preview">Setup > Email > Notifications > Email Templates</span> |
+| <span class="preview">List of Reminder Notifications</span> | <span class="preview">Setup > Email > Notifications > Reminder Notifications</span> |
+| <span class="preview">List of Expense Types</span> | <span class="preview">Setup > Expense Types</span> |
+| <span class="preview">List of Billing records for a project</span> | <span class="preview">Project > Billing records</span> |
+| <span class="preview">List of Milestone Paths</span> | <span class="preview">Setup > Processes > Milestone Paths</span> |
+-->
 <!--
 | List of expense types | Setup > Expense Types |
 | List of rate cards | Setup > Rate Cards |
@@ -122,9 +132,13 @@ Last, under Scenario Planner
 
 ## 拡張リストへの項目の追加
 
+>[!NOTE]
+>
+>すべての強化リストに、この節で説明する要素がすべて含まれているわけではありません。
+
 表示している強化リストに応じて、次のいずれかの操作を行います。
 
-1. リストの右上にある青いボタンをクリックします。 このオプションを選択すると、情報を入力できるダイアログが開きます。 データはテーブルの新しい行として保存されます。
+1. リストの右上にある「**新規**」または「**追加**」の青いボタンをクリックします。 このオプションを選択すると、情報を入力できるダイアログが開きます。 データはテーブルの新しい行として保存されます。
 
    または
 
@@ -193,9 +207,9 @@ Last, under Scenario Planner
 
    選択した項目に使用できるアクションがない場合、アクションバーに「使用できるアクションはありません」と表示されます。
 
-   ![&#x200B; アクションバーの例](assets/glist-action-bar-statuses.png)
+   ![ アクションバーの例](assets/glist-action-bar-statuses.png)
 
-1. リスト項目のプライマリフィールドにカーソルを合わせ、**詳細** メニュー![詳細メニューアイコン &#x200B;](assets/more-icon.png)をクリックすると、追加のアクションが表示されます。 行動によっては、そのリストに固有のものもあります。
+1. リスト項目のプライマリフィールドにカーソルを合わせ、**詳細** メニュー![詳細メニューアイコン ](assets/more-icon.png)をクリックすると、追加のアクションが表示されます。 行動によっては、そのリストに固有のものもあります。
 
    >[!TIP]
    >
@@ -215,7 +229,7 @@ Last, under Scenario Planner
 
    検索ボックスで列を検索できます。
 
-1. 列を並べ替えるには、**ドラッグ** アイコン ![&#x200B; ドラッグ アイコン &#x200B;](assets/drag-icon.png)をクリックし、列を目的の場所に移動します。 列を移動すると、リストが自動的に変更されます。
+1. 列を並べ替えるには、**ドラッグ** アイコン ![ ドラッグ アイコン ](assets/drag-icon.png)をクリックし、列を目的の場所に移動します。 列を移動すると、リストが自動的に変更されます。
 
    >[!NOTE]
    >
@@ -257,7 +271,7 @@ Last, under Scenario Planner
 
    <!-- Add info about Properties and KPIs when something gets released with those options -->
 
-1. （オプション）列を並べ替えるには、**Selected** セクションの列名にカーソルを合わせ、**ドラッグ** アイコン ![&#x200B; ドラッグ アイコン &#x200B;](assets/drag-icon.png)をクリックします。 列を垂直方向に移動して、列を順番に配置します。
+1. （オプション）列を並べ替えるには、**Selected** セクションの列名にカーソルを合わせ、**ドラッグ** アイコン ![ ドラッグ アイコン ](assets/drag-icon.png)をクリックします。 列を垂直方向に移動して、列を順番に配置します。
 1. 「**保存**」をクリックします。
 
    ![列マネージャー](assets/glist-column-manager.png)
@@ -291,7 +305,7 @@ Last, under Scenario Planner
 
 ビューの行の高さを変更するには：
 
-1. 拡張リストの&#x200B;**行の高さ** アイコン ![行の高さアイコン &#x200B;](assets/row-height-icon.png)をクリックします。
+1. 拡張リストの&#x200B;**行の高さ** アイコン ![行の高さアイコン ](assets/row-height-icon.png)をクリックします。
 
    これにより、行の垂直方向の長さが更新されます。 次のオプションから選択します。
    * 低い
@@ -332,9 +346,9 @@ Last, under Scenario Planner
    「**新しいビュー**」をクリックして、ビューを作成します。
 
 1. （条件付き）新しいビューを追加するには、ビューの名前を入力し、**作成**&#x200B;をクリックします。
-1. （オプション）列を非表示、表示、または並べ替えます。 詳細については、[拡張リストの列のカスタマイズ &#x200B;](#customize-columns-in-an-enhanced-list)を参照してください。
-1. （オプション）リストをフィルタリングします。 詳細については、[拡張リスト内のアイテムのフィルタリング &#x200B;](#filter-items-in-an-enhanced-list)を参照してください。
-1. （オプション）リスト内の項目をグループ化します。 詳細については、[拡張リスト内のアイテムのグループ化](#group-items-in-an-enhanced-list)を参照してください。
+1. （オプション）列を非表示、表示、または並べ替えます。 詳細については、[拡張リストの列のカスタマイズ ](#customize-columns-in-an-enhanced-list)を参照してください。
+1. （オプション）リストをフィルタリングします。 詳細については、[拡張リスト内のアイテムのフィルタリング ](#filter-items-in-an-enhanced-list)を参照してください。
+1. （オプション）リスト内の項目をグループ化します。 詳しくは、この記事の「[拡張リスト内のアイテムをグループ化](#group-items-in-an-enhanced-list)」の節を参照してください。
 
    ビューの変更は自動的に保存されます。 このビューを次回に適用しても、列とフィルターの設定は設定した方法のまま維持されます。
 
@@ -344,13 +358,15 @@ Last, under Scenario Planner
 >
 >すべての強化リストに、この節で説明する要素がすべて含まれているわけではありません。
 
-**ビュー** ドロップダウンには、次の3つのカテゴリのビューが表示されます。
+**ビュー** ドロップダウンでは、次の3つのセクションにビューが整理されています。
 
 * **システム ビュー**: システム管理者が割り当てたビュー。 システムビューは共有できません。
 * **共有ビュー**：他のユーザーが共有したビュー。
 * **マイ ビュー**：作成したビューで、他のユーザーと共有できるビュー。 ビューは、他のユーザー、チーム、グループと共有できます。
 
 ビューを共有すると、すべてのビュー要素（列、フィルター、グループ化）が含まれます。
+
+また、カスタムセクションを作成することもできます。 詳しくは、この記事の「[ ビューのカスタムセクションの作成](#create-custom-sections-for-views)」セクションを参照してください。
 
 ビューを共有するには：
 
@@ -379,7 +395,7 @@ Last, under Scenario Planner
 
 編集する権限がないビューが共有されている場合は、ビューをコピーして新しい名前で保存できます。 ビューをコピーする前に、まずビューを変更する必要があります。
 
-1. 表示ドロップダウンで、設定を変更し、コピーする&#x200B;**共有ビュー**&#x200B;のビューにカーソルを合わせ、**詳細** メニュー![詳細メニュー](assets/more-icon.png)をクリックし、**環境設定を使用してコピー** <!--<span class="preview">or **Copy with my changes**</span>-->をクリックします。
+1. 表示ドロップダウンで、の設定を変更し、コピーする&#x200B;**共有ビュー**&#x200B;のビューにカーソルを合わせ、**詳細** メニュー![詳細メニュー](assets/more-icon.png)をクリックし、**環境設定を使用してコピー**&#x200B;をクリックします。
 
    新しいビューが自動的に作成されます。 コピーされたビューの名前は次のパターンに従います。`Original view name (copy)` ビューの&#x200B;**マイビュー** セクションに表示されます。
 
@@ -387,7 +403,78 @@ Last, under Scenario Planner
 
    >[!NOTE]
    >
-   >**環境設定を使用したコピー** <!--<span class="preview">or **Copy with my changes**</span>--> オプションは、共有されたビューに変更を加えた場合にのみ使用できます。
+   >**環境設定を使用してコピー** オプションは、共有されたビューに変更を加えた場合にのみ使用できます。
+
+<!--
+At release, replace "Copy a view" section above with this:
+
+### Copy a view
+
+Depending on which environment you use to copy a view, do one of the following actions, described in the next two sections. 
+
+#### Copy a view in the Production environment
+
+>[!NOTE]
+>
+>Not all enhanced lists have all the elements described in this section.
+
+When a view is shared with you to which you do not have permission to edit, you can copy the view and save it with a new name. You must first make changes to the view before you can copy it.
+
+1. In the Views dropdown, hover over the view in **Shared Views** that you modified the settings of and want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with preferences**.
+
+   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
+   
+   You are the owner of this view, and you can rename, edit, share, or delete it. If the owner of the original view removes your shared access to that view, you still have access to the view that you created by copying the shared original.
+
+   >[!NOTE]
+   >
+   >The **Copy with preferences** option is only available when you have made changes to a view that was shared with you.
+
+<div class="preview">
+
+#### Copy a view in the Preview environment
+
+>[!NOTE]
+>
+>Not all enhanced lists have all the elements described in this section.
+
+There are two ways to copy a view:
+
+* Copy a view with its original settings. This copy option is available for views that you manage, in the **My Views** section, as well as views that you do not have permission to edit, such as system views and views that were shared with you.
+
+   This option removes any settings that you changed in the view and copies the original settings.
+
+* Copy a view that you have modified. This copy option is available for views that you do not have permission to edit, such as system views and views that were shared with you.
+
+   This option copies all modifications that you have made to the view settings.
+
+To copy a view with its original settings:
+
+1. In the Views dropdown, hover over the view in **System Views**, **Shared Views**, or **My Views** that you want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy**.
+
+   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
+   
+   You are the owner of this view, and you can rename, edit, share, or delete it. If the original view was shared with you and its owner removes your shared access to that view, you still have access to the view that you created by copying the original.
+
+   >[!NOTE]
+   >
+   >The **Copy** option is available on all views.
+
+To copy a view with your modifications:
+
+1. In the Views dropdown, hover over the view in **System Views** or **Shared Views** that you modified the settings of and want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with my changes**.
+
+   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
+   
+   You are the owner of this view, and you can rename, edit, share, or delete it. If the owner of the original view removes your shared access to that view, you still have access to the view that you created by copying the original.
+
+   >[!NOTE]
+   >
+   >The **Copy with my changes** option is only available when you have made changes to a system view or a view that was shared with you.
+
+</div>
+
+-->
 
 ### ビューのリセット
 
@@ -405,7 +492,7 @@ Last, under Scenario Planner
    >
    >**既定にリセット** オプションは、共有されたビューに変更を加えた場合にのみ使用できます。
 
-   ![&#x200B; ビューオプションのコピーとリセット &#x200B;](assets/glist-copy-view-shared-with-you.png)
+   ![ ビューオプションのコピーとリセット ](assets/glist-copy-view-shared-with-you.png)
 
 ### ビューでの条件付き書式の適用
 
@@ -415,7 +502,7 @@ Last, under Scenario Planner
 
 条件付き書式設定を使用すると、共通の基準に基づいてビュー内の重要な情報を強調表示できます。
 
-1. **セルの書式設定** アイコン ![&#x200B; セルの書式設定アイコン &#x200B;](assets/format-cells-icon.png)をクリックします。 **形式** ボックスが開きます。
+1. **セルの書式設定** アイコン ![ セルの書式設定アイコン ](assets/format-cells-icon.png)をクリックします。 **形式** ボックスが開きます。
 
 1. 「**条件を追加**」をクリックします。
 1. **If**&#x200B;行で、フィールドを選択し、フィールド値を選択して修飾子を追加します。 選択したフィールドタイプによって修飾子が変更されます。
@@ -438,8 +525,8 @@ Last, under Scenario Planner
 
 1. 条件間の&#x200B;**または** コネクタをクリックして&#x200B;**および**&#x200B;に変更し、複数の条件を同時に満たす必要があることを示します。 **または**&#x200B;が既定のコネクタです。
 1. **形式**&#x200B;行で、書式設定する列を示すフィールドを選択します。
-1. （オプション）選択したフィールドの横にある&#x200B;**カラーサークル** アイコン ![&#x200B; カラーフォーマットアイコン &#x200B;](assets/color-format-icon.png)をクリックして展開し、**セルの塗りつぶし**&#x200B;領域で別の色を選択して、セルの背景の色を変更するか、**テキストの色**&#x200B;領域から色を選択して、セルのテキストの色を変更します。
-1. **テキスト形式** アイコン ![&#x200B; テキスト形式アイコン &#x200B;](assets/text-format-icon.png)をクリックし、次のオプションから選択してセル内のテキストを書式設定します。
+1. （オプション）選択したフィールドの横にある&#x200B;**カラーサークル** アイコン ![ カラーフォーマットアイコン ](assets/color-format-icon.png)をクリックして展開し、**セルの塗りつぶし**&#x200B;領域で別の色を選択して、セルの背景の色を変更するか、**テキストの色**&#x200B;領域から色を選択して、セルのテキストの色を変更します。
+1. **テキスト形式** アイコン ![ テキスト形式アイコン ](assets/text-format-icon.png)をクリックし、次のオプションから選択してセル内のテキストを書式設定します。
    * 太字
    * 斜体
 
@@ -513,7 +600,7 @@ Last, under Scenario Planner
 
    フィルターがリストに適用されると、**フィルター** ボタンにインジケーターが表示されます。
 
-   ![&#x200B; フィルターが適用されたインジケーター](assets/glist-filter-applied-indicator.png)
+   ![ フィルターが適用されたインジケーター](assets/glist-filter-applied-indicator.png)
 
 ### 拡張リスト内のグループ項目
 
@@ -528,7 +615,7 @@ Workfrontでは、事前に定義されたグループ化の数が限られて�
 1. リストの上にある「**グループ化**」をクリックします。
 1. グループ化を選択してリストを整理します。
 
-   ![&#x200B; グループ化を選択](assets/glist-grouping-choose-a-group-by.png)
+   ![ グループ化を選択](assets/glist-grouping-choose-a-group-by.png)
 
 1. 「**すべてを折りたたむ**」をクリックすると、すべてのグループが折りたたまれたリストが表示されます。 既定のオプションは、すべてのグループが展開されたリストを表示することです。<!--Delete this line at January release-->
 1. グループ化を適用すると、「グループ化」オプションをもう一度開いて、すべてのグループ化を一度に折りたたんだり展開したり、グループ化を変更して別のフィールドでグループ化したり、すべてのグループ化をクリアしたりできます。
@@ -563,13 +650,13 @@ Workfrontでは、事前に定義されたグループ化の数が限られて�
 
 1. （オプション）グループ化で作業を並べ替えるには、**グループ化**&#x200B;をクリックし、適用されたグループ化の行に移動し、並べ替えドロップダウンをクリックして、昇順または降順を選択します。
 
-   ![&#x200B; グループ化で並べ替え](assets/sort-in-groups.png)
+   ![ グループ化で並べ替え](assets/sort-in-groups.png)
 
    >[!TIP]
    >
    >並べ替え順序は、並べ替えるフィールドの種類によって異なります。
 
-### 強化リストでの検索
+## 強化リストでの検索
 
 >[!NOTE]
 >
@@ -586,5 +673,50 @@ Workfrontでは、事前に定義されたグループ化の数が限られて�
    >[!NOTE]
    >
    >検索では、すべてのリスト項目のすべての列が表示されます。 リストが長い場合、検索には、スクロールして表示する必要がある項目が含まれます。 リストがフィルタリングされると、検索では現在表示されている内容のみが表示されます。
+
+## 拡張リストの書き出し
+
+>[!NOTE]
+>
+>すべての強化リストに、この節で説明する要素がすべて含まれているわけではありません。
+
+拡張リストの情報の一部を.CSVまたはExcel ファイルに書き出すことができます。
+
+1. 拡張リストから、ページの右上隅にある「**書き出し**」をクリックします。
+1. 次のいずれかのオプションを選択します。
+
+   * CSV
+   * XLSX
+1. ファイルを保存する場所を参照してから保存します。
+
+<!--
+
+<div class="preview">
+
+## Create custom sections for views
+
+>[!NOTE]
+>
+>Not all enhanced lists have all the elements described in this section.
+
+In addition to the default sections that list views are organized by, you can add custom sections.
+
+1. (Optional) From a view you created or that is shared with you, hover over the name of the view, then click the **More** menu ![More menu](assets/more-icon.png) > **Move to section** > choose a section to move the view to another section
+
+   Or
+
+   Click **New section** to create a section.
+
+   The **New section** box opens.
+1. (Conditional) In the **New section** box, add a name for the section, then click **Create**.
+
+
+   The view you selected is placed under the new section. You can move views between sections any time.
+   Sections you create are visible only to you. Other users can create their own sections.
+
+1. (Optional) Hover over the name of a section, click the **More** menu ![More menu](assets/more-icon.png), then click **Rename** to rename a section.
+
+</div>
+-->
 
 

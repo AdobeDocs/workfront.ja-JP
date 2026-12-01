@@ -30,7 +30,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
 workflow-type: tm+mt
 source-wordcount: '2016'
 ht-degree: 14%
@@ -109,7 +109,7 @@ This article describes how you can share a view with others. For information abo
 </tbody> 
 </table>
 
-Workfrontのアクセス要件について詳しくは、[Workfront ドキュメント &#x200B;](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md)のアクセス要件を参照してください。
+Workfrontのアクセス要件について詳しくは、[Workfront ドキュメント ](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md)のアクセス要件を参照してください。
 
 +++
 
@@ -220,11 +220,11 @@ Old:
 
    * ビューのタブをクリックし、ドロップダウンメニューのビューにカーソルを合わせ、**詳細** メニュー![詳細メニュー](assets/more-menu.png)をクリックしてから、**共有**&#x200B;をクリックします。
 
-     ![&#x200B; ビューの詳細メニュー](assets/more-menu-for-views-expanded-with-share-option.png)
+     ![ ビューの詳細メニュー](assets/more-menu-for-views-expanded-with-share-option.png)
 
    * 画面の右上隅にある「**共有**」をクリックしてから、**現在のビューを共有**&#x200B;します。
 
-     ![&#x200B; レコードタイプとビュー共有オプションを含む共有ボタン &#x200B;](assets/share-button-with-record-type-and-view-sharing-options.png)
+     ![ レコードタイプとビュー共有オプションを含む共有ボタン ](assets/share-button-with-record-type-and-view-sharing-options.png)
 
    **共有ビュー** ボックスが開き、**内部共有** タブがデフォルトで選択されている必要があります。
 
@@ -242,11 +242,11 @@ Old:
 
 1. **このビューへのアクセス権を付与** フィールドで、ユーザー、グループ、チーム、会社、または担当業務の名前を入力し始め、リストに表示されたらクリックします。
 
-   ![&#x200B; グループとのビューの共有](assets/sharing-a-view-ui-with-groups.png)
+   ![ グループとのビューの共有](assets/sharing-a-view-ui-with-groups.png)
 
 1. （オプション）グループ、チーム、役割、または会社と共有する場合は、エンティティの名前にカーソルを合わせ、右向きの矢印をクリックして、権限を受け取っているユーザーのリストを展開します。
 
-   ![&#x200B; チームとビューを共有](assets/share-view-with-team-expanding-arrow-highlighted.png)
+   ![ チームとビューを共有](assets/share-view-with-team-expanding-arrow-highlighted.png)
 
 1. ドロップダウンメニューから次の権限レベルの 1 つを選択します。
    * 表示
@@ -258,7 +258,7 @@ Old:
 
 1. 「**保存**」をクリックします。
 
-   ビューを共有したユーザーは、そのビューに対する権限を持つことに関するアプリ内およびメール通知を受け取ります。
+   ビューを共有したユーザーは、そのビューに対する権限を持つことに関するアプリ内およびメール通知を受け取ります。<!--<span class="preview">Shared views display in users' **Shared views** section. </span>-->
 
 1. コピーしたリンクを他のユーザーと共有します。 リンクを受け取ったユーザーが、レコードタイプのページにアクセスして、選択したビューで表示するには、ユーザーがアクティブユーザーであり、Workfront にログインしている必要があります。
 
@@ -303,7 +303,7 @@ Workfront Planningでビューを公開するには：
 
 1. **公開共有**&#x200B;をクリックします。
 
-   ![&#x200B; ビューの公開共有タブ &#x200B;](assets/public-sharing-tab-for-views.png)
+   ![ ビューの公開共有タブ ](assets/public-sharing-tab-for-views.png)
 
 1. **公開リンクの作成**&#x200B;設定を有効にします。
 
@@ -314,7 +314,7 @@ Workfront Planningでビューを公開するには：
    >セカンダリワークスペースのグローバルレコードタイプの「**公開共有**」タブが削除されます。
 
 
-1. **リンクをコピー** アイコン ![&#x200B; リンクビューをコピー](assets/copy-link-view.png)をクリックして、リンクをクリップボードにコピーします。
+1. **リンクをコピー** アイコン ![ リンクビューをコピー](assets/copy-link-view.png)をクリックして、リンクをクリップボードにコピーします。
 
 1. 手動で日付を入力するか、**リンク有効期限** フィールドのカレンダーを使用して、公開リンクの有効期限を選択します。 レコードページビューには、選択した日付より後はアクセスできません。
 
@@ -366,16 +366,16 @@ Workfront Planningでビューを公開するには：
 1. （条件付き）あなたがビューのマネージャーである場合、次の領域でビューにアクセスするためのリクエストを別のユーザーから受け取る可能性があります。
 
    * アプリ内通知
-     ![&#x200B; ビューのアクセス要求に対するアプリ内通知](assets/in-app-notification-for-access-request-for-view.png)
+     ![ ビューのアクセス要求に対するアプリ内通知](assets/in-app-notification-for-access-request-for-view.png)
    * メール通知
-     ![&#x200B; ビューのアクセス要求に対するアプリ内通知](assets/in-app-notification-for-access-request-for-view.png)
+     ![ ビューのアクセス要求に対するアプリ内通知](assets/in-app-notification-for-access-request-for-view.png)
 1. （条件付き）Workfrontの通知領域で、アプリ内通知をクリックします
 または
 メール通知から、**すべての通知を表示**&#x200B;をクリックし、リスト内の通知をクリックします。
 
    「**保留中のアクセス要求**」ボックスが表示されます。
 
-   ![通知リストの承認ボックス &#x200B;](assets/notifications-list-approval-box.png)
+   ![通知リストの承認ボックス ](assets/notifications-list-approval-box.png)
 1. （オプション）権限を承認するユーザーの場合、ユーザー名の右側にあるドロップダウンメニューから次のいずれかのオプションを選択します。
    * **表示**
    * **管理**
