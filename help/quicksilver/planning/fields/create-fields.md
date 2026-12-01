@@ -32,9 +32,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f1a19ac5c3f8ca548a1bf203c34118c0bfb30550
+source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
 workflow-type: tm+mt
-source-wordcount: '5676'
+source-wordcount: '5688'
 ht-degree: 37%
 ---
 <!--
@@ -246,6 +246,13 @@ Workfrontからフィールドを読み込むと、Workfront計画レコード�
 1. フィールドを作成するレコードを持つワークスペースをクリックします。
 
    ワークスペースが開き、レコードタイプが表示されます。
+
+   >[!TIP]
+   >
+   >セカンダリ ワークスペース <!--in the Production environment-->では、グローバル レコード タイプのフィールドを作成できません。
+   >
+   ><!--<span class="preview">You can create fields for a global record type in the secondary workspace in the Preview environment.</span>-->
+
 
 1. レコードタイプのカードをクリックします。
 

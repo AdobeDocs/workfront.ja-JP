@@ -3,9 +3,9 @@ user-guide-title: Workfront ガイド
 user-guide-description: 組織で Adobe Workfront を実装し、効果的に使用する方法を学ぶには、本ドキュメント、チュートリアル、その他のリソースを使用します。
 role: User
 feature-set: Workfront
-source-git-commit: f99606351c7bf862b535f1a8c83f7a35ef3053c3
+source-git-commit: d1b135e77f5cc702d46306c7dd7efaba08fb58b1
 workflow-type: tm+mt
-source-wordcount: '14776'
+source-wordcount: '14779'
 ht-degree: 90%
 ---
 # Workfront ガイド {#using}
@@ -1028,6 +1028,7 @@ ht-degree: 90%
     * [通知：自分に担当割り当てされている作業に関する情報](workfront-basics/using-notifications/notifications-information-about-work-assigned-to-me.md)
     * [通知：その他の情報](workfront-basics/using-notifications/notifications-misc-information.md)
     * [通知：私が行ったリクエスト](workfront-basics/using-notifications/notifications-requests-i-have-made.md)
+    * [通知：統合承認](/help/quicksilver/workfront-basics/using-notifications/notifications-unified-approvals.md)
   * オブジェクトに対する権限の付与とリクエスト {#grant-request-object-permissions}
     * [オブジェクトに対する権限の付与とリクエスト：記事インデックス](workfront-basics/grant-and-request-access-to-objects/grant-and-request-access-to-objects.md)
     * [オブジェクトに対する権限の共有の概要](workfront-basics/grant-and-request-access-to-objects/sharing-permissions-on-objects-overview.md)
