@@ -28,7 +28,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
 workflow-type: tm+mt
 source-wordcount: '4376'
 ht-degree: 36%
@@ -362,7 +362,7 @@ Old:
      * 最終変更者
      * レコード ID
    * 数式フィールドと検索フィールドには、フィールド形式に対応する集計が含まれています。
-   * アグリゲーターは、画面に読み込まれたすべてのレコードを計算する際に結果を表示します。利用可能なすべてのレコードを計算するわけではありません。
+   * &#x200B;<!--column-level <span class="preview">or group-level</span>--> アグリゲーターは、画面に読み込まれたすべてのレコードを計算する際に結果を表示します。利用可能なすべてのレコードを計算するわけではありません。
 
 
 
