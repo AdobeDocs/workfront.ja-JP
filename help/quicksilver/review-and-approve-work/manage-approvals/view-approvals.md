@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b449628309a82d7880612ea60dd5ee7de7f37e03
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '772'
 ht-degree: 71%
@@ -68,7 +68,7 @@ Workfront での作業への承認の関連付けについては、[新規また
   <tr> 
    <td role="rowheader">Adobe Workfront プラン</td> 
    <td>
-   <p></p>貢献度以上</p>
+   <p></p>明るいまたはそれ以上</p>
    <p>レビュー以上</p>
    </td> 
   </tr> 

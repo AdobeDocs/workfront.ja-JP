@@ -9,7 +9,7 @@ feature: System Setup and Administration, Work Management, Digital Content and D
 role: Admin
 recommendations: noDisplay, noCatalog
 exl-id: b4413742-c250-4110-9097-6d38842355a4
-source-git-commit: 2b5d95ed0a5c72062700bf026a18b8301e4be421
+source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
 workflow-type: tm+mt
 source-wordcount: '832'
 ht-degree: 0%
@@ -72,7 +72,7 @@ Adobe クラウドストレージでは、厳密な命名ルールが適用さ�
 
 ### Workfront Fusionに関する計画
 
-既存のプルーフベースのFusion シナリオは、引き続き従来のプロジェクトで機能しますが、Adobe クラウドストレージプロジェクトに対しては自動的に機能しません。 これらのシナリオに依存するチームをAdobe クラウドストレージに取り込む前に、各シナリオを「編集」、「再構築」、「廃止」に分類します。 詳しくは、[統一されたレビューと承認のためのWorkfront Fusion シナリオの更新](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md)を参照してください。
+既存のプルーフベースのFusion シナリオは、引き続き従来のプロジェクトで機能しますが、Adobe クラウドストレージプロジェクトに対しては自動的に機能しません。 これらのシナリオに依存するチームをAdobe クラウドストレージに取り込む前に、各シナリオを「編集」、「再構築」、「廃止」に分類します。 詳しくは、[統一されたレビューと承認のためのWorkfront Fusion シナリオの更新](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md)を参照してください。
 
 ### レポートの変更計画
 

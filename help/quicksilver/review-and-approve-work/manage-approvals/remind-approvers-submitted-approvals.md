@@ -30,14 +30,14 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '417'
 ht-degree: 87%
 ---
 # 承認者に送信済みの承認を通知する
 
-次のオブジェクトの承認が保留中であることを承認者に通知できます。 
+次のオブジェクトの承認が保留中であることを承認者に通知できます。
 
 * アクセスリクエスト
 * ドキュメント

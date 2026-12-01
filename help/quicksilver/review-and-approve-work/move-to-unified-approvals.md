@@ -6,10 +6,10 @@ description: 統合承認をサポートするバージョンのWorkfrontに移�
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: 4f63b6c4f4c73bedba707aed6b02c9046f9b356c
+source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
 workflow-type: tm+mt
 source-wordcount: '396'
-ht-degree: 3%
+ht-degree: 4%
 ---
 # 従来のドキュメント承認から統合承認への移行
 
@@ -41,7 +41,7 @@ Adobe クラウドストレージプロジェクトでは、デフォルトで�
 ## 引っ越しの準備
 
 * [統一されたレビューと承認を開始する](/help/quicksilver/review-and-approve-work/get-started-with-unified-approvals.md)記事をエンドユーザーと共有します。
-* 既存のWorkfront Fusionのシナリオを確認します。 プルーフで従来のドキュメントの承認を使用する場合は、チームをAdobe クラウドストレージに取り込む前に、[統一されたレビューと承認のためのWorkfront Fusion シナリオの更新](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md)を参照してください。
+* 既存のWorkfront Fusionのシナリオを確認します。 プルーフで従来のドキュメントの承認を使用する場合は、チームをAdobe クラウドストレージに取り込む前に、[統一されたレビューと承認のためのWorkfront Fusion シナリオの更新](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md)を参照してください。
 * Canvas ダッシュボードでレビューと承認ダッシュボードを設定して、従来の承認レポートを置き換えます。 詳しくは、[&#x200B; レビューと承認ダッシュボードの作成](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/create-review-and-approval-dashboard.md)を参照してください。
 
 

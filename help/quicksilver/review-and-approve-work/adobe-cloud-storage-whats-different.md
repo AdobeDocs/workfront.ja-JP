@@ -6,7 +6,7 @@ description: 新しいドキュメント領域、Frame.io ビューア、ドキ�
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: 120abd12533cfed2e5c7f8c2f849d34a26054dbb
+source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
 workflow-type: tm+mt
 source-wordcount: '1714'
 ht-degree: 0%
@@ -162,4 +162,4 @@ For more information, see [Plan your Adobe cloud storage rollout](/help/quicksil
 
 従来のプルーフで構築された既存のWorkfront Fusion シナリオは、Adobe クラウドストレージプロジェクトに対して自動的に機能しません。 プルーフ固有のモジュール、Webhook、およびAPI エンドポイントには、直接同等の場合と大幅な変更がある場合があります。 従来のプロジェクトにスコープを設定したシナリオは、現在と同じように機能し続けます。
 
-一般的なシナリオの種類に対する影響と、各シナリオをその機能に基づいて編集、再構築、または廃止として分類する方法について詳しくは、[統一されたレビューと承認のためにWorkfront Fusion シナリオを更新する](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md)を参照してください。
+一般的なシナリオの種類に対する影響と、各シナリオをその機能に基づいて編集、再構築、または廃止として分類する方法について詳しくは、[統一されたレビューと承認のためにWorkfront Fusion シナリオを更新する](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md)を参照してください。

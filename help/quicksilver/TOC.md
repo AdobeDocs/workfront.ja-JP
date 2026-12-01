@@ -3,7 +3,7 @@ user-guide-title: Workfront ガイド
 user-guide-description: 組織で Adobe Workfront を実装し、効果的に使用する方法を学ぶには、本ドキュメント、チュートリアル、その他のリソースを使用します。
 role: User
 feature-set: Workfront
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: f99606351c7bf862b535f1a8c83f7a35ef3053c3
 workflow-type: tm+mt
 source-wordcount: '14776'
 ht-degree: 90%
@@ -1947,6 +1947,7 @@ ht-degree: 90%
     * [Adobe クラウドストレージのロールアウト計画](/help/quicksilver/review-and-approve-work/plan-adobe-cloud-storage-rollout.md)
     * [Adobe クラウドストレージを有効にする](administration-and-setup/set-up-workfront/configure-system-defaults/enable-esm.md)
     * [従来のオブジェクトをAdobe クラウドストレージに変換](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md)
+    * [Workfront Fusionのシナリオを更新して、レビューと承認を統合](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md)
   * 作業承認 {#work-approvals}
     * [作業承認](review-and-approve-work/manage-approvals/manage-approvals.md)
     * [承認プロセスの概要](review-and-approve-work/manage-approvals/approval-process-in-workfront.md)
@@ -2112,7 +2113,6 @@ ht-degree: 90%
     * [Frame.ioとの連携でAdobe ExpressとWorkfrontを使い始める](/help/quicksilver/review-and-approve-work/native-integrations/frame-io/express-wf-frame.md)
   * 承認に関するヒント、テクニックおよびトラブルシューティング {#ttt-approvals}
     * [承認に関するヒント、テクニックおよびトラブルシューティング：記事インデックス](review-and-approve-work/tips-tricks-troubleshooting-approvals/tips-tricks-troubleshooting-approvals.md)
-    * [Workfront Fusionのシナリオを更新して、レビューと承認を統合](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md)
     * [すべてのユーザーに対するプルーフおよびドキュメントの決定の数を表示](review-and-approve-work/tips-tricks-troubleshooting-approvals/view-number-of-decisions-for-users.md)
 * タイムシート {#timesheets}
   * [タイムシート：記事インデックス](timesheets/timesheets-all.md)
