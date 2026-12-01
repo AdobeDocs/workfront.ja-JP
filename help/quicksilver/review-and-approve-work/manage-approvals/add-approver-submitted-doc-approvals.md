@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '297'
-ht-degree: 86%
+ht-degree: 85%
 ---
 # 送信されたドキュメント承認に追加の承認者を追加
 
@@ -55,7 +55,7 @@ ht-degree: 86%
   <tr> 
    <td role="rowheader">Adobe Workfront プラン</td> 
    <td> 
-   <p>コントリビューター以上</p> 
+   <p>明るいまたはそれ以上</p> 
    <p>レビュー以上</p> </td> 
   </tr> 
   <tr> 
@@ -82,7 +82,7 @@ ht-degree: 86%
    >Workfront 管理者が、環境内のホームアイコンに次の変更を加える場合があります。
    >
    >* 組織を説明するようにカスタマイズされた画像に置き換える。 この場合、アイコンはこの記事に示すものとは異なる外観になります。
-   >* リンクされたページを別のページに置き換える。 この場合、ページの右上隅にある&#x200B;**メインメニュー** ![&#x200B; メインメニューアイコン &#x200B;](assets/main-menu-icon.png)をクリックし、**ホーム**&#x200B;をクリックします。
+   >* リンクされたページを別のページに置き換える。 この場合、ページの右上隅にある&#x200B;**メインメニュー** ![ メインメニューアイコン ](assets/main-menu-icon.png)をクリックし、**ホーム**&#x200B;をクリックします。
 
 1. **作業リスト**&#x200B;エリアで、「**送信済みの承認**」グループに移動します。
 

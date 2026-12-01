@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b449628309a82d7880612ea60dd5ee7de7f37e03
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '772'
 ht-degree: 71%
@@ -68,7 +68,7 @@ Workfront での作業への承認の関連付けについては、[新規また
   <tr> 
    <td role="rowheader">Adobe Workfront プラン</td> 
    <td>
-   <p></p>貢献度以上</p>
+   <p></p>明るいまたはそれ以上</p>
    <p>レビュー以上</p>
    </td> 
   </tr> 
@@ -116,7 +116,7 @@ Workfront の複数のエリアで承認を表示または管理できます。 
 
 ## ホームエリアで承認用に作成する作業を確認 {#review-work-you-submit-for-approval-in-the-home-area}
 
-1. 右上隅の&#x200B;**[!UICONTROL メインメニュー]** ![&#x200B; メインメニューアイコン &#x200B;](assets/main-menu-icon.png)をクリックし、**[!UICONTROL ホーム]**&#x200B;をクリックします。
+1. 右上隅の&#x200B;**[!UICONTROL メインメニュー]** ![ メインメニューアイコン ](assets/main-menu-icon.png)をクリックし、**[!UICONTROL ホーム]**&#x200B;をクリックします。
 1. （条件付き）「**カスタマイズ**」をクリックして、**自分の承認** ウィジェットを追加します。
 1. （条件付き）「**フィルター**」ドロップダウンメニューをクリックし、**送信した承認**」を選択して、送信した承認を表示します。
 
