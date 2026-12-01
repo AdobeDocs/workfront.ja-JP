@@ -39,7 +39,7 @@ Fusion migration assessment skillは、Adobe Workfront Fusion MCP サーバー�
 
 このスキルを使用する前に、以下を行う必要があります。
 
-* Adobe Workfront Fusion MCP サーバーを使用して、Adobe Workfront FusionをAI エージェント型プラットフォームに接続します。 詳しくは、Workfront Fusion ドキュメントの「[Adobe Workfront Fusion MCP サーバーの設定](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server)」を参照してください。
+* Adobe Workfront Fusion MCP サーバーを使用して、Adobe Workfront FusionをAI エージェント型プラットフォームに接続します。 詳しくは、Workfront Fusion ドキュメントの「[Adobe Workfront Fusion MCP サーバーの設定](https://experienceleague.adobe.com/ja/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server)」を参照してください。
 * アクティブなAdobe Workfront Fusion ライセンスと、レビューするFusion組織へのアクセス権を持っている。
 * レビューするシナリオへのアクセス権を付与するFusion ユーザーの役割とチームの役割を持っている。
 * Claude、ChatGPT、Copilotなどのスキルをサポートする、MCP対応のAI エージェント型プラットフォームにアクセスできる。
@@ -79,7 +79,7 @@ AI エージェント型プラットフォームにスキルを1回インスト�
 
 複数のFusion組織にアクセスできる場合は、会話中に組織を切り替えることができます。 担当者に組織のリストを依頼してから、レビューする組織に切り替えるように依頼します。 例：_マーケティングオペレーション組織に切り替える_。
 
-シナリオを再構築する場合は、Adobe Workfront Unified Review and Approvals コネクタを使用することをお勧めします。 詳しくは、Workfront Fusion ドキュメントの[Adobe Workfront Unified Review and Approvals modules](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/references/apps-and-their-modules/adobe-connectors/workfront-review-and-approvals-modules)を参照してください。
+シナリオを再構築する場合は、Adobe Workfront Unified Review and Approvals コネクタを使用することをお勧めします。 詳しくは、Workfront Fusion ドキュメントの[Adobe Workfront Unified Review and Approvals modules](https://experienceleague.adobe.com/ja/docs/workfront-fusion/using/references/apps-and-their-modules/adobe-connectors/workfront-review-and-approvals-modules)を参照してください。
 
 >[!NOTE]
 >
@@ -91,7 +91,7 @@ AI エージェント型プラットフォームにスキルを1回インスト�
 
 ## 関連する記事
 
-* [Adobe Workfront Fusion MCP サーバーの設定](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server)
+* [Adobe Workfront Fusion MCP サーバーの設定](https://experienceleague.adobe.com/ja/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server)
 * [Adobe クラウドストレージ上のWorkfrontへの移行](/help/quicksilver/review-and-approve-work/workfront-storage.md)
 * [統一されたレビューと承認の概要](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/document-approvals-overview.md)
 * [レビューと承認の統合を始める](/help/quicksilver/review-and-approve-work/get-started-with-unified-approvals.md)
