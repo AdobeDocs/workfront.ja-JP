@@ -26,14 +26,12 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 16e4d70d45e4f312d31f3cd491754820ef0c9b9d
+source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
 workflow-type: tm+mt
-source-wordcount: '1948'
+source-wordcount: '1974'
 ht-degree: 3%
 ---
 # クロスワークスペースのレコードタイプの概要
-
-
 
 <span class="preview">このページでハイライト表示されている情報は、まだ一般に利用できない機能を示します。 すべてのユーザーのプレビュー環境でのみ使用できます。 リリースからプレビューの後、高速リリースを有効にしたお客様は、同じ機能を毎月実稼動環境でも使用できます。</span>
 
@@ -74,7 +72,7 @@ Adobe Workfront Planningでは、レコードタイプに対してクロスワ�
 
 * **接続可能なレコードタイプ**：ユーザーは、他のワークスペースからこのレコードタイプに接続できます。
 
-この記事では、クロスワークスペースのレコードタイプの概要を説明します。 レコードタイプのクロスワークスペース機能の定義について詳しくは、[&#x200B; レコードタイプのクロスワークスペース機能の設定](/help/quicksilver/planning/architecture/configure-record-type-cross-workspace-capabilities.md)を参照してください。
+この記事では、クロスワークスペースのレコードタイプの概要を説明します。 レコードタイプのクロスワークスペース機能の定義について詳しくは、[ レコードタイプのクロスワークスペース機能の設定](/help/quicksilver/planning/architecture/configure-record-type-cross-workspace-capabilities.md)を参照してください。
 
 ## グローバル記録タイプの概要
 
@@ -94,7 +92,7 @@ Adobe Workfront Planningでは、レコードタイプに対してクロスワ�
 
    元のレコードタイプは元のワークスペースに存在しますが、他のワークスペースに表示されます。
 
-   詳しくは、[&#x200B; レコードタイプのクロスワークスペース機能の設定](/help/quicksilver/planning/architecture/configure-record-type-cross-workspace-capabilities.md)を参照してください。
+   詳しくは、[ レコードタイプのクロスワークスペース機能の設定](/help/quicksilver/planning/architecture/configure-record-type-cross-workspace-capabilities.md)を参照してください。
 1. グローバルなレコードタイプとして設定された既存のレコードタイプから、レコードタイプをセカンダリワークスペースに追加します。
 
    レコードタイプは、次のワークスペースに存在します。
@@ -128,6 +126,7 @@ Adobe Workfront Planningでは、レコードタイプに対してクロスワ�
   * 他のワークスペースから接続可能
   * リクエストフォームの作成と管理
   * 自動処理の作成と管理
+  * ビジネスルールの作成および管理
 
 * 次のレコードは、グローバルレコードタイプのプライマリワークスペースに表示されます。
 
@@ -135,7 +134,7 @@ Adobe Workfront Planningでは、レコードタイプに対してクロスワ�
   * 追加されたセカンダリワークスペースのグローバルレコードタイプから追加されたレコード
 
     セカンダリワークスペースから追加したレコードは、ロールアップされ、プライマリワークスペースに表示されます。 元のプライマリワークスペースのすべてのメンバーは、セカンダリワークスペースに対する権限を持っていない場合でも、プライマリワークスペースからのみレコードが表示されます。
-* 次のシナリオは、追加された場所に応じて、プライマリワークスペースに表示されるレコードに対する権限の種類に応じて存在します。
+* 次のシナリオは、レコードの追加元に応じて、プライマリワークスペースに表示されるレコードに対する権限の種類に応じて存在します。
 
   * プライマリワークスペースで作成されたレコードに対して、ワークスペースおよび元のグローバルレコードタイプに対して持っているのと同じ権限を持っています。
   * セカンダリワークスペースで作成されたレコードに対しては、セカンダリワークスペースとそのスペース内のグローバルレコードタイプに対するのと同じ権限を持ちます。
@@ -158,7 +157,9 @@ Adobe Workfront Planningでは、レコードタイプに対してクロスワ�
 
   元のワークスペースで作成されたフィールドの設定は、セカンダリワークスペースでの権限に関係なく、すべてのメンバーのセカンダリワークスペースで読み取り専用です。
 
-  セカンダリワークスペース管理者は、元のワークスペースで設定されたフィールドのフィールド設定を変更できません。 元のワークスペースのワークスペースマネージャーのみが、元のワークスペースのフィールド設定を変更できます。
+  セカンダリワークスペース管理者は、元のワークスペースで設定されたフィールドのフィールド設定を変更できません。 元のワークスペースのフィールド設定を変更できるのは、元のワークスペースのワークスペースマネージャーのみです。
+
+  <!--<span class="preview">Fields created for the global record types in their secondary workspaces are not visible in the primary workspace.</span>-->
 
 ### セカンダリワークスペースのグローバルレコードタイプに関する考慮事項
 
@@ -170,7 +171,7 @@ Adobe Workfront Planningでは、レコードタイプに対してクロスワ�
 
   * プログラムの削除。
 
-    セカンダリワークスペースからレコードタイプを削除すると、セカンダリワークスペースからのみレコードタイプが削除されます。 セカンダリワークスペースから追加されたレコードとフィールドも、セカンダリスペースから削除されます。 セカンダリスペースに追加されたレコードは、プライマリワークスペースに残ります。 これにより、レコードタイプが元のワークスペースや、追加された他のセカンダリワークスペースから削除されることはありません。
+    セカンダリワークスペースからレコードタイプを削除すると、セカンダリワークスペースからのみレコードタイプが削除されます。 セカンダリワークスペースから追加されたレコードも、セカンダリスペースから削除されます。 セカンダリスペースに追加されたレコードは、プライマリワークスペースに残ります。 これにより、レコードタイプが元のワークスペースや、追加された他のセカンダリワークスペースから削除されることはありません。
 
     詳しくは、[レコードタイプの削除](/help/quicksilver/planning/architecture/delete-record-types.md)を参照してください。
 
@@ -184,18 +185,32 @@ Adobe Workfront Planningでは、レコードタイプに対してクロスワ�
 
     セカンダリワークスペースのグローバルレコードタイプからビューを公開することはできません。 ビューは、セカンダリワークスペースからのみ社内で共有できます。 元のワークスペース内のグローバルレコードタイプのビューを社内および社外で共有できます。
 
-    詳しくは、[&#x200B; ビューの共有](/help/quicksilver/planning/access/share-views.md)を参照してください。
+    詳しくは、[ ビューの共有](/help/quicksilver/planning/access/share-views.md)を参照してください。
+
+  <div class="preview">
+
+  * ビジネスルールの作成および管理
+
+    セカンダリワークスペースのレコードタイプに追加されたビジネスルールは、このワークスペースのレコードにのみ適用されます。
+
+  </div>
+
+  <!--
+    move the second div below this bullet at release: 
+    * Add new fields
+
+        The fields exist only in the secondary workspace and they are not visible in any other workspace. 
+
+        A view shared from the secondary workspace will not be accessible in any other workspace if it contains fields created in those workspaces. 
+        
+        Only fields created in the primary workspace are visible in other workspaces. 
+    -->
 
 
-<!--
-when they will be able to add fields to the secondary space, this bullet will need this extra information: 
-After adding fields to the global record type in the secondary workspace, shared views might not open for other users in workspaces. The fields exist only in the secondary workspace and they would not be visible in any other workspace. Only fields created in the primary workspace are visible in all secondary workspaces where there the record type is added.
--->
 
 <!--
 These two capabilities will come later - and edit some of the bullets below after these capabilities are released:
-* Add new fields
-    Fields added to a global record from a secondary workspace are visible only from the secondary workspace. 
+ 
 * Add request forms to it
 * Add automations to it
 -->
@@ -209,7 +224,7 @@ These two capabilities will come later - and edit some of the bullets below afte
   * リクエストフォームの作成と管理
 
     セカンダリレコードタイプ ページのリクエストフォームを使用するか、プライマリグローバルレコードタイプ用に作成されたリクエストフォームに入力してWorkspace フィールドを更新する際に、レコードを保存するワークスペースを指定することで、セカンダリレコードタイプのレコードを作成できます。
-    詳しくは、[&#x200B; レコードを作成するためのAdobe Workfront計画リクエストの送信](/help/quicksilver/planning/requests/submit-requests.md)を参照してください。
+    詳しくは、[ レコードを作成するためのAdobe Workfront計画リクエストの送信](/help/quicksilver/planning/requests/submit-requests.md)を参照してください。
 
 
 * セカンダリワークスペースに追加されたレコードは、これらのワークスペースに対する表示権限またはそれ以上の権限がある場合、次のワークスペースから表示されます。
@@ -266,7 +281,7 @@ Workfront Planning APIを使用してセカンダリワークスペースから�
    >
    >システム管理者のみが、システム内のすべてのワークスペースから接続可能なレコードタイプを指定できます。 その他のすべてのワークスペースマネージャーは、レコードタイプに接続する特定のワークスペースを指定できます。
    >
-   >詳しくは、[&#x200B; レコードタイプのクロスワークスペース機能の設定](/help/quicksilver/planning/architecture/configure-record-type-cross-workspace-capabilities.md)を参照してください。
+   >詳しくは、[ レコードタイプのクロスワークスペース機能の設定](/help/quicksilver/planning/architecture/configure-record-type-cross-workspace-capabilities.md)を参照してください。
 1. 管理している別のワークスペースから、接続可能として指定されたレコードタイプに接続します。
 
    詳しくは、[レコードタイプの接続](/help/quicksilver/planning/architecture/connect-record-types.md)を参照してください。
