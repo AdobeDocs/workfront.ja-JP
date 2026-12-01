@@ -9,7 +9,7 @@ feature: System Setup and Administration, Work Management, Digital Content and D
 role: Admin
 recommendations: noDisplay, noCatalog
 exl-id: b4413742-c250-4110-9097-6d38842355a4
-source-git-commit: 2b5d95ed0a5c72062700bf026a18b8301e4be421
+source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
 workflow-type: tm+mt
 source-wordcount: '832'
 ht-degree: 0%
@@ -38,7 +38,7 @@ Adobe クラウドストレージがユーザーにリーチするタイミン�
 
 既存のオブジェクトは、作成されたストレージモデルを保持します。 デフォルトのストレージ環境設定を変更しても、既存のオブジェクトは変更されません。
 
-設定![&#128279;](assets/storage-preference-groups.png)の ストレージ環境設定
+設定](assets/storage-preference-groups.png)の![ ストレージ環境設定
 
 ## ロールアウトの計画
 
@@ -72,11 +72,11 @@ Adobe クラウドストレージでは、厳密な命名ルールが適用さ�
 
 ### Workfront Fusionに関する計画
 
-既存のプルーフベースのFusion シナリオは、引き続き従来のプロジェクトで機能しますが、Adobe クラウドストレージプロジェクトに対しては自動的に機能しません。 これらのシナリオに依存するチームをAdobe クラウドストレージに取り込む前に、各シナリオを「編集」、「再構築」、「廃止」に分類します。 詳しくは、[統一されたレビューと承認のためのWorkfront Fusion シナリオの更新](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md)を参照してください。
+既存のプルーフベースのFusion シナリオは、引き続き従来のプロジェクトで機能しますが、Adobe クラウドストレージプロジェクトに対しては自動的に機能しません。 これらのシナリオに依存するチームをAdobe クラウドストレージに取り込む前に、各シナリオを「編集」、「再構築」、「廃止」に分類します。 詳しくは、[統一されたレビューと承認のためのWorkfront Fusion シナリオの更新](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md)を参照してください。
 
 ### レポートの変更計画
 
-統合された承認ワークフローのデータとレポートは、Canvas ダッシュボードに表示されます。 従来の承認レポートは自動的に引き継がれないので、パイロットチームが必要とする前に代替ダッシュボードを設定します。 詳しくは、[&#x200B; レビューと承認用のレポートダッシュボードの作成](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/create-review-and-approval-dashboard.md)を参照してください。
+統合された承認ワークフローのデータとレポートは、Canvas ダッシュボードに表示されます。 従来の承認レポートは自動的に引き継がれないので、パイロットチームが必要とする前に代替ダッシュボードを設定します。 詳しくは、[ レビューと承認用のレポートダッシュボードの作成](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/create-review-and-approval-dashboard.md)を参照してください。
 
 ## 推奨シーケンス
 
