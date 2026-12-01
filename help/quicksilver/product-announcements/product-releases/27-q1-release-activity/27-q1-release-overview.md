@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: fa8f434c22cccb4d6a9bed2318f0553c6defb812
+source-git-commit: a80733494dbf95ddb5a43b70dd02f2ea6a10038d
 workflow-type: tm+mt
-source-wordcount: '1766'
+source-wordcount: '1837'
 ht-degree: 12%
 ---
 
@@ -191,6 +191,16 @@ ht-degree: 12%
             <td><strong>プレビュー</strong></td>
             <td><strong>迅速リリース</strong></td>
             <td><strong>四半期ごと</strong></td>
+        </tr>
+            <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">Adobeのクラウドストレージと統一されたレビューと承認に関するWorkfront Fusionのシナリオを評価</a></p>
+                <p>Adobe クラウドストレージと統一されたレビューと承認をサポートするバージョンのWorkfrontに移行する前に、Fusionの移行評価スキルを使用して、どのWorkfront Fusion シナリオで更新が必要かを確認できるようになりました。 </p>
+                <p>重要：スキルは移行ツールであり、Workfrontやシナリオに変更はありません。</p>
+            </td>
+            <td><p>該当なし</p></td>
+            <td><p>なし</p></td>
+            <td><p>該当なし</p></td>
         </tr>
         <tr>
             <td>
