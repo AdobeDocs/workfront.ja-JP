@@ -4,10 +4,10 @@ description: 2027年第1四半期ドキュメントの機能強化
 author: Becky
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 86dd87865046a4f2dc75e13feb370e338bbf4c92
+source-git-commit: a80733494dbf95ddb5a43b70dd02f2ea6a10038d
 workflow-type: tm+mt
-source-wordcount: '409'
-ht-degree: 5%
+source-wordcount: '548'
+ht-degree: 4%
 ---
 
 # 2027年第1四半期ドキュメントの機能強化
@@ -15,6 +15,21 @@ ht-degree: 5%
 このページでは、2027年第1四半期リリースのプレビュー環境に対するドキュメントの機能強化について説明します。 これらの機能強化は、前述のように本番環境で利用できるようになります。
 
 2027年第1四半期リリースサイクルのこの時点で利用可能なすべての変更のリストについては、[2027年第1四半期リリースの概要](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-release-overview.md)を参照してください。
+
+## Adobeのクラウドストレージと統一されたレビューと承認に関するWorkfront Fusionのシナリオを評価
+
+>[!NOTE]
+>
+>これは、セルフサービスの移行評価ツールです。 Workfrontの機能はリリースされておらず、Workfrontやシナリオは変更されません。
+
+
+Adobe クラウドストレージと統一されたレビューと承認をサポートするバージョンのWorkfrontに移行する前に、Fusionの移行評価スキルを使用して、どのWorkfront Fusion シナリオで更新が必要かを確認できるようになりました。
+
+このスキルは、Claude、ChatGPT、Copilotなど、サポートされているAI エージェント型プラットフォームで実行され、Adobe Workfront Fusion MCP サーバーを通じてシナリオを読み取ります。 影響を受けるシナリオごとに、変更する必要があるものと次に何をすべきかを説明します。
+
+重要：スキルは移行ツールであり、Workfrontやシナリオに変更はありません。
+
+詳しくは、[統一されたレビューと承認のためのWorkfront Fusion シナリオの更新](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md)を参照してください。
 
 ## Adobe Cloud Drive v1.2.0の新機能
 
@@ -35,7 +50,7 @@ Adobe Cloud Drive v1.2.0では、ファイルのアップロード、同期の�
 * **同期アクティビティ：**&#x200B;最近のアップロード、ダウンロード、変更を確認し、同期できなかったアイテムを特定します。
 * **Workfrontで開く：** Finder、ファイルエクスプローラー、またはSync ActivityからアイテムのWorkfrontの場所を直接開きます。
 
-詳しくは、[Adobe Cloud Driveの使用](/help/quicksilver/documents/adobe-cloud-drive/use-adobe-cloud-drive.md)および[Adobe Cloud Driveのトラブルシューティング &#x200B;](/help/quicksilver/documents/adobe-cloud-drive/troubleshoot-adobe-cloud-drive.md)を参照してください。
+詳しくは、[Adobe Cloud Driveの使用](/help/quicksilver/documents/adobe-cloud-drive/use-adobe-cloud-drive.md)および[Adobe Cloud Driveのトラブルシューティング ](/help/quicksilver/documents/adobe-cloud-drive/troubleshoot-adobe-cloud-drive.md)を参照してください。
 
 <!--
 
