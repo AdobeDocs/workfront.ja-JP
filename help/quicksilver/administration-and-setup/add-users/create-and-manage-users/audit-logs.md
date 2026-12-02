@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: aa951653bbba2ceb5089f5533ef1391f64d10410
 workflow-type: tm+mt
-source-wordcount: '1485'
+source-wordcount: '1537'
 ht-degree: 88%
 ---
 # 監査ログの概要
@@ -282,20 +282,25 @@ Adobe Workfront 管理者は、以下に説明する監査ログを使用して�
 <!--Delete me October 2026-->
 
 <!--
-
-The system generates a Login Attempt audit log entry when a user does one of the following actions:
-
-* Logs in, logs out, or fails a login attempt in Workfront (in a browser and in the mobile app)
-* Logs in, logs out, or fails a login attempt in any Workfront integration (such as Workfront for Slack)
-* Logs in or logs out of the Workfront API
-
-Login Attempt Logs do not record when a Workfront administrator uses the Log In As feature.
-
+I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this is still working, so I made the note available again
 -->
+
+ユーザーが次のいずれかの操作を行うと、システムはログイン試行監査ログエントリを生成します。
+
+* （ブラウザーおよびモバイルアプリで）Workfront でのログイン、ログアウト、またはログインの試行に失敗する
+* Workfrontとの統合（Slack用Workfrontなど）でログインに失敗したり、ログアウトしたりします。
+* Workfront API へのログインとログアウト
+
+Workfront 管理者が別のユーザーとしてログインする機能を使用した場合は、ログイン試行ログに記録されません。
+
+<!--
+
+I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this is still working, so I made the note available again (above) and I hid this note because they said this is inaccurate: 
 
 >[!NOTE]
 >
->すべての組織がAdobe Admin Consoleにオンボーディングされているため、この機能は使用できなくなりました。詳細情報が必要な場合は、ネットワークまたは IT 管理者にお問い合わせください。
+>Because all organizations have been onboarded to the Adobe Admin Console, this feature is no longer available.See your network or IT administrator if you need more information.
+-->
 
 ### 優先度 {#priority}
 
