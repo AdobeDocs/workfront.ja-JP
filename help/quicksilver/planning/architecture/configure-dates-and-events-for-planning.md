@@ -50,7 +50,7 @@ Workfront管理者は、Adobe Workfront Planningのカスタムイベントカ�
 >
 >この記事では、会社がワークフローパッケージに加えてWorkfront計画パッケージを購入した際に、カスタム四半期、週、日付およびイベントを設定する方法について説明します。 ここで説明する機能は、Planning パッケージを含まない別のパッケージとして購入した場合、Workfrontでは使用できません。
 >
->組織がPlanning パッケージを購入していない場合のWorkfront Planningのカスタム四半期の設定について詳しくは、[ カスタム四半期の有効化](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md)を参照してください。
+>組織がPlanning パッケージを購入していない場合のWorkfront Planningのカスタム四半期の設定について詳しくは、[&#x200B; カスタム四半期の有効化](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md)を参照してください。
 
 
 ## アクセス要件
@@ -154,7 +154,7 @@ Workfront管理者は、Adobe Workfront Planningのカスタムイベントカ�
 
    詳しくは、[タイムラインビューの管理](/help/quicksilver/planning/views/manage-the-timeline-view.md)を参照してください。
 
-   Workfrontでのカスタム四半期の表示について詳しくは、[ カスタム四半期の有効化](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md)を参照してください。
+   Workfrontでのカスタム四半期の表示について詳しくは、[&#x200B; カスタム四半期の有効化](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md)を参照してください。
 
 <div class="preview">
 
@@ -212,14 +212,14 @@ Workfront管理者は、Adobe Workfront Planningのカスタムイベントカ�
 
    詳しくは、[タイムラインビューの管理](/help/quicksilver/planning/views/manage-the-timeline-view.md)を参照してください。
 
-   Workfrontでのカスタム四半期の表示について詳しくは、[ カスタム四半期の有効化](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md)を参照してください。
+   Workfrontでのカスタム四半期の表示について詳しくは、[&#x200B; カスタム四半期の有効化](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md)を参照してください。
 
 
 #### 地域の祝日の設定
 
 1. 上記のように&#x200B;**日付とイベント**&#x200B;の設定を開始し、**地域の祝日**&#x200B;をクリックします。
 
-   ![ セットアップの祝日](assets/regional-holidays-in-setup.png)
+   ![&#x200B; セットアップの祝日](assets/regional-holidays-in-setup.png)
 
 1. 「**未選択のカレンダー**」検索ボックスに国の名前を入力し、「+」アイコンをクリックして「選択したカレンダー」リストに追加します。
 
@@ -235,7 +235,7 @@ Workfront管理者は、Adobe Workfront Planningのカスタムイベントカ�
 
 1. 前述のように&#x200B;**日付とイベント**&#x200B;の設定を開始し、**カスタムイベント**&#x200B;をクリックします。
 
-   セットアップの![ カスタムイベント ](assets/custom-events-in-setup.png)
+   セットアップの![&#x200B; カスタムイベント &#x200B;](assets/custom-events-in-setup.png)
 
 1. 次のいずれかの操作を行います。
 
