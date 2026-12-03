@@ -4,9 +4,9 @@ description: 2027年第1四半期ドキュメントの機能強化
 author: Becky
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: a80733494dbf95ddb5a43b70dd02f2ea6a10038d
+source-git-commit: ff4e9e992a9f0cb216bc788a5811e7a34fb51f1b
 workflow-type: tm+mt
-source-wordcount: '548'
+source-wordcount: '624'
 ht-degree: 4%
 ---
 
@@ -15,6 +15,20 @@ ht-degree: 4%
 このページでは、2027年第1四半期リリースのプレビュー環境に対するドキュメントの機能強化について説明します。 これらの機能強化は、前述のように本番環境で利用できるようになります。
 
 2027年第1四半期リリースサイクルのこの時点で利用可能なすべての変更のリストについては、[2027年第1四半期リリースの概要](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-release-overview.md)を参照してください。
+
+## 統合ドキュメント承認の委任
+
+>[!NOTE]
+>
+>プレビュー：2026年12月3日（PT）
+>プロダクション高速リリース：2026年12月17日（PT）
+>すべての人のための制作：2027年1月21日
+
+統合ドキュメントの承認を別のユーザーに委任できるようになりました。そのユーザーは、委任期間中に代理でレビューを承認、却下、またはマークすることができます。 委任された決定には、承認ワークフローに両方の名前が表示されるため、各決定をおこなった関係者が明確になります。
+
+従来のドキュメントとプルーフの承認はサポートされていません。
+
+詳しくは、[承認リクエストの委任](/help/quicksilver/review-and-approve-work/manage-approvals/delegate-approval-requests.md)を参照してください。
 
 ## Adobeのクラウドストレージと統一されたレビューと承認に関するWorkfront Fusionのシナリオを評価
 
@@ -50,25 +64,7 @@ Adobe Cloud Drive v1.2.0では、ファイルのアップロード、同期の�
 * **同期アクティビティ：**&#x200B;最近のアップロード、ダウンロード、変更を確認し、同期できなかったアイテムを特定します。
 * **Workfrontで開く：** Finder、ファイルエクスプローラー、またはSync ActivityからアイテムのWorkfrontの場所を直接開きます。
 
-詳しくは、[Adobe Cloud Driveの使用](/help/quicksilver/documents/adobe-cloud-drive/use-adobe-cloud-drive.md)および[Adobe Cloud Driveのトラブルシューティング &#x200B;](/help/quicksilver/documents/adobe-cloud-drive/troubleshoot-adobe-cloud-drive.md)を参照してください。
-
-<!--
-
-## Delegate unified document approvals
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-You can now delegate your unified document approvals to another user, who can approve, reject, or mark reviews complete on your behalf during the delegation period. Delegated decisions show both names in the approval workflow, so it's clear who made each decision.
-
-Legacy document and proof approvals remain unsupported.
-
-For more information, see [Delegate approval request](/help/quicksilver/review-and-approve-work/manage-approvals/delegate-approval-requests.md).
-
--->
+詳しくは、[Adobe Cloud Driveの使用](/help/quicksilver/documents/adobe-cloud-drive/use-adobe-cloud-drive.md)および[Adobe Cloud Driveのトラブルシューティング ](/help/quicksilver/documents/adobe-cloud-drive/troubleshoot-adobe-cloud-drive.md)を参照してください。
 
 <!--
 
