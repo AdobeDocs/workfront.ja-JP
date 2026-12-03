@@ -13,12 +13,17 @@ product_v2:
 feature_v2:
   - id: a0dacc9f-0e23-495b-8e9f-a77c2e60b40c
     internal-label: Work management
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: b524776012c6437f9b753b437093ecfd8a8d387b
 workflow-type: tm+mt
-source-wordcount: '3627'
+source-wordcount: '3766'
 ht-degree: 0%
 ---
 # 収益とコスト階層の概要
+
+<!-- becky check me: Added the Preview notice below because this article now has highlighted date-effective job role content. The source says the date-effective-user-job-roles flag is currently on only for some customers (agency package, some sandboxes). Confirm whether the notice should instead say this is limited availability. Remove the notice and the preview highlighting when the feature is GA. -->
+
+<div class="preview">このページで強調表示されている情報は、まだ一般に利用できない機能を指します。 すべてのユーザーのプレビュー環境でのみ使用できます。</div>
+
 
 {{ultimate-package}}
 
@@ -49,6 +54,21 @@ Workfront管理者は、必要に応じて、請求率、コスト率、その�
 >[!NOTE]
 >
 >タスクの割り当ては、有効日で定義されていません。 割り当てによって、レートカード、ユーザープロファイル、割り当てレベルの上書きなど、システムから適用されるレートが引き出されます。 実施日は、作業のタイミングに基づいて正しい割合が適用されることを保証しますが、割り当てを直接定義するものではありません。
+
+<!-- becky check me: Added the next section to explain date effective job roles on users. Confirm: (1) the hierarchy steps below that use the user's primary job role now use the role that is valid on the date of the hours (actual) or across the planned dates (planned, averaged when the roles change); (2) a rate set on the user's profile still comes first; (3) the Exceptions section above says only the Primary role is used. Confirm that this is still true for dated roles. -->
+
+<div class="preview">
+
+### ユーザーに対する有効な担当業務の日付
+
+ユーザーに日付有効な担当業務がある場合、この記事の階層内の担当業務の割合は、作業日に有効なユーザーの担当業務の割合です。
+
+* 実際のコストと売上に関しては、時間がログに記録された日付に対して、Workfrontはユーザーの担当業務を使用します。
+* 計画コストと収益に対して、Workfrontは計画日にユーザーの担当業務を使用します。 その期間中にユーザーの役割が変更された場合、その割合は平均されます。
+
+ユーザープロファイルに直接設定されたレートは、常に担当業務のレートよりも優先されます。 日付による担当業務の定義について詳しくは、[ ユーザーのプロファイルの編集](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md)を参照してください。
+
+</div>
 
 ## 請求用の担当業務の概要
 
@@ -81,7 +101,7 @@ Workfront管理者は、必要に応じて、請求率、コスト率、その�
 >請求レートを保持するためにフラグをオンにすると、プロジェクトに割り当てがなく、時間がない限り、フラグをオフにすることはできません。 これにより、すべての財務報告書に真の契約率が反映されます。
 >フラグがオフの場合、請求レートを再計算または動的に調整できます。 ユーザーの役割、給与、または請求率の更新は、割り当ての請求率にすぐに反映されます。
 
-詳しくは、[&#x200B; プロジェクトの編集](/help/quicksilver/manage-work/projects/manage-projects/edit-projects.md)および[&#x200B; レートカードの管理](/help/quicksilver/administration-and-setup/manage-enterprise-operations/manage-rate-cards.md)を参照してください。
+詳しくは、[ プロジェクトの編集](/help/quicksilver/manage-work/projects/manage-projects/edit-projects.md)および[ レートカードの管理](/help/quicksilver/administration-and-setup/manage-enterprise-operations/manage-rate-cards.md)を参照してください。
 
 ## 予定収益 – ユーザーおよび役割（時間単位）
 
@@ -89,7 +109,7 @@ Workfront管理者は、必要に応じて、請求率、コスト率、その�
 
 次の図は、計画収益階層のフローを示しています。
 
-![&#x200B; ユーザーおよび役割の予定収益の時間単位の収益タイプ &#x200B;](assets/planned-revenue-chart.png)
+![ ユーザーおよび役割の予定収益の時間単位の収益タイプ ](assets/planned-revenue-chart.png)
 
 ユーザーがタスクに割り当てられている場合、Workfrontは次の階層に従って検索します。
 
@@ -153,7 +173,7 @@ Workfront管理者は、必要に応じて、請求率、コスト率、その�
 
 次の図は、実際の収益階層のフローを示しています。
 
-![&#x200B; ユーザーおよび役割の時間単位のコスト タイプ &#x200B;](assets/actual-revenue-chart.png)の実際の収益
+![ ユーザーおよび役割の時間単位のコスト タイプ ](assets/actual-revenue-chart.png)の実際の収益
 
 ### ログに記録された時間の所有者とタスクに割り当てられたユーザーが同じ場合
 
@@ -200,7 +220,7 @@ Workfrontは、次の階層に従って、所有者のユーザープロパテ�
 
 次の図は、計画コスト階層のフローを示しています。
 
-![&#x200B; ユーザーおよび役割の予定コスト時間コスト タイプ &#x200B;](assets/planned-cost-chart.png)
+![ ユーザーおよび役割の予定コスト時間コスト タイプ ](assets/planned-cost-chart.png)
 
 ユーザーがタスクに割り当てられている場合、Workfrontは次の階層に従って検索します。
 
@@ -224,7 +244,7 @@ Workfrontは、次の階層に従って、所有者のユーザープロパテ�
 
 次の図は、実際のコスト階層のフローを示しています。
 
-![&#x200B; ユーザーおよび役割の実際のコスト時間コスト タイプ &#x200B;](assets/actual-cost-chart.png)
+![ ユーザーおよび役割の実際のコスト時間コスト タイプ ](assets/actual-cost-chart.png)
 
 ### ログに記録された時間の所有者とタスクに割り当てられたユーザーが同じ場合
 
