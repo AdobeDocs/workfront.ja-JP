@@ -38,10 +38,10 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d00e08bb44ff533f6bbdbbe6f932a85533514269
+source-git-commit: 79d16240fafd23700fc6dcfb297aad66747ad7cc
 workflow-type: tm+mt
-source-wordcount: '1543'
-ht-degree: 32%
+source-wordcount: '1642'
+ht-degree: 30%
 ---
 # システム環境設定を指定
 
@@ -50,6 +50,8 @@ DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH T
 -->
 
 <!--Audited: 05/2024-->
+
+{{preview-fast-release-general}}
 
 {{important-admin-console-onboard}}
 
@@ -162,6 +164,10 @@ Workfront の実装中にシステム環境設定を指定し、後で再度ア�
       <td><p>オブジェクトを一括編集する際に、必須フィールドに情報を強制的に入力するかどうかを選択できます。</p> <p>このオプションを選択した場合、一括編集モードで保存する前に、必須フィールドに値を指定する必要があります。 必須フィールドに選択した1つ以上の一括オブジェクトの値がない場合、保存は許可されません。</p> <p>このオプションを選択しない場合、必須フィールドは、ユーザーがフィールドを変更した場合にのみ適用されます。 フィールドが変更されない場合、そのフィールドはオプションとして扱われ、検証されません。</p></td>
      </tr>
      <tr>
+      <td><span class="preview">一括編集での詳細表示ロジックを有効にする</span></td>
+      <td><span class="preview"><p>オブジェクトの一括編集時に高度な表示ロジックを適用するかどうかを選択できます。 （このオプションは、高度な表示ロジックにのみ適用されます。 このロジックタイプにアクセスするには、組織がWorkflow Prime以上のパッケージに属している必要があります）。</p> <p>このオプションを選択すると、オブジェクトの一括編集中に高度な表示ロジックが評価され、適用されます。 設定されたルールと条件にもとづいて、フィールドの表示と動作を動的に制御します。</p> <p>このオプションを選択しない場合、一括選択したオブジェクトのフィールドにロジックは適用されません。</p></span></td>
+     </tr>
+     <tr>
       <td role="rowheader">Admin Console で作成されたユーザーのアクセスレベル</td>
       <td>Adobe Admin Consoleを通じてWorkfrontで作成されたユーザーに自動的に割り当てるデフォルトのアクセスレベルを選択できます。 デフォルトを設定しない場合、これらのユーザーは引き続きコントリビューターまたはリクエスターのアクセスレベルを受け取ります。 システム管理者と外部ユーザーのアクセスレベルはデフォルトでは使用できません。この設定は、Workfront Planningをスタンドアロン製品として持つ組織では使用できません。<p><b> メモ </b>: アクセス レベルがこの既定に設定されている間は、削除できません。 デフォルトのアクセスレベルを削除するには、まず別のデフォルトのアクセスレベルを選択します。</p></td>
      </tr>
@@ -172,7 +178,7 @@ Workfront の実装中にシステム環境設定を指定し、後で再度ア�
       <ul><li><b> デフォルト </b>：従来のWorkfront ストレージまたはAdobe クラウドストレージを選択</li>
       <li><b> ストレージ プロバイダー</b>の選択を許可します。これにより、Workfront オブジェクトを作成する際に、2つのストレージ タイプから選択できます。</li>
       <li><b>適用先</b>: デフォルト設定を組織全体に適用するか、特定のグループに適用するかを選択します</li>
-      <li><b>Adobe クラウドストレージに変換するポートフォリオを選択</b>: Workfront レガシーストレージからAdobe クラウドストレージに自動変換するポートフォリオを選択します。 システム環境設定を保存すると、ポートフォリオが変換されます。</li></ul>     
+      <li><b>Adobe クラウドストレージに変換するSelect ポートフォリオ </b>:Workfront レガシーストレージからAdobe クラウドストレージに自動変換するSelect ポートフォリオ。 システム環境設定を保存すると、ポートフォリオが変換されます。</li></ul>     
     Adobe クラウドストレージについて詳しくは、<a href="/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-esm.md">組織のAdobe クラウドストレージを有効にする</a>を参照してください。</td></tr>
     <tr> 
       <td role="rowheader">アドビクラウドストレージに変換するポートフォリオを選択 </td> 
