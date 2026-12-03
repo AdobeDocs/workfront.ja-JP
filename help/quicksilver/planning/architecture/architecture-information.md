@@ -21,10 +21,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
 workflow-type: tm+mt
-source-wordcount: '243'
-ht-degree: 92%
+source-wordcount: '250'
+ht-degree: 89%
 ---
 # アーキテクチャ：記事インデックス
 
@@ -58,10 +58,11 @@ Workfront プランニングを使用すると、組織が使用するオブジ�
 * [レコードタイプの設定エリアの設定](/help/quicksilver/planning/architecture/configure-record-type-settings.md)
 * [階層とパンくずリストの概要](/help/quicksilver/planning/architecture/hierarchy-and-breadcrumb-overview.md)
 * [ワークスペース階層の作成](/help/quicksilver/planning/architecture/create-workspace-hierarchies.md)
+* [依存関係の管理](/help/quicksilver/planning/architecture/manage-dependent-connections.md)
+* [レコードタイプのビジネスルールの設定](/help/quicksilver/planning/architecture/configure-business-rules.md)
 
 <div class="preview">
 
-* [依存関係の管理](/help/quicksilver/planning/architecture/manage-dependent-connections.md)
-* [レコードタイプのビジネスルールの設定](/help/quicksilver/planning/architecture/configure-business-rules.md)
+* [Adobe Workfront Planningのカスタム四半期の設定](/help/quicksilver/planning/architecture/configure-dates-and-events-for-planning.md)
 
 </div>
