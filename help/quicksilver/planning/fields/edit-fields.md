@@ -32,10 +32,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '1061'
-ht-degree: 22%
+source-wordcount: '1083'
+ht-degree: 21%
 ---
 # フィールド設定の編集
 
@@ -51,7 +51,11 @@ ht-degree: 22%
 
 Adobe Workfront Planningでは、既存のフィールドの設定を編集できます。
 
-Adobe Workfront プランニングフィールドの作成については、[フィールドの作成](/help/quicksilver/planning/fields/create-fields.md)を参照してください。
+フィールドの編集は、フィールドの作成に似ています。 Adobe Workfront プランニングフィールドの作成については、[フィールドの作成](/help/quicksilver/planning/fields/create-fields.md)を参照してください。
+
+>[!NOTE]
+>
+>フィールドを作成して保存すると、フィールドに関する一部の情報が編集できなくなります。
 
 この記事では、Workfront プランニングフィールドの設定を編集する方法について説明します。 レコードのフィールド値の編集については、[レコードの編集](/help/quicksilver/planning/records/edit-records.md)を参照してください。
 
@@ -99,7 +103,7 @@ Adobe Workfront プランニングフィールドの作成については、[フ
 </tbody> 
 </table>
 
-Workfrontのアクセス要件について詳しくは、[Workfront ドキュメント &#x200B;](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md)のアクセス要件を参照してください。
+Workfrontのアクセス要件について詳しくは、[Workfront ドキュメント ](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md)のアクセス要件を参照してください。
 
 +++     
 
@@ -187,7 +191,7 @@ Old:
   >フィールド設定が変更されたことを他のユーザーに通知しません。
 
 * 接続されたレコードから既存のルックアップフィールドを編集できます。
-* この記事の「[&#x200B; フィールド設定を編集](#edit-field-settings-1)」セクションで説明されているようにフィールドを編集するだけでなく、フィールド値を更新しながら、テーブルビューでレコードを編集する際に、1つまたは複数の選択フィールドの選択肢を編集することもできます。 詳しくは、この記事の「[&#x200B; テーブルビューでレコードを編集する際に既存の選択フィールドに新しい選択肢を追加する](#add-new-choices-to-an-existing-select-field-when-editing-records-in-the-table-view)」セクションを参照してください。
+* この記事の「[ フィールド設定を編集](#edit-field-settings-1)」セクションで説明されているようにフィールドを編集するだけでなく、フィールド値を更新しながら、テーブルビューでレコードを編集する際に、1つまたは複数の選択フィールドの選択肢を編集することもできます。 詳しくは、この記事の「[ テーブルビューでレコードを編集する際に既存の選択フィールドに新しい選択肢を追加する](#add-new-choices-to-an-existing-select-field-when-editing-records-in-the-table-view)」セクションを参照してください。
 
 <!--at production - April 10, 2025 - remove the last bullet altogether-->
 
@@ -217,7 +221,7 @@ this is not yet true, but it might come later:
 
    フィールドの列ヘッダーをダブルクリックします。
 
-   ![&#x200B; テーブルヘッダーのフィールド名の後の矢印メニューが強調表示される](assets/arrow-menu-after-name-of-field-in-table-header-highlighted.png)
+   ![ テーブルヘッダーのフィールド名の後の矢印メニューが強調表示される](assets/arrow-menu-after-name-of-field-in-table-header-highlighted.png)
 
 1. フィールドに関する情報を更新し、「**保存**」をクリックします。
 
@@ -257,7 +261,7 @@ this is not yet true, but it might come later:
 
 「新規」および「クローズ」の選択肢を持つ「ステータス」という単一選択フィールドがあり、進行中ステータスの選択肢を追加する場合があります。 次のいずれかの操作を行って、選択肢を追加できます。
 
-* フィールドの編集。 詳しくは、この記事の「[&#x200B; フィールド設定を編集](#edit-field-settings-1)」の節を参照してください。
+* フィールドの編集。 詳しくは、この記事の「[ フィールド設定を編集](#edit-field-settings-1)」の節を参照してください。
 * 以下の説明に従って、テーブルビューでレコードを編集する際に新しいオプションを追加します。
 
 レコードを編集する際に、既存の選択フィールドに新しい選択肢を追加するには、次の手順に従います。
@@ -271,7 +275,7 @@ this is not yet true, but it might come later:
 
 1. 追加する選択肢の名前を入力し、**選択肢を追加**&#x200B;をクリックします。
 
-   ![&#x200B; テーブルビューの単一選択フィールドに選択肢を追加](assets/add-choice-in-table-view-for-single-select-field.png)
+   ![ テーブルビューの単一選択フィールドに選択肢を追加](assets/add-choice-in-table-view-for-single-select-field.png)
 
    新しい選択肢は、すぐに単一選択フィールドに追加されます。
 

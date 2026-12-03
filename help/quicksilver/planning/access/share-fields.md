@@ -19,21 +19,21 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '1436'
-ht-degree: 3%
+source-wordcount: '1654'
+ht-degree: 5%
 ---
 
 # Workfront計画フィールドの共有
 
 {{planning-important-intro}}
 
-<!--
-<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">このページの情報は、まだ一般に提供されていない機能を指します。 すべてのユーザーのプレビュー環境でのみ使用できます。 リリースからプレビューの後、高速リリースを有効にしたお客様は、同じ機能を毎月実稼動環境でも使用できます。</span>
+
+<span class="preview">迅速リリースについて詳しくは、[組織での迅速リリースを有効または無効にする](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)を参照してください。</span>
+
 
 Workfront計画レコードのフィールドを他のユーザーと共有して、Adobe Workfront計画を使用する際にコラボレーションを確保できます。
 
@@ -85,7 +85,7 @@ Workfront計画レコードのフィールドを他のユーザーと共有し�
 </tbody> 
 </table>
 
-Workfrontのアクセス要件について詳しくは、[Workfront ドキュメント &#x200B;](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md)のアクセス要件を参照してください。
+Workfrontのアクセス要件について詳しくは、[Workfront ドキュメント ](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md)のアクセス要件を参照してください。
 
 +++
 
@@ -130,6 +130,25 @@ Workfrontのアクセス要件について詳しくは、[Workfront ドキュメ
 * フィールドの権限の変更は、通知をトリガーしません。
 * グローバルレコードタイプの場合、フィールド権限はすべてのセカンダリワークスペースに適用され、ローカルで調整することはできません。
 * 誰かがメインワークスペースのグローバルレコードタイプにフィールドを追加すると、プライベートビューが作成されます。  このビューには、セカンダリグローバルレコードワークスペースからアクセスできません。 セカンダリワークスペースでグローバルレコードを新しいビューで開く必要があります。追加されたフィールドは、権限が制限されていない場合、非表示フィールドとして表示されます。
+
+<div class="preview">
+
+* ユーザーが通貨タイプのフィールドにアクセスする前に、アクセスレベルで財務データにアクセスすることを要求できます。
+
+  次に、財務データへのアクセスに必要なアクセスと、フィールドで受け取る権限のリストを示します。
+
+  * **権限は必要ありません**: フィールドにアクセスするために財務データへのアクセスは必要ありません。
+  * **一般**: **一般財務を表示** アクセス権を持っている場合、フィールドを表示できます。が&#x200B;**一般財務を編集**&#x200B;している場合、フィールド値を編集できます。
+  * **請求**: **請求レートを表示** アクセス権を持っている場合、フィールドを表示できます。ユーザーが&#x200B;**請求レートを編集**&#x200B;している場合、フィールド値を編集できます。
+  * **コスト**: **表示コスト率** アクセス権を持っている場合、フィールドを表示できます。が&#x200B;**コスト率を編集**&#x200B;している場合、フィールド値を編集できます。
+
+  >[!NOTE]
+  >
+  >通貨タイプのフィールドのみが財務データに対する権限を必要とします。 詳しくは、[財務データへのアクセス権の付与](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md)を参照してください。
+
+  詳しくは、[フィールドの作成](/help/quicksilver/planning/fields/create-fields.md)を参照してください。
+
+  </div>
 
 
 <!--

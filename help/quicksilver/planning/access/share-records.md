@@ -30,19 +30,19 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0bcb6ef2abbf3789339af27119422ef413cd6eef
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '1735'
+source-wordcount: '2139'
 ht-degree: 7%
 ---
 <!--update metadata with real information at release-->
 
 # レコードの共有
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+
+<span class="preview">このページでハイライト表示されている情報は、まだ一般に利用できない機能を示します。 すべてのユーザーのプレビュー環境でのみ使用できます。 リリースからプレビューの後、高速リリースを有効にしたお客様は、同じ機能を毎月実稼動環境でも使用できます。</span>\
+<span class="preview">迅速リリースについて詳しくは、[組織での迅速リリースを有効または無効にする](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)を参照してください。</span>
+
 
 {{planning-important-intro}}
 
@@ -52,7 +52,7 @@ Adobe Workfront Planningのレコードタイプで、個々のレコードに�
 
 * レコードへのリンクを共有します。
 
-  詳しくは、[&#x200B; リンクを使用したレコードの共有](/help/quicksilver/planning/records/share-records.md)を参照してください。
+  詳しくは、[ リンクを使用したレコードの共有](/help/quicksilver/planning/records/share-records.md)を参照してください。
 
 * ワークスペースとレコードタイプを共有することで、ワークスペース内のすべてのレコードを他のユーザーと共有できます。
 
@@ -151,18 +151,17 @@ maybe use the Share record types as example here and touch on the same points: h
 * ワークスペースまたはレコードタイプに対する権限を持たないユーザーとレコードを共有することはできません。
 
   ワークスペース内にいないユーザーとレコードを共有すると、レコードは自動的にワークスペースに追加されます。
+* 誰かがレコードへのリンクをユーザーと共有し、ユーザーがレコードを表示する権限を付与しなかった場合、そのレコードを表示する権限をリクエストできます。 ユーザーがレコードが存在するワークスペースのメンバーである場合、リクエストはレコード所有者に送信されます。 ユーザーがレコードが有効なワークスペースのメンバーでない場合、その権限リクエストはワークスペースマネージャーに送信されます。
+* レコードを初めて共有した場合だけでなく、レコードに対する権限が変更された場合、ユーザーには電子メールやアプリ内の通知が届きます。
 * レコードへのユーザーのアクセスは、次の3つの設定の組み合わせによって決定されます。
 
   * その権限は、レコードタイプとワークスペースから継承されます
   * レコード共有ボックスに個別に追加された権限
-  * ワークスペース内の&#x200B;**全員が**&#x200B;設定を表示できます。
+  * ワークスペース内の全員がレコードを表示できるように、**ワークスペース内の全員が**&#x200B;を表示できます（デフォルトで選択されています）
 
-    これにより、ワークスペース内の全員がレコードを表示できるようになります
+    または
 
-    <!--
-      Cannot do this on a record: 
-      * **Only invited people can access**: This is selected by default and allows restricting access to the record to specific people. 
-      -->
+    <span class="preview">招待されたユーザーのみが&#x200B;**にアクセスできます。これにより、レコードへのアクセスを特定のユーザーに制限できます。**&#x200B;レコードの共有に招待するには、ユーザーがワークスペースに存在する必要があります。 </span>
 
 * ユーザーとレコードを共有すると、デフォルトでは、レコードタイプと同じ権限で追加されます。
 
@@ -180,6 +179,14 @@ maybe use the Share record types as example here and touch on the same points: h
   例えば、レコードが表示権限を持つユーザーと共有され、管理アクセス権を持つグループに割り当てられている場合、そのレコードに対する管理権限を受け取ります。
 
 * 接続されたレコードの数式フィールドまたはルックアップフィールドが、権限のないレコードのフィールドに基づいている場合、レコード内のどの要素にアクセスできないかを正しく計算できます。
+
+* ユーザーがレコードに対する権限を持っていない場合、次も発生します。
+
+  * <span class="preview">権限の継承がレコードに対してオフになっていて、設定&#x200B;**招待されたユーザーのみがアクセスできる**&#x200B;が選択されていて、ユーザーが個別に追加されていない場合、アクセス権はありません。</span>
+  * 接続フィールドでは、制限されたレコードはピッカーに表示されず、ユーザーが表示できるレコードのみが一覧表示されます。
+  * 他のユーザーが既に制限付きレコードを接続している場合、そのユーザーには表示されません。 フィールドをクリックすると、制限された項目が接続されているというメッセージを含むアイコンが表示されます。
+  * 制限付きレコードを使用するフィルターには、名前の代わりに「制限付きレコード」が表示されます。
+  * 接続フィールドでグループ化すると、グループヘッダーに「制限付きレコード」が表示されます。
 
   <!--
    Not possible: 
@@ -234,15 +241,10 @@ Lilit is checking on this, it is not working correctly
    >
    >異なるワークスペースに追加されたレコードに対して、権限を共有することはできません。 レコードを一括共有する場合、レコードはすべて同じワークスペースで作成する必要があります。
 
-1. （オプション） ワークスペース内の全員が&#x200B;**表示できる** オプションがデフォルトで選択されています。  ワークスペースおよびレコードタイプに対する&#x200B;**ビュー**&#x200B;以上の権限を持つユーザーはすべて、レコードに対して同じ権限を持ちます。 ワークスペースへのアクセス権を持つすべてのユーザーに対する権限を制限することはできません。
-
-   <!--
-   Replace the point above with this at record-level permissions re-release: 
-   1. (Optional and conditional) In the Production environment, the **Everyone in the workspace can view** option is selected by default.  All users that have **View** or higher permissions to the workspace and record type have the same permissions to the record. You cannot restrict permissions for all users with access to the workspace.
-   1. <span class="preview">(Optional and conditional) In the Preview environment, expand the **Everyone in the workspace can view** drop-down menu (which is selected by default), and select **Only invited people can access**, then add the names of people, teams, roles, groups, or companies in the **Grant access to this record** box  and specify the level of access. </span>
-      <span class="preview">No one in the workspace will have access the record by default, and only the people you specify here will have access to the record. </span>
-      <span class="preview">Users you share a record with must have permissions to the workspace and the record type. </span>
-   -->
+1. （オプションおよび条件付き）実稼動環境では、**ワークスペース内のすべてのユーザーが表示できる** オプションがデフォルトで選択されています。  ワークスペースおよびレコードタイプに対する&#x200B;**ビュー**&#x200B;以上の権限を持つユーザーはすべて、レコードに対して同じ権限を持ちます。 ワークスペースへのアクセス権を持つすべてのユーザーに対する権限を制限することはできません。
+1. <span class="preview"> （オプションおよび条件付き）プレビュー環境で、**ワークスペース内のすべてのユーザーが表示できる** ドロップダウンメニュー（デフォルトで選択されています）を展開し、**招待されたユーザーのみが**&#x200B;にアクセスできます。次に、**このレコードへのアクセス権を付与** ボックスにユーザー、チーム、役割、グループ、または会社の名前を追加し、アクセスレベルを指定します。 </span>
+   <span class="preview"> ワークスペース内の誰もデフォルトでレコードにアクセスできず、ここで指定したユーザーのみがレコードにアクセスできます。 </span>
+   <span class="preview"> レコードを共有するユーザーには、ワークスペースとレコードタイプに対する権限が必要です。</span>
 
 1. （オプション）「**から権限を継承」オプションの下にあるユーザーのアバターをクリックして、ワークスペースから権限を継承するユーザー、チーム、グループ、企業、またはジョブロールを表示します。<!--logged bug to move "Permissions" to lowercase-->**
 
@@ -308,7 +310,7 @@ Lilit is checking on this, it is not working correctly
    * The workspace, if they had not had permissions to the workspace before the record was shared with them.
    -->
 
-   詳しくは、[Adobe Workfront計画通知：記事インデックス &#x200B;](/help/quicksilver/planning/notifications/notifications-information.md)を参照してください。
+   詳しくは、[Adobe Workfront計画通知：記事インデックス ](/help/quicksilver/planning/notifications/notifications-information.md)を参照してください。
 
 
 1. （オプション）コピーしたリンクを他のユーザーと共有します。
@@ -317,7 +319,7 @@ Lilit is checking on this, it is not working correctly
 
    レコードタイプを表示するには、レコードタイプに対する権限が必要です。
 
-   詳細については、「[&#x200B; リンクを使用してレコードを共有する](/help/quicksilver/planning/records/share-records.md)」も参照してください。
+   詳細については、「[ リンクを使用してレコードを共有する](/help/quicksilver/planning/records/share-records.md)」も参照してください。
 
 
 ## レコードへの権限の削除
@@ -342,7 +344,7 @@ Lilit is checking on this, it is not working correctly
    **共有** ボックスが開きます。
 1. 権限を削除するユーザー、グループ、チーム、会社、または担当業務を見つけ、権限ドロップダウンメニューを名前右側に展開し、**削除**&#x200B;をクリックします。
 
-   ![&#x200B; レコードの権限を削除](assets/remove-option-on-record-sharing-drop-down.png)
+   ![ レコードの権限を削除](assets/remove-option-on-record-sharing-drop-down.png)
 
 1. 「**保存**」をクリックします。
 
