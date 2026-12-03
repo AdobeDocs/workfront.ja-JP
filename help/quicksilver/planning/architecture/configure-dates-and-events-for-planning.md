@@ -5,10 +5,10 @@ feature: Workfront Planning
 role: User, Admin
 author: Alina
 recommendations: noDisplay, noCatalog
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '1376'
-ht-degree: 12%
+source-wordcount: '1495'
+ht-degree: 11%
 ---
 <!--add to TOC-->
 <!--add to miniTOC-->
@@ -50,7 +50,7 @@ Workfront管理者は、Adobe Workfront Planningのカスタムイベントカ�
 >
 >この記事では、会社がワークフローパッケージに加えてWorkfront計画パッケージを購入した際に、カスタム四半期、週、日付およびイベントを設定する方法について説明します。 ここで説明する機能は、Planning パッケージを含まない別のパッケージとして購入した場合、Workfrontでは使用できません。
 >
->組織がPlanning パッケージを購入していない場合のWorkfront Planningのカスタム四半期の設定について詳しくは、[&#x200B; カスタム四半期の有効化](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md)を参照してください。
+>組織がPlanning パッケージを購入していない場合のWorkfront Planningのカスタム四半期の設定について詳しくは、[ カスタム四半期の有効化](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md)を参照してください。
 
 
 ## アクセス要件
@@ -133,13 +133,17 @@ Workfront管理者は、Adobe Workfront Planningのカスタムイベントカ�
 
 1. （オプションおよび条件付き）Workfront Planningでカスタム四半期および週を表示するには、レコードタイプページに移動してタイムラインビューを開きます。 ビューには、新しいカスタム四半期と週が表示されます。
 
+   >[!TIP]
+   >
+   >設定した場合は、ページを更新する必要がある場合があります。
+
+
    詳しくは、[タイムラインビューの管理](/help/quicksilver/planning/views/manage-the-timeline-view.md)を参照してください。
 
    >[!IMPORTANT]
    >
    > 四半期の間にギャップまたは重複がある場合は、カスタム四半期を保存できません。
-   >![重複の警告があるカスタム四半期](assets/custom-quarters-with-overlap-warning-red-outline.png)
-   >四半期間のギャップと重複は、[!DNL Workfront]人のお客様に対してのみ許可されます。
+   >![重複警告を含むカスタム四半期](assets/custom-quarters-with-overlap-warning-red-outline.png)
 
    <!--
     1. (Optional and conditional) If your company purchased only [!DNL Workfront], without [!DNL Workfront Planning], create a reporting element that refers to the fiscal quarters.
@@ -154,7 +158,7 @@ Workfront管理者は、Adobe Workfront Planningのカスタムイベントカ�
 
    詳しくは、[タイムラインビューの管理](/help/quicksilver/planning/views/manage-the-timeline-view.md)を参照してください。
 
-   Workfrontでのカスタム四半期の表示について詳しくは、[&#x200B; カスタム四半期の有効化](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md)を参照してください。
+   Workfrontでのカスタム四半期の表示について詳しくは、[ カスタム四半期の有効化](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md)を参照してください。
 
 <div class="preview">
 
@@ -174,6 +178,8 @@ Workfront管理者は、Adobe Workfront Planningのカスタムイベントカ�
 #### カスタム四半期の設定
 
 1. 前述のように&#x200B;**日付とイベント**&#x200B;の設定を開始し、**カスタム四半期**&#x200B;をクリックします。
+
+   ![計画用のカスタム四半期](assets/custom-quarters-in-setup-dates-and-times-for-planning.png)
 
 1. カスタム四半期の名前を入力します。 例えば、「2021年度第1四半期」とします。
 1. カスタム四半期の開始日と終了日を選択します。
@@ -212,20 +218,23 @@ Workfront管理者は、Adobe Workfront Planningのカスタムイベントカ�
 
    詳しくは、[タイムラインビューの管理](/help/quicksilver/planning/views/manage-the-timeline-view.md)を参照してください。
 
-   Workfrontでのカスタム四半期の表示について詳しくは、[&#x200B; カスタム四半期の有効化](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md)を参照してください。
+   Workfrontでのカスタム四半期の表示について詳しくは、[ カスタム四半期の有効化](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md)を参照してください。
 
 
 #### 地域の祝日の設定
 
 1. 上記のように&#x200B;**日付とイベント**&#x200B;の設定を開始し、**地域の祝日**&#x200B;をクリックします。
 
-   ![&#x200B; セットアップの祝日](assets/regional-holidays-in-setup.png)
+   ![ セットアップの祝日](assets/regional-holidays-in-setup.png)
 
-1. 「**未選択のカレンダー**」検索ボックスに国の名前を入力し、「+」アイコンをクリックして「選択したカレンダー」リストに追加します。
+1. 「**未選択のカレンダー**」検索ボックスに国の名前を入力し、「+」アイコンをクリックして「**選択したカレンダー**」リストに追加するか、カレンダーに追加する個々の休日を選択します。
 
-   右側のカレンダープレビューでは、そのカレンダーに関連付けられた休日が表示されます。
+   右側のカレンダープレビューでは、選択したカレンダーまたは休日に関連付けられた休日が表示されます。
 
    Workfrontは使用可能なカレンダーを設定し、編集できません。
+1. （オプション）選択したカレンダーのいずれかを展開し、含めない休日の選択を解除します。
+
+   カレンダーは自動的に保存されます。
 
 1. **メインメニュー** > **計画** > ワークスペース > レコードタイプ > タイムラインビューに移動して、タイムラインビューの上部に「**休日とイベント**」セクションを表示します。 ビューの&#x200B;**設定**&#x200B;でこのセクションを表示するには、選択する必要があります。
 
@@ -235,7 +244,7 @@ Workfront管理者は、Adobe Workfront Planningのカスタムイベントカ�
 
 1. 前述のように&#x200B;**日付とイベント**&#x200B;の設定を開始し、**カスタムイベント**&#x200B;をクリックします。
 
-   セットアップの![&#x200B; カスタムイベント &#x200B;](assets/custom-events-in-setup.png)
+   セットアップの![ カスタムイベント ](assets/custom-events-in-setup.png)
 
 1. 次のいずれかの操作を行います。
 
@@ -246,8 +255,13 @@ Workfront管理者は、Adobe Workfront Planningのカスタムイベントカ�
      >カスタムイベントカレンダーはデフォルトで使用できますが、管理者は名前を変更できます。
    * **ドロップダウンメニュー**&#x200B;から、別のカレンダーを選択するか、**新しいイベントカレンダー**&#x200B;をクリックして1つを作成します。 **名前**&#x200B;を追加し、**作成**&#x200B;をクリックします。
    * 「**ファイルをアップロード**」をクリックして、イベントを含むCSV、Excel、またはiCalendar （.ics）ファイルを追加します。
+   * カレンダーの日をダブルクリックして、**新しいイベント** ボックスを開き、カスタムイベントを追加し、**名前**、**イベントカレンダー**、**色**、**開始日**、**終了日**&#x200B;を選択して保存します。
 
    右側のカレンダープレビューで、選択したカレンダーのイベントが表示されます。
+
+   カレンダーは自動的に保存されます。
+1. （オプション）カレンダーからイベントを削除するには、カレンダーの左側にあるリストのイベント名にカーソルを合わせ、**詳細** > **削除**&#x200B;をクリックします。 イベントは直ちにカレンダーから削除され、復元できません。
+
 1. **メインメニュー** > **計画** > ワークスペース > レコードタイプ > タイムラインビューに移動して、タイムラインビューの上部に「**休日とイベント**」セクションを表示します。 ビューの&#x200B;**設定**&#x200B;でこのセクションを表示するには、選択する必要があります。
 
    詳しくは、[タイムラインビューの管理](/help/quicksilver/planning/views/manage-the-timeline-view.md)を参照してください。

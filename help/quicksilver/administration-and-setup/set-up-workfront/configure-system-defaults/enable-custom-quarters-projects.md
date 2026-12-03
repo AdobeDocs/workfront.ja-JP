@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '543'
+source-wordcount: '550'
 ht-degree: 37%
 ---
 # Workfront プロジェクトのカスタム四半期を有効にする
@@ -73,7 +73,7 @@ ht-degree: 37%
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] ライセンス</td> 
-   <td><p>[!UICONTROL Workflow Standard]または[!UICONTROL Workfront プラン &#x200B;] ライセンス</p>
+   <td><p>[!UICONTROL Workflow Standard]または[!UICONTROL Workfront プラン ] ライセンス</p>
        <p></p></td>
   </tr> 
   <tr> 
@@ -140,7 +140,7 @@ When we release fiscal weeks, replace the table above with this:
 
 1. 実稼動環境で、**[!UICONTROL カスタム四半期]**&#x200B;をクリックします。
 
-1. <span class="preview"> （条件）プレビュー環境で、**[!UICONTROL 日付とイベント &#x200B;]**</span>をクリックします
+1. <span class="preview"> （条件）プレビュー環境で、**[!UICONTROL 日付とイベント]**.</span>をクリックします
 
    <span class="preview">**カスタム四半期** ページが&#x200B;**日付とイベント** セクションで開きます。</span>
 
@@ -149,7 +149,7 @@ When we release fiscal weeks, replace the table above with this:
 1. 「2021 年度第 1 四半期」などのカスタム四半期の名前を入力します。
 1. カスタム四半期の開始日と終了日を選択します。
 
-   ![&#x200B; カスタム四半期](assets/custom-quarters-nwe.png)
+   ![ カスタム四半期](assets/custom-quarters-nwe.png)
 
 1. （オプション）「**[!UICONTROL カスタム四半期を追加]**」をクリックして、システムにカスタム四半期を追加します。
 
@@ -157,13 +157,13 @@ When we release fiscal weeks, replace the table above with this:
    >
    > 会社が[!DNL Workfront Planning]を購入した場合、四半期の間にギャップまたは重複がある場合は、カスタム四半期を保存できません。
    >![重複の警告があるカスタム四半期](assets/custom-quarters-with-overlap-warning.png)
-   >四半期間のギャップと重複は、[!DNL Workfront]人のお客様に対してのみ許可されます。
+   >四半期間のギャップと重複は、Planning パッケージを持たない顧客に対してのみ[!DNL Workfront]許可されます。
 
 1. （オプションおよび条件付き）会社が[!DNL Workfront Planning]なしで[!DNL Workfront]のみを購入した場合は、会計四半期を参照するレポート要素を作成します。
 
-   **例：**&#x200B;[!UICONTROL プロジェクト]リストのフィルターを作成し、カスタム四半期を参照するプロジェクトの予定完了日を含めます。
+   **例：**[!UICONTROL プロジェクト]リストのフィルターを作成し、カスタム四半期を参照するプロジェクトの予定完了日を含めます。
 
-   ![&#x200B; カスタム四半期を含むプロジェクトフィルター](assets/example-of-project-filter-with-custom-quarters.png)
+   ![ カスタム四半期を含むプロジェクトフィルター](assets/example-of-project-filter-with-custom-quarters.png)
 
    「今四半期」、「次四半期」、「前四半期」の参照は、カスタム四半期の新しい参照に置き換えられます。
 

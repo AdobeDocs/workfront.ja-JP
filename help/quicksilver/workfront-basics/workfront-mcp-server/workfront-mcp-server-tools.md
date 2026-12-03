@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 11925c0d9486b2714e0e33b99866fcdd45a536c3
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '3776'
+source-wordcount: '3755'
 ht-degree: 5%
 ---
 
@@ -162,7 +162,7 @@ AI エージェンティックプラットフォームがWorkfront アイテム�
 | --- | --- | --- | --- |
 | 名前でプロジェクトを検索 | `approvals_find_project_by_name` | 2026年8月13日（PT）に削除されました。 代わりに`insights_find_id_by_name`を使用してください。 このツールは、システム全体で名前の一部が一致するWorkfront プロジェクトを検索しました。 | 読み取り |
 | 所有者によるプロジェクトの取得 | `approvals_get_projects_by_owner` | 2026年8月13日（PT）に削除されました。 代わりに`insights_find_workfront_data`を使用してください。 このツールには、呼び出し元ユーザーがオーナーであるWorkfront プロジェクトが一覧表示されます。 | 読み取り |
-| 現在のユーザーを取得 | `approvals_get_current_user` | 2026年8月13日（PT）に削除されました。 このツールは、名前、ユーザーID、ホームチーム名、ホームチーム IDなど、呼び出し元ユーザーのWorkfront IDを返しました。 同様の機能については、「インサイトツールで現在のユーザーを取得[&#128279;](#insights-tools)」を参照してください。 | 読み取り |
+| 現在のユーザーを取得 | `approvals_get_current_user` | 2026年8月13日（PT）に削除されました。 このツールは、名前、ユーザーID、ホームチーム名、ホームチーム IDなど、呼び出し元ユーザーのWorkfront IDを返しました。 同様の機能については、「インサイトツールで現在のユーザーを取得](#insights-tools)」を参照してください。[ | 読み取り |
 
 ## プランニングツール
 
@@ -252,24 +252,22 @@ AI エージェンティックプラットフォームがWorkfront アイテム�
 
 <div class="preview">
 
-### プランニングカレンダー
-
-ツールは、設定の「日付と時間」セクションにあるプランニングの地域の休日とカスタムイベントを参照します。
+### 地域の休日とカスタムイベントの計画の日付と時間カレンダー
 
 | タイトル | ツール名 | 機能 | アクション |
 | ------- | ----------- | -------------- | -------- |
-| カレンダーリスト | planning_get_calendar_list | カレンダーのリストを返します。 | 読み取り |
-| ホリデーカレンダーがある国を探す | planning_get_holiday_countries | 休暇カレンダーで使用可能な国を返します。 | 読み取り |
-| 休日のプレビュー | planning_preview_holidays | カレンダーに追加される前に、休日をプレビューします。 | 読み取り |
-| 休日を探す | planning_get_calendar_holidays | カレンダーの休日を返します。 | 読み取り |
-| カレンダーのタイムラインを検索 | planning_get_calendar_timeline | カレンダーのタイムラインを返します。 | 読み取り |
-| カレンダーイベントの検索 | planning_search_calendar_events | カレンダー内のイベントを検索します。 | 読み取り |
-| カレンダーの作成 | planning_create_calendar | カレンダーを作成します。 | 編集 |
-| カレンダーの更新 | planning_update_calendar | カレンダーを更新します。 | 編集 |
-| カレンダーの削除 | planning_delete_calendar | カレンダーを削除します。 | 編集 |
-| カレンダーイベントの作成 | planning_create_calendar_events | 1つ以上のカレンダーイベントを作成します。 | 編集 |
-| カレンダーイベントの更新 | planning_update_calendar_event | カレンダーイベントを更新します。 | 編集 |
-| カレンダーイベントの削除 | planning_delete_calendar_events | 1つ以上のカレンダーイベントを削除します。 | 編集 |
+| カレンダーリスト | `planning_get_calendar_list` | カレンダーのリストを返します。 | 読み取り |
+| ホリデーカレンダーがある国を探す | `planning_get_holiday_countries` | 休暇カレンダーで使用可能な国を返します。 | 読み取り |
+| 休日のプレビュー | `planning_preview_holidays` | カレンダーに追加される前に、休日をプレビューします。 | 読み取り |
+| 休日を探す | `planning_get_calendar_holidays` | カレンダーの休日を返します。 | 読み取り |
+| カレンダーのタイムラインを検索 | `planning_get_calendar_timeline` | カレンダーのタイムラインを返します。 | 読み取り |
+| カレンダーイベントの検索 | `planning_search_calendar_events` | カレンダー内のイベントを検索します。 | 読み取り |
+| カレンダーの作成 | `planning_create_calendar` | カレンダーを作成します。 | 編集 |
+| カレンダーの更新 | `planning_update_calendar` | カレンダーを更新します。 | 編集 |
+| カレンダーの削除 | `planning_delete_calendar` | カレンダーを削除します。 | 編集 |
+| カレンダーイベントの作成 | `planning_create_calendar_events` | 1つ以上のカレンダーイベントを作成します。 | 編集 |
+| カレンダーイベントの更新 | `planning_update_calendar_event` | カレンダーイベントを更新します。 | 編集 |
+| カレンダーイベントの削除 | `planning_delete_calendar_events` | 1つ以上のカレンダーイベントを削除します。 | 編集 |
 
 </div>
 

@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: aa951653bbba2ceb5089f5533ef1391f64d10410
+source-git-commit: 8e8deaaa9d038d89357106662ce041c56feb0b51
 workflow-type: tm+mt
-source-wordcount: '1537'
-ht-degree: 88%
+source-wordcount: '1589'
+ht-degree: 82%
 ---
 # 監査ログの概要
 
@@ -80,6 +80,7 @@ Adobe Workfront 管理者は、以下に説明する監査ログを使用して�
 
 ## 監査ログのタイプと、それらをトリガーするアクション
 
+* [すべてのログタイプ](#all-log-types)
 * [アクセスレベル](#access-level)
 * [ビジネスプロファイル](#business-profiles)
 * [ビジネスルール](#business-rules)
@@ -98,6 +99,20 @@ Adobe Workfront 管理者は、以下に説明する監査ログを使用して�
 * [タスクと問題の設定](#tasks-issues-preferences)
 * [ユーザー](#user)
 <!--* [Login Attempt](#login-attempt) -->
+
+### すべてのログタイプ
+
+監査ログには、次の情報が記録されます。
+
+* ログインの成功
+* 明示的ログアウト
+* Workfrontが処理したログイン失敗イベント（Adobe Admin Console オンボーディング後に認証サービスから受信したイベントを含む）。
+
+適用範囲は、認証フローによって異なります。 これらのログは、失敗したAdobe IMSや外部ID プロバイダー認証の試みの完全な記録ではなく、すべてのセッションの有効期限や終了が必ずしも記録されるわけではありません。
+
+エントリは、ブラウザーをモバイルアクティビティと区別するものではなく、必ずしも新しいインタラクティブログインを表すものではありません。
+
+Workfront管理者が別名でログインを使用すると、結果として表示されるログイン監査エントリには、個々のユーザー名ではなく「ユーザー名」フィールドに「システム」と表示されます。 システムアトリビューションは、他のシステムコンテキストイベントにも使用され、それ自体では「別名でログイン」アクションを識別しません。
 
 ### アクセスレベル {#access-level}
 
@@ -126,7 +141,7 @@ Adobe Workfront 管理者は、以下に説明する監査ログを使用して�
 
 ### ビジネスルール
 
-ビジネスルールは、Ultimate Workfront パッケージを購入したお客様のみが使用できます。 詳しくは、[&#x200B; ビジネスルールの作成と編集](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/business-rules.md)を参照してください。
+ビジネスルールは、Ultimate Workfront パッケージを購入したお客様のみが使用できます。 詳しくは、[ ビジネスルールの作成と編集](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/business-rules.md)を参照してください。
 
 ユーザーが次のいずれかの操作を行うと、システムはビジネスルール監査ログエントリを生成します。
 
@@ -233,7 +248,7 @@ Adobe Workfront 管理者は、以下に説明する監査ログを使用して�
 * カスタムセクションの名前または説明を変更
 * カスタムセクションの削除
 
-カスタムフォームのカスタムセクションについて詳しくは、[&#x200B; カスタムフォームの作成](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)を参照してください。
+カスタムフォームのカスタムセクションについて詳しくは、[ カスタムフォームの作成](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)を参照してください。
 
 ### 為替レート {#exchange-rate}
 
@@ -277,21 +292,29 @@ Adobe Workfront 管理者は、以下に説明する監査ログを使用して�
 
 担当業務の設定について詳しくは、[担当業務の作成と管理](../../../administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md)を参照してください。
 
-### ログイン試行 {#login-attempt}
-
-<!--Delete me October 2026-->
-
 <!--
-I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this is still working, so I made the note available again
+
+### Login Attempt {#login-attempt}
+
+this filter was removed, no longer visible in the UI; however this information is still visible if you choose "All Log Types", so I moved what Garnik Nersisyan told me to update here to that section instead - see slack - https://workfront.slack.com/archives/CK10D8X53/p1795437469739109?thread_ts=1795162441.606009&cid=CK10D8X53
 -->
 
-ユーザーが次のいずれかの操作を行うと、システムはログイン試行監査ログエントリを生成します。
+<!--
+Old note for this section:
+Delete me October 2026
+-->
 
-* （ブラウザーおよびモバイルアプリで）Workfront でのログイン、ログアウト、またはログインの試行に失敗する
-* Workfrontとの統合（Slack用Workfrontなど）でログインに失敗したり、ログアウトしたりします。
-* Workfront API へのログインとログアウト
+<!--
+Old text, Garnik asked me to replace it with the below text instead:
 
-Workfront 管理者が別のユーザーとしてログインする機能を使用した場合は、ログイン試行ログに記録されません。
+The system generates a Login Attempt audit log entry when a user does one of the following actions:
+
+* Logs in, logs out, or fails a login attempt in Workfront (in a browser and in the mobile app)
+* Logs in, logs out, or fails a login attempt in any Workfront integration (such as Workfront for Slack)
+* Logs in or logs out of the Workfront API
+
+Login Attempt Logs do not record when a Workfront administrator uses the Log In As feature.
+-->
 
 <!--
 
@@ -301,6 +324,23 @@ I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this 
 >
 >Because all organizations have been onboarded to the Adobe Admin Console, this feature is no longer available.See your network or IT administrator if you need more information.
 -->
+
+<!-- 
+this info is valid, per Garnik, but needs to be under All Log Types; I moved it there: 
+
+The audit logs record the following: 
+
+* A successful login
+* An explicit logout
+* A failed-login event processed by Workfront, including events received from its authentication service after Adobe Admin Console onboarding.
+
+Coverage depends on the authentication flow. These logs are not a complete record of failed Adobe IMS or external identity-provider authentication attempts, and not every session expiration or termination is necessarily recorded. 
+
+Entries do not distinguish browser from mobile activity and do not necessarily represent a fresh interactive login.
+
+When a Workfront administrator uses Log In As, the resulting login audit entry displays System in the User Name field rather than an individual user's name. System attribution is also used for other system-context events and does not, by itself, identify a Log In As action.
+-->
+
 
 ### 優先度 {#priority}
 
