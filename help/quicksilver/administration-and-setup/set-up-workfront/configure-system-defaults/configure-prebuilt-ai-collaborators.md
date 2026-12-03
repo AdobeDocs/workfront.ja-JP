@@ -76,7 +76,7 @@ Work Agentを設定する際に、事前構築済みのAI Collaboratorを設定�
 
 **コラボレーターを追加** ページから事前構築済みのAI コラボレーターを有効にします。 **Adobe Native Collaborators**&#x200B;で、**受注コーディネーター**&#x200B;または&#x200B;**CX Coworker**&#x200B;など、設定する共同作業者をクリックします。 一部の事前構築済みの共同作業者は、**すぐに使用できる**&#x200B;の下にリストされ、切り替えスイッチを使用してオンにします。
 
-詳細とトリガー領域の手順については、[ プレビュー環境での共同作業者の設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)を参照してください。
+詳細とトリガー領域の手順については、[&#x200B; プレビュー環境での共同作業者の設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)を参照してください。
 
 </div>
 
