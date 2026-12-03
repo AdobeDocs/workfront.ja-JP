@@ -85,7 +85,7 @@ Workfront計画レコードのフィールドを他のユーザーと共有し�
 </tbody> 
 </table>
 
-Workfrontのアクセス要件について詳しくは、[Workfront ドキュメント ](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md)のアクセス要件を参照してください。
+Workfrontのアクセス要件について詳しくは、[Workfront ドキュメント &#x200B;](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md)のアクセス要件を参照してください。
 
 +++
 
@@ -135,7 +135,7 @@ Workfrontのアクセス要件について詳しくは、[Workfront ドキュメ
 
 * ユーザーが通貨タイプのフィールドにアクセスする前に、アクセスレベルで財務データにアクセスすることを要求できます。
 
-  詳しくは、[ フィールドの作成](/help/quicksilver/planning/fields/create-fields.md)記事の「通貨」の節を参照してください。
+  詳しくは、[&#x200B; フィールドの作成](/help/quicksilver/planning/fields/create-fields.md)記事の「通貨」の節を参照してください。
 
   >[!NOTE]
   >
