@@ -27,7 +27,7 @@ ht-degree: 2%
 
 この記事では、2027年第1四半期リリース中にWorkfront Planningでリリースされる機能について説明します。
 
-Adobe Workfront計画でリリースされたすべての機能の一覧については、[Adobe Workfront計画リリースアクティビティ：記事インデックス ](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md)を参照してください。
+Adobe Workfront計画でリリースされたすべての機能の一覧については、[Adobe Workfront計画リリースアクティビティ：記事インデックス &#x200B;](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md)を参照してください。
 
 ## リクエストフォームのタイトルと説明をフォームビルダーで直接編集できます
 
@@ -64,7 +64,7 @@ Adobe Workfront計画でリリースされたすべての機能の一覧につ�
 * ページヘッダーのルックアンドフィールを再設計
 * リクエストフォームを検索するための検索ボックスに「**+ リクエスト**」ボタンが追加されました
 
-詳しくは、[ レコードを作成するためのAdobe Workfront計画リクエストの送信](/help/quicksilver/planning/requests/submit-requests.md)を参照してください。
+詳しくは、[&#x200B; レコードを作成するためのAdobe Workfront計画リクエストの送信](/help/quicksilver/planning/requests/submit-requests.md)を参照してください。
 
 ## GenStudioのアクティベーションにおけるネイティブなブランド接続フィールド
 
@@ -103,7 +103,7 @@ Workfront MCP サーバーのプランニングカレンダーツールを使用
 
 システム管理者は、Workfront計画パッケージを購入した際に、セットアップ領域で共有イベントカレンダーを設定できるようになりました。 これには、地域の祝日、会計四半期、カスタムイベントカレンダーが含まれます。 カスタムイベントは、CSVまたはExcel ファイルから一括でインポートできます。 Workfrontでは、祝日とカスタムイベントは表示されません。 これらは、組織全体のプランニングタイムラインおよびカレンダービューでのみ表示されます。
 
-詳しくは、[ カスタム四半期、日付、イベントの設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md)を参照してください。
+詳しくは、[&#x200B; カスタム四半期、日付、イベントの設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md)を参照してください。
 
 ## レコードタイプのレコード設定領域のレコード権限と再設計に粒度を追加する
 
@@ -122,7 +122,7 @@ Workfront MCP サーバーのプランニングカレンダーツールを使用
 * レコードにデフォルトの権限を付与するために、レコードタイプの「レコード設定」領域を再設計しました。
 * レコードにデフォルトの権限を付与するためのワークスペースの「レコードタイプ」領域を削除しました。
 
-詳しくは、[ レコードの共有](/help/quicksilver/planning/access/share-records.md)および[ レコードのデフォルト権限の設定](/help/quicksilver/planning/access/set-default-record-permissions.md)を参照してください。
+詳しくは、[&#x200B; レコードの共有](/help/quicksilver/planning/access/share-records.md)および[&#x200B; レコードのデフォルト権限の設定](/help/quicksilver/planning/access/set-default-record-permissions.md)を参照してください。
 
 ## Planningで財務フィールドを編集するために必要な財務データ
 
@@ -204,7 +204,7 @@ Workfront PlanningとWorkflowの両方を使用している組織の場合、レ
 >
 >セカンダリワークスペースから共有されたビューは、それらのワークスペースで作成されたフィールドが含まれている場合、他のワークスペースではアクセスできません。 プライマリワークスペースで作成されたフィールドのみが、他のワークスペースで表示されます。
 
-詳しくは、[ クロスワークスペースレコードタイプの概要](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md)を参照してください。
+詳しくは、[&#x200B; クロスワークスペースレコードタイプの概要](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md)を参照してください。
 
 ## グローバルレコードタイプのフィールド制限が、ワークスペースごとにカウントされるようになりました
 
@@ -224,7 +224,7 @@ Workfront PlanningとWorkflowの両方を使用している組織の場合、レ
 
 全体的な制限に加えて、各レコードタイプで許可されるルックアップフィールド、ロングテキストフィールド、接続フィールドの数には制限があります。 この制限は変わりません。
 
-詳しくは、[ クロスワークスペースのレコードタイプの概要](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md)および[Adobe Workfront計画オブジェクトの制限の概要](/help/quicksilver/planning/general/limitations-overview.md)を参照してください。
+詳しくは、[&#x200B; クロスワークスペースのレコードタイプの概要](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md)および[Adobe Workfront計画オブジェクトの制限の概要](/help/quicksilver/planning/general/limitations-overview.md)を参照してください。
 
 ## 1つのレコードタイプのレコード数の増加
 
@@ -407,7 +407,7 @@ Workfront管理者は、Workfront Planning ワークスペースとそのオブ�
 >プレビュー：2026年11月12日（PT）
 >プロダクション高速リリース：2026年11月12日（PT）
 >すべての人のための制作：2026年11月12日
->[!BADGE 同時リリース ]{type=Neutral}
+>[!BADGE 同時リリース &#x200B;]{type=Neutral}
 
 >[!NOTE]
 >
@@ -435,7 +435,7 @@ CX Enterprise Coworkerを使用して、アイデア創出ブリーフを作成�
 
 依存関係の接続フィールドに依存関係の競合があるリクエストを送信すると、システムはエラーを表示し、競合が解決されるまでリクエストを送信できなくなります。 まだ承認されていないリクエストは、後でルール設定の依存フィールドに変更されたことで発生する競合も表示されます。これは、リクエストを表示する場合と編集する場合の両方です。
 
-詳しくは、[ レコードを作成するためのAdobe Workfront計画リクエストの送信](/help/quicksilver/planning/requests/submit-requests.md)を参照してください。
+詳しくは、[&#x200B; レコードを作成するためのAdobe Workfront計画リクエストの送信](/help/quicksilver/planning/requests/submit-requests.md)を参照してください。
 
 ## テーブルビューでのクイック検索の結果の可視性を向上
 
@@ -465,7 +465,7 @@ CX Enterprise Coworkerを使用して、アイデア創出ブリーフを作成�
 
 この機能強化の前は、接続されたグローバルレコードタイプでワークスペース間の接続がオフになっていると、セカンダリワークスペースで自分のレコードを互いにリンクさせることができませんでした。 このオプションがオンになっている場合、ユーザーはグローバル ワークスペースおよびその他のすべてのセカンダリ ワークスペースからレコードを表示およびリンクできます。
 
-詳しくは、[ クロスワークスペースのレコードタイプの概要](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md)を参照してください。
+詳しくは、[&#x200B; クロスワークスペースのレコードタイプの概要](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md)を参照してください。
 
 ## テーブル、タイムラインおよびリストビューでの合計レコード数の表示
 
@@ -525,7 +525,7 @@ CX Enterprise Coworkerを使用して、アイデア創出ブリーフを作成�
 
 以前は、「すべてのフィールド」ビューが選択されている場合にのみ、「書き出し」オプションを使用していました。
 
-詳しくは、[ レコードの詳細の書き出し](/help/quicksilver/planning/records/export-the-record-page.md)を参照してください。
+詳しくは、[&#x200B; レコードの詳細の書き出し](/help/quicksilver/planning/records/export-the-record-page.md)を参照してください。
 
 <!--
 
@@ -588,7 +588,7 @@ Workspace マネージャーは、プライマリワークスペースとセカ�
 
 グローバルワークスペースに追加されたビジネスルールは、レコードタイプが読み込まれたセカンダリワークスペースに読み取り専用として表示されます。 セカンダリワークスペースに追加されたビジネスルールは、レコードタイプが最初に作成されたプライマリワークスペースに読み取り専用として表示されます。 ルールは、作成されたワークスペースでのみ編集できます。
 
-詳しくは、[ レコードタイプのビジネスルールの設定](/help/quicksilver/planning/architecture/configure-business-rules.md)を参照してください。
+詳しくは、[&#x200B; レコードタイプのビジネスルールの設定](/help/quicksilver/planning/architecture/configure-business-rules.md)を参照してください。
 
 ## Planning リクエストの入力フォーム機能のデフォルトのプロンプト設定を設定します
 

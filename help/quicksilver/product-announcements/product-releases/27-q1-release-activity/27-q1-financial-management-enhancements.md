@@ -30,7 +30,7 @@ Workfrontでは、財務情報を計算する際に、作業日にアクティ�
 
 ユーザーのプロファイルに直接設定されたコスト率または請求レートは、引き続き担当者率よりも優先されます。
 
-詳しくは、[ ユーザーのプロファイルの編集](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md)および[収益とコスト階層の概要](/help/quicksilver/manage-work/projects/project-finances/overview-revenue-cost-hierarchy.md)を参照してください。
+詳しくは、[&#x200B; ユーザーのプロファイルの編集](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md)および[収益とコスト階層の概要](/help/quicksilver/manage-work/projects/project-finances/overview-revenue-cost-hierarchy.md)を参照してください。
 
 <!--
 

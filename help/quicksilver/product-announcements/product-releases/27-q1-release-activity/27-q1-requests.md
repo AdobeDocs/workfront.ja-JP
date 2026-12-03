@@ -29,4 +29,4 @@ ht-degree: 8%
 * ページヘッダーのルックアンドフィールを再設計
 * リクエストキューを検索するための検索ボックスに、「**+ リクエスト**」ボタンが追加されました
 
-詳しくは、[ リクエストの作成と送信](/help/quicksilver/manage-work/requests/create-requests/create-submit-requests.md)を参照してください。
+詳しくは、[&#x200B; リクエストの作成と送信](/help/quicksilver/manage-work/requests/create-requests/create-submit-requests.md)を参照してください。

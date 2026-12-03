@@ -107,4 +107,4 @@ ht-degree: 1%
 
 この変更は、PDFの書き出しにのみ適用されます。 TSV、CSV、Excelへの書き出しは変更されません。
 
-詳しくは、[ データの書き出し](/help/quicksilver/reports-and-dashboards/reports/creating-and-managing-reports/export-data.md)を参照してください。
+詳しくは、[&#x200B; データの書き出し](/help/quicksilver/reports-and-dashboards/reports/creating-and-managing-reports/export-data.md)を参照してください。

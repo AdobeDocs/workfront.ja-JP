@@ -33,7 +33,7 @@ ht-degree: 3%
 
 現時点では、このオプションは高度な表示ロジックに対してのみ有効で、他のロジックタイプには適用されません。
 
-詳細については、[ システム環境設定](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md)および[ カスタムフォームとフィールドへのロジックルールの追加](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/display-skip-logic-form-designer.md)を参照してください。
+詳細については、[&#x200B; システム環境設定](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md)および[&#x200B; カスタムフォームとフィールドへのロジックルールの追加](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/display-skip-logic-form-designer.md)を参照してください。
 
 ## 基本表示ロジックを高度な表示ロジックに変換
 
@@ -46,7 +46,7 @@ ht-degree: 3%
 
 カスタムフォームのフィールドに基本的な表示ロジックを適用し、「詳細ロジック」オプションをオンにすると、既存の基本的なロジックが自動的に高度な表示ロジック式に変換されます。 ロジックを再作成する必要はありません。
 
-詳細については、[ カスタムフォームとフィールドへのロジックルールの追加](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/display-skip-logic-form-designer.md)を参照してください。
+詳細については、[&#x200B; カスタムフォームとフィールドへのロジックルールの追加](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/display-skip-logic-form-designer.md)を参照してください。
 
 ## レイアウトテンプレートでカスタムアプリケーションをピン留めしたページとして追加する
 
@@ -60,7 +60,7 @@ ht-degree: 3%
 
 カスタムアプリケーションは、レイアウトテンプレートで固定ページオプションとして使用できるようになる前に、個別に作成する必要があります。
 
-詳しくは、[ レイアウトテンプレートを使用したピン留めページのカスタマイズ ](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/customize-pinned-pages.md)および[Adobe App Builderを使用したWorkfrontのカスタムアプリケーションの作成](/help/quicksilver/app-builder/app-builder.md)を参照してください。
+詳しくは、[&#x200B; レイアウトテンプレートを使用したピン留めページのカスタマイズ &#x200B;](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/customize-pinned-pages.md)および[Adobe App Builderを使用したWorkfrontのカスタムアプリケーションの作成](/help/quicksilver/app-builder/app-builder.md)を参照してください。
 
 <!--
 
@@ -116,7 +116,7 @@ For more information, see [Share a company](/help/quicksilver/workfront-basics/g
 
 休日またはカスタムイベントを含む追加の領域で、カスタムカレンダーを設定できるようになりました。 Workfront Planningのタイムラインビューとカレンダービューには、祝日とカスタムイベントが表示されます。 Workfrontからは見えません。
 
-詳しくは、[ カスタム四半期、日付、イベントの設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md)を参照してください。
+詳しくは、[&#x200B; カスタム四半期、日付、イベントの設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md)を参照してください。
 
 ## 数式の定数
 
@@ -174,7 +174,7 @@ Workfront管理者は、Workfront Planning ワークスペースとそのオブ�
 
 「おすすめ」とマークされたフィールドは、フォームデザイナーのフィールドライブラリの上部にも表示されます。
 
-詳しくは、[ カスタムフォームの作成](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)を参照してください。
+詳しくは、[&#x200B; カスタムフォームの作成](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)を参照してください。
 
 ## 形式を変更する際にカスタムフィールドで検証された値
 
@@ -188,7 +188,7 @@ Workfront管理者は、Workfront Planning ワークスペースとそのオブ�
 
 フィールドの既存の値がすべて数値の場合、フィールド形式が更新されます。 ただし、既存の値のいずれかが数値以外の場合は、フィールドを保存すると互換性のない値がクリアされるという警告メッセージが表示されます。
 
-詳しくは、[ カスタムフォームの作成](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)を参照してください。
+詳しくは、[&#x200B; カスタムフォームの作成](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)を参照してください。
 
 ## 変更履歴がCanvas ダッシュボードオブジェクトを追跡するようになりました
 
