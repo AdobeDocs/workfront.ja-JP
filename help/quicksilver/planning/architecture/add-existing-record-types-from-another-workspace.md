@@ -49,11 +49,11 @@ ht-degree: 9%
 
 ワークスペースマネージャーは、既存のレコードタイプとして管理するワークスペースにレコードタイプを追加する前に、最初にレコードタイプをグローバルレコードタイプとして指定する必要があります。 Workspaceの管理者は、レコードタイプのクロスワークスペース設定を定義することで、レコードタイプを作成または編集する際にグローバルとして指定できます。
 
-詳しくは、[ レコードタイプのクロスワークスペース機能の設定](/help/quicksilver/planning/architecture/configure-record-type-cross-workspace-capabilities.md)を参照してください。
+詳しくは、[&#x200B; レコードタイプのクロスワークスペース機能の設定](/help/quicksilver/planning/architecture/configure-record-type-cross-workspace-capabilities.md)を参照してください。
 
 この記事では、既存のレコードタイプからレコードタイプを追加する方法について説明します。
 
-グローバルレコードタイプからワークスペースにレコードを追加する前に、記事[ クロスワークスペースレコードタイプの概要](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md)も参照してください。
+グローバルレコードタイプからワークスペースにレコードを追加する前に、記事[&#x200B; クロスワークスペースレコードタイプの概要](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md)も参照してください。
 
 
 ## アクセス要件
@@ -100,7 +100,7 @@ ht-degree: 9%
 </tbody> 
 </table>
 
-Workfrontのアクセス要件について詳しくは、[Workfront ドキュメント ](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md)のアクセス要件を参照してください。
+Workfrontのアクセス要件について詳しくは、[Workfront ドキュメント &#x200B;](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md)のアクセス要件を参照してください。
 
 +++   
 
@@ -153,12 +153,12 @@ And
 >
 >他の少なくとも1つのプライマリワークスペースに、少なくとも1つのレコードタイプがグローバルに指定されていることを確認します。
 >
->詳しくは、[ レコードタイプのクロスワークスペース機能の設定](/help/quicksilver/planning/architecture/configure-record-type-cross-workspace-capabilities.md)を参照してください。
+>詳しくは、[&#x200B; レコードタイプのクロスワークスペース機能の設定](/help/quicksilver/planning/architecture/configure-record-type-cross-workspace-capabilities.md)を参照してください。
 
 1. レコードタイプ（セカンダリワークスペース）を作成するワークスペースに移動します。
-1. 記事[ レコードタイプの作成](/help/quicksilver/planning/architecture/create-record-types.md)の説明に従ってレコードタイプの作成を開始し、**既存の**&#x200B;を追加をクリックします。<!--check this - the option might have been renamed in the UI-->
+1. 記事[&#x200B; レコードタイプの作成](/help/quicksilver/planning/architecture/create-record-types.md)の説明に従ってレコードタイプの作成を開始し、**既存の**&#x200B;を追加をクリックします。<!--check this - the option might have been renamed in the UI-->
 
-   ![別のワークスペースから追加するオプションを含むレコードタイプを追加するモーダル ](assets/add-record-type-from-existing-workspace-option-when-creating-records.png)
+   ![別のワークスペースから追加するオプションを含むレコードタイプを追加するモーダル &#x200B;](assets/add-record-type-from-existing-workspace-option-when-creating-records.png)
 
    >[!TIP]
    >
@@ -169,7 +169,7 @@ And
 
    クリックして複数のレコードタイプを選択し、**追加**&#x200B;をクリックします。 使用可能なすべてのワークスペースのすべてのグローバルレコードタイプがリストに表示されます。
 
-   選択したセカンダリワークスペースにレコードタイプが追加され、セカンダリワークスペース ](assets/global-icon-secondary-workspace.png)の&#x200B;**グローバルレコードタイプ** アイコン ![ グローバルレコードアイコンがレコードタイプのカードに表示されます。
+   選択したセカンダリワークスペースにレコードタイプが追加され、セカンダリワークスペース ![&#128279;](assets/global-icon-secondary-workspace.png)の&#x200B;**グローバルレコードタイプ** アイコン  グローバルレコードアイコンがレコードタイプのカードに表示されます。
 
    >[!TIP]
    >
@@ -193,7 +193,7 @@ And
      ><span class="preview"> プレビュー環境では、新しいレコードタイプの外観、追加設定、または元のフィールドを編集することはできませんが、追加のフィールドを追加することはできます。 新しいフィールドは、セカンダリワークスペースのローカルです。</span>
      >      
 
-1. （オプション）セカンダリワークスペース ](assets/global-icon-secondary-workspace.png)のグローバルレコードタイプアイコン ![ グローバルレコードアイコンにカーソルを合わせると、レコードタイプが追加された元のワークスペースの名前が表示されます。
+1. （オプション）セカンダリワークスペース ![&#128279;](assets/global-icon-secondary-workspace.png)のグローバルレコードタイプアイコン  グローバルレコードアイコンにカーソルを合わせると、レコードタイプが追加された元のワークスペースの名前が表示されます。
 1. （オプション）をクリックし、新しく追加したレコードタイプをワークスペース内の任意のセクションにドラッグ&amp;ドロップします。
 1. （オプション）新しいレコードタイプのカードまたはページのレコードタイプ名の右側にある&#x200B;**More** メニューをクリックし、次のいずれかをクリックします。
 
@@ -202,13 +202,13 @@ And
 
      セカンダリワークスペースから追加されたビューは削除されません。<!--checking with Lilit - not sure if this is by design??-->
 
-   詳しくは、[ レコードタイプの削除](/help/quicksilver/planning/architecture/delete-record-types.md)の「グローバルレコードタイプの削除」の節を参照してください。
+   詳しくは、[&#x200B; レコードタイプの削除](/help/quicksilver/planning/architecture/delete-record-types.md)の「グローバルレコードタイプの削除」の節を参照してください。
 
 1. <span class="preview"> テーブルビューで、右上隅の&#x200B;**+** アイコンをクリックして、新しいフィールドを追加します。</span>
 
    <span class="preview"> セカンダリ ワークスペースには、最大100件のフィールドを追加できます。 ローカルフィールドは、独自のワークスペースからのみ表示されます。</span>
 
-   <span class="preview">詳細については、[ フィールドの作成](/help/quicksilver/planning/fields/create-fields.md)を参照してください。</span>
+   <span class="preview">詳細については、[&#x200B; フィールドの作成](/help/quicksilver/planning/fields/create-fields.md)を参照してください。</span>
 
 <!--
 1. <span class="preview">(Optional) Click the **More** menu ![More menu](assets/more-menu.png) in the imported record type's card, or to the right of the record type's name on its page, then click **Share** to share it with other users in the same workspace, or adjust their permissions to the record type.</span>
