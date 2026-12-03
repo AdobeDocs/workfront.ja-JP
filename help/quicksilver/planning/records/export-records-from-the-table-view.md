@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '466'
+source-wordcount: '470'
 ht-degree: 7%
 ---
 # テーブルビューからのレコードの書き出し
@@ -95,7 +95,7 @@ ht-degree: 7%
   </tbody> 
 </table>
 
-Workfrontのアクセス要件について詳しくは、[Workfront ドキュメント &#x200B;](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md)のアクセス要件を参照してください。
+Workfrontのアクセス要件について詳しくは、[Workfront ドキュメント ](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md)のアクセス要件を参照してください。
 
 +++   
 
@@ -172,18 +172,18 @@ Old:
 
 テーブルビューまたはレコードタイプから情報を書き出すには：
 
-1. レコードタイプページに移動し、「表表示」タブをクリックします。
+1. レコードタイプページに移動し、表示ドロップダウンメニューでテーブルビューをクリックします。
 1. 次のいずれかの操作を行います。
 
-   * テーブル表示タブの名前にカーソルを合わせ、ビュー名の右側にある&#x200B;**詳細** メニュー![詳細メニュー](assets/more-menu.png)をクリックし、**書き出し**&#x200B;をクリックします。
+   * テーブルビューの名前にカーソルを合わせ、ビュー名の右側にある&#x200B;**詳細** メニュー![詳細メニュー](assets/more-menu.png)をクリックし、**書き出し**&#x200B;をクリックします。
 
-   ![&#x200B; ビューの詳細メニュー](assets/view-more-menu-with-duplicate-option.png)
+   ![ ビューの詳細メニュー](assets/view-more-menu-with-duplicate-option.png)
 
    * 「**共有**」 > 「**現在のビューを書き出し**」をクリックします。 このオプションは、テーブルビューを表示する場合にのみ使用できます。
 
-   ![&#x200B; レコードタイプとビュー共有オプションを含む共有ボタン &#x200B;](assets/share-button-with-record-type-and-view-sharing-options.png)
+   ![ レコードタイプとビュー共有オプションを含む共有ボタン ](assets/share-button-with-record-type-and-view-sharing-options.png)
 
-1. 次のいずれかの形式を選択します。
+1. Selectは、次のいずれかの形式です。
 
    * **Excel**
    * **CSV**
