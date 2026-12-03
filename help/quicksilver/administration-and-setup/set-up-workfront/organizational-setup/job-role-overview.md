@@ -57,7 +57,7 @@ ht-degree: 86%
 * ユーザーを担当業務に関連付けて、ユーザーが実行できるスキルを示すことができます。 1 人のユーザーを複数の担当業務に関連付けることができます。 詳しくは、[ユーザーを追加](../../../administration-and-setup/add-users/create-and-manage-users/add-users.md)および[ユーザーのプロファイルを編集](../../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md)を参照してください。
 <!-- becky check me: Added the next bullet to point to date effective job roles. Confirm the wording and placement. -->
 
-* <span class="preview">異なる期間に対して、ユーザーに異なる担当業務を割り当てることができます。 次に、Workfrontは、コストと収益を計算する際に、作業日に有効な担当業務を使用します。 詳しくは、[ ユーザーのプロファイルの編集](../../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md)を参照してください。</span>
+* <span class="preview">異なる期間に対して、ユーザーに異なる担当業務を割り当てることができます。 次に、Workfrontは、コストと収益を計算する際に、作業日に有効な担当業務を使用します。 詳しくは、[&#x200B; ユーザーのプロファイルの編集](../../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md)を参照してください。</span>
 * [!DNL Workfront] リソース管理ツールを使用する場合は、ユーザーを担当業務に関連付ける必要があります。 場合によっては、これは [!DNL Workfront] でリソースを管理するための前提条件です。 詳しくは、[リソース管理の概要](../../../resource-mgmt/resource-mgmt-overview/get-started-resource-management.md)を参照してください。
 * 担当業務をリソースプールに追加できます。 追加された役割に関連付けられたすべてのユーザーが、リソースプールの一員になります。 詳しくは、[リソースプールの作成](../../../resource-mgmt/resource-planning/resource-pools/create-resource-pools.md)を参照してください。
 * 誰が作業を完了できるかがまだわからない場合は、担当業務を作業アイテムに割り当てるためのプレースホルダーとして使用できます。
@@ -90,5 +90,5 @@ ht-degree: 86%
   >
   >ユーザーがユーザープロファイルにレイアウトテンプレートを割り当てられている場合、そのテンプレートは、プライマリ担当業務に割り当てられているテンプレートより優先されます。 詳しくは、[レイアウトテンプレートにユーザーを割り当](../../../administration-and-setup/customize-workfront/use-layout-templates/assign-users-to-layout-template.md)を参照してください。
 
-* [!DNL Adobe Workfront Scenario Planner] を使用する際には、担当業務をプランとイニシアチブに割り当てて、リソースの空き時間を管理することができます。 これには、追加の [!DNL Scenario Planner] ライセンスが必要です。 詳しくは、[ [!DNL Scenario Planner]](../../../scenario-planner/get-started-with-scenario-planning.md) の概要を参照してください。
+* [!DNL Adobe Workfront Scenario Planner] を使用する際には、担当業務をプランとイニシアチブに割り当てて、リソースの空き時間を管理することができます。 これには、追加の [!DNL Scenario Planner] ライセンスが必要です。 詳しくは、[&#x200B; [!DNL Scenario Planner]](../../../scenario-planner/get-started-with-scenario-planning.md) の概要を参照してください。
 
