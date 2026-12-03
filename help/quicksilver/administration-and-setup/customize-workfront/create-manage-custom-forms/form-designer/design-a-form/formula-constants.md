@@ -95,14 +95,14 @@ ht-degree: 6%
 >**例：**&#x200B;次の数式定数は、プロジェクトの予定開始日からカスタムリリース日までの日数を計算します。
 >
 ><table style="table-layout:auto">
-&gt; <col>
-&gt; <col>
-&gt; <tbody>
-&gt;  <tr><td role="rowheader">名前</td><td>DaysUntilRelease</td></tr>
-&gt;  <tr><td role="rowheader">式</td><td><code>DATEDIFF({DE:releaseDate}, {plannedStartDate})</code></td></tr>
-&gt;  <tr><td role="rowheader">説明</td><td>予定開始日からリリース日までの日数を計算します。</td></tr>
-&gt; </tbody>
-&gt;</table>
+>&gt; <col>
+>&gt; <col>
+>&gt; <tbody>
+>&gt;  <tr><td role="rowheader">名前</td><td>DaysUntilRelease</td></tr>
+>&gt;  <tr><td role="rowheader">式</td><td><code>DATEDIFF({DE:releaseDate}, {plannedStartDate})</code></td></tr>
+>&gt;  <tr><td role="rowheader">説明</td><td>予定開始日からリリース日までの日数を計算します。</td></tr>
+>&gt; </tbody>
+>&gt;</table>
 >
 >この式は、ネイティブフィールド （`plannedStartDate`）とカスタムフィールド （`releaseDate`）を組み合わせたものです。
 
