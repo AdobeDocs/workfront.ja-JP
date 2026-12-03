@@ -32,10 +32,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
+source-git-commit: a9ad793f64b8a9399ba158a49adfff62de076bfa
 workflow-type: tm+mt
-source-wordcount: '5688'
-ht-degree: 37%
+source-wordcount: '6309'
+ht-degree: 33%
 ---
 <!--
 Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=ja ??
@@ -249,9 +249,9 @@ Workfrontからフィールドを読み込むと、Workfront計画レコード�
 
    >[!TIP]
    >
-   >セカンダリ ワークスペース <!--in the Production environment-->では、グローバル レコード タイプのフィールドを作成できません。
+   >実稼動環境のセカンダリワークスペースに、グローバルレコードタイプのフィールドを作成することはできません。
    >
-   ><!--<span class="preview">You can create fields for a global record type in the secondary workspace in the Preview environment.</span>-->
+   ><span class="preview"> プレビュー環境のセカンダリワークスペースで、グローバルレコードタイプのフィールドを作成できます。 セカンダリワークスペースにローカルなフィールドは、そのワークスペースからのみ表示されます。</span>
 
 
 1. レコードタイプのカードをクリックします。
@@ -309,12 +309,9 @@ Workfrontからフィールドを読み込むと、Workfront計画レコード�
 
    >[!IMPORTANT]
    >
-   >フィールドのフィールドタイプは、保存すると変更できません。
-
-   <!--
-    Add this to the IMPORTANT above and make it a NOTE - should do directly to Prod:
-    * You can use any keyword that might be related to any of the field type names. For example, a search for "Budget" will display the Number or Currency field type.
-    -->
+   >* フィールドのフィールドタイプは、保存すると変更できません。
+   >
+   >* 任意のフィールドタイプ名に関連する可能性のあるキーワードを使用できます。 例えば、「予算」を検索すると、数値または通貨フィールドタイプが表示されます。
 
 1. 以下の節の説明に従って、各フィールドの追加に進みます。
 1. （オプションおよび条件付き）フィールドを追加した後、テーブルビューの列ヘッダーのフィールド名にカーソルを合わせて、**詳細** ドロップダウンメニューをクリックし、**フィールドを編集**&#x200B;してフィールドを編集します。
@@ -340,9 +337,9 @@ Workfrontからフィールドを読み込むと、Workfront計画レコード�
    * **名前**: レコードのテーブルまたは詳細ページに表示されるフィールドの名前。<!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **説明**：フィールドに関する追加情報。 フィールドの説明は、テーブル内のフィールドの列ヘッダーにカーソルを合わせたときや、レコードの詳細ページのフィールド名の横にある情報アイコンをクリックしたときに表示されます。
 
-   <!--
-    * <span class="preview">**Make this field's values unique for all records**: Activate this setting if you want the field values for all record of this type to be unique. For example, if this field stores a unique text identifier like Serial code, the code must be unique for each record. If the field is imported in a secondary record space of a global record type, the field restriction applies in the secondary workspace as well. However, the values are restricted only for records that belong to the same workspace. As you create or edit records, any duplicate values are highlighted with a warning. The warning applies for all records, regardless how you create or edit them (manually, through importing them, using  request form, or using the Workfront MCP server). </span>
-    -->
+   * <span class="preview">**このフィールドの値をすべてのレコードに対して一意にする**：このタイプのすべてのレコードのフィールド値を一意にする場合は、この設定を有効にします。 例えば、このフィールドにシリアルコードなどの一意のテキスト識別子が格納されている場合、コードは各レコードに対して一意である必要があります。 フィールドがグローバルレコードタイプのセカンダリレコードスペースに読み込まれる場合、フィールド制限はセカンダリワークスペースにも適用されます。 ただし、値は、同じワークスペースに属するレコードに対してのみ制限されます。 レコードを作成または編集すると、重複する値が警告とともにハイライト表示されます。 この警告は、作成または編集方法に関係なく、すべてのレコードに適用されます（手動、読み込み、リクエストフォーム、またはWorkfront MCP サーバーの使用）。</span>
+
+   * **フィールドアクセス**：他のユーザーがこのフィールドに対して持つ権限を示します。
 1. 「**作成**」をクリックします。
 
    新しい1行のフィールドがレコードタイプに列として追加され、その値をレコードに関連付けることができます。
@@ -369,6 +366,7 @@ Workfrontからフィールドを読み込むと、Workfront計画レコード�
 1. 「**新しいフィールド**」タブで次の情報を追加します。
    * **名前**: レコードのテーブルまたは詳細ページに表示されるフィールドの名前。<!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **説明**：フィールドに関する追加情報。 フィールドの説明は、テーブル内のフィールドの列にカーソルを合わせたときや、レコードの詳細ページのフィールド名の横にある情報アイコンをクリックしたときに表示されます。
+   * **フィールドアクセス**：他のユーザーがこのフィールドに対して持つ権限を示します。
 1. 「**作成**」をクリックします。
 
    新しい段落フィールドが列としてレコードタイプに追加され、その値をレコードに関連付けることができます。
@@ -425,6 +423,7 @@ Workfrontからフィールドを読み込むと、Workfront計画レコード�
    > ![値を表示トグル &#x200B;](assets/show-values-toggle-and-choices-with-values.png)
 
 1. （オプション） API呼び出しやその他の統合で選択肢の値を使用します。
+1. 他のユーザーがこのフィールドに対して持つ権限を示すために、**フィールドアクセス** フィールドを更新します。
 
 ### 単一選択 {#single-select}
 
@@ -475,6 +474,7 @@ Workfrontからフィールドを読み込むと、Workfront計画レコード�
    > ![値を表示トグル &#x200B;](assets/show-values-toggle-and-choices-with-values.png)
 
 1. （オプション） API呼び出しやその他の統合で選択肢の値を使用します。
+1. 他のユーザーにこのフィールドに対する権限を示すために、**フィールドアクセス**&#x200B;を更新します。
 
 ### 日付 {#date}
 
@@ -494,13 +494,14 @@ Workfrontからフィールドを読み込むと、Workfront計画レコード�
      * **ショート**: 2026年6月9日
      * **Medium**: 2026年6月9日
      * **長い** 2026年6月9日（PT）
-     * **時刻を含める**: タイムスタンプを含める場合は、このオプションを選択します。 これはデフォルトでは選択されていません。 フィールドを保存した後は、時間を含めることはできません。
+     * **時刻を含める**: タイムスタンプを含める場合は、このオプションをSelectします。 これはデフォルトでは選択されていません。 フィールドを保存した後は、時間を含めることはできません。
 
    * 次のオプションから選択します。
 
      * **24hr**：例：18:00
      * **12hr**：例：午後6:00
-     * **すべてのユーザーに同じタイムゾーンを表示**&#x200B;してから、**タイムゾーン**&#x200B;を選択します。ユーザーのタイムゾーンに関係なく、フィールドを表示しているすべてのユーザーに同じタイムスタンプを表示する場合は、これを選択します。 選択したタイムゾーンがこのフィールドの列ヘッダーに追加されます。
+     * **すべてのユーザーに同じタイムゾーンを表示**&#x200B;してから、**タイムゾーン**&#x200B;を選択します。ユーザーのタイムゾーンに関係なく、フィールドを表示しているすべてのユーザーに同じタイムスタンプを表示する場合は、これをSelectします。 選択したタイムゾーンがこのフィールドの列ヘッダーに追加されます。
+   * **フィールドアクセス**：他のユーザーがこのフィールドに対して持つ権限を示します。
 
 1. 「**作成**」をクリックします。
 
@@ -525,11 +526,12 @@ Workfrontからフィールドを読み込むと、Workfront計画レコード�
 
    * **名前**: テーブルまたはレコードページに表示されるフィールドの名前。
    * **説明**：フィールドに関する追加情報。 フィールドの説明は、テーブル内のフィールドの列にカーソルを合わせたときや、レコードの詳細ページのフィールド名の横にある情報アイコンをクリックしたときに表示されます。
-   <!--
-    * <span class="preview">**Make this field's values unique for all records**: Activate this setting if you want the field values for all record of this type to be unique. For example, if this field stores a unique number identifier like Serial number, the number must be unique for each record. If the field is imported in a secondary record space of a global record type, the field restriction applies in the secondary workspace as well. However, the values are restricted only for records that belong to the same workspace. As you create or edit records, any duplicate values are highlighted with a warning. The warning applies for all records, regardless how you create or edit them (manually, through importing them, using  request form, or using the Workfront MCP server). </span>
-    -->
+
+   * <span class="preview">**このフィールドの値をすべてのレコードに対して一意にする**：このタイプのすべてのレコードのフィールド値を一意にする場合は、この設定を有効にします。 例えば、このフィールドにシリアル番号などの一意の番号識別子が格納されている場合、番号は各レコードに対して一意である必要があります。 フィールドがグローバルレコードタイプのセカンダリレコードスペースに読み込まれる場合、フィールド制限はセカンダリワークスペースにも適用されます。 ただし、値は、同じワークスペースに属するレコードに対してのみ制限されます。 レコードを作成または編集すると、重複する値が警告とともにハイライト表示されます。 この警告は、作成または編集方法に関係なく、すべてのレコードに適用されます（手動、読み込み、リクエストフォーム、またはWorkfront MCP サーバーの使用）。</span>
+
    * **Precision**: フィールドに記録する小数点以下桁の数。 小数点以下桁を6つまで表示できます。
    * **負の数を許可**：このフィールドで負の数値を許可する場合は、このオプションを選択します。 このオプションは、デフォルトで無効になっています。
+   * **フィールドアクセス**：他のユーザーがこのフィールドに対して持つ権限を示します。
 
    >[!NOTE]
    >
@@ -569,6 +571,7 @@ Workfrontからフィールドを読み込むと、Workfront計画レコード�
      * **数値**: パーセント値は、数字の後にパーセント記号が表示されます。
      * **棒**：パーセント値は、パーセント番号の横に棒グラフとして表示されます。 バーの塗りの色は、パーセント値を示します。 これはデフォルトの選択です。
      * **円**：パーセント値は、パーセント番号の横にある円のアウトラインとして表示されます。 円のアウトラインの塗りのカラーは、パーセント値を示します。
+   * **フィールドアクセス**：他のユーザーがこのフィールドに対して持つ権限を示します。
 
    >[!NOTE]
    >
@@ -597,9 +600,27 @@ Workfrontからフィールドを読み込むと、Workfront計画レコード�
 1. 「**新しいフィールド**」タブで次の情報を追加します。
    * **名前**: テーブルまたはレコードページに表示されるフィールドの名前。<!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **説明**：フィールドに関する追加情報。 フィールドの説明は、テーブル内のフィールドの列にカーソルを合わせたときや、レコードの詳細ページのフィールド名の横にある情報アイコンをクリックしたときに表示されます。
-   * **通貨**：このフィールドに表示する通貨のタイプ。 これは、国際標準化機構（ISO）に基づく通貨のリストです。
+   * **通貨**：このフィールドに表示する通貨のタイプ。 これは国際標準化機構（ISO）による通貨のリストです。
    * **Precision**: フィールドに記録する小数点以下桁の数。 6 桁まで表示できます。
+
+   <div class="preview">
+
+   * **財務データ アクセスの種類**: ユーザーがこのフィールドを表示または編集する前に、アクセス レベルで保持する必要がある財務データへのアクセスの種類のオプションは、Selectです。 Selectを以下のオプションから選択します。
+
+     * **権限は必要ありません**：このフィールドにアクセスするには、財務データへのアクセス権は必要ありません。
+     * **一般**: **一般財務を表示**&#x200B;している場合、フィールドを表示できます。が&#x200B;**一般財務を編集**&#x200B;している場合、フィールド値を編集できます。
+     * **請求**: **請求料**&#x200B;を表示している場合は、フィールドを表示できます。請求料&#x200B;**を**&#x200B;編集している場合は、フィールド値を編集できます。
+     * **コスト**: **表示コスト率**&#x200B;を持っている場合、フィールドを表示できます。が&#x200B;**コスト率を編集**&#x200B;している場合、フィールド値を編集できます。
+
+     >[!NOTE]
+     >
+     >通貨タイプのフィールドのみが財務データに対する権限を必要とします。 詳しくは、[財務データへのアクセス権の付与](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md)を参照してください。
+
+
+   </div>
+
    * **負の数を許可**：このフィールドで負の通貨の値を許可する場合は、このオプションを選択します。 このオプションは、デフォルトで無効になっています。
+   * **フィールドアクセス**：他のユーザーがこのフィールドに対して持つ権限を示します。
 
    >[!NOTE]
    >
@@ -620,6 +641,7 @@ Workfrontからフィールドを読み込むと、Workfront計画レコード�
 1. 「**新しいフィールド**」タブで次の情報を追加します。
    * **名前**: テーブルまたはレコードページに表示されるフィールドの名前。<!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **説明**：フィールドに関する追加情報。 フィールドの説明は、テーブル内のフィールドの列にカーソルを合わせたときや、レコードの詳細ページのフィールド名の横にある情報アイコンをクリックしたときに表示されます。
+   * **フィールドアクセス**：他のユーザーがこのフィールドに対して持つ権限を示します。
 1. 「**作成**」をクリックします。
 
    新しいチェックボックスフィールドは、レコードタイプに列として追加され、その値をレコードに関連付けることができます。
@@ -639,6 +661,7 @@ Workfrontからフィールドを読み込むと、Workfront計画レコード�
    * **名前**：新しいフィールドの名前を入力します。
    * **説明**：新しいフィールドに関する情報を追加します。 フィールドの説明は、テーブル内のフィールドの列にカーソルを合わせたときや、レコードの詳細ページのフィールド名の横にある情報アイコンをクリックしたときに表示されます。
    * **式**：少なくとも 1 文字を入力し始めて式にアクセスし、式がリストに表示されたら選択します。
+   * **フィールドアクセス**：他のユーザーがこのフィールドに対して持つ権限を示します。
 
 1. 選択した式をクリックすると、定義が表示され、書式が表示されます。
 
@@ -733,6 +756,8 @@ Workfrontからフィールドを読み込むと、Workfront計画レコード�
    >[!TIP]
    >
    >この設定でデフォルトユーザーとして選択したユーザーを非アクティブ化すると、ユーザーの名前がデフォルトとして保持されます。 非アクティブ化されたユーザーがフィールド値から削除されることはなく、ユーザーが非アクティブ化されたことを示す他のユーザーの表示もありません。
+
+1. 他のユーザーがこのフィールドに対して持つ権限を示すために、**フィールドアクセス** フィールドを更新します。
 
 1. 「**作成**」をクリックします。
 

@@ -17,18 +17,16 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '707'
-ht-degree: 6%
+source-wordcount: '973'
+ht-degree: 7%
 ---
 
 # レコードのデフォルト権限の設定
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">このページでハイライト表示されている情報は、まだ一般に利用できない機能を示します。 すべてのユーザーのプレビュー環境でのみ使用できます。 リリースからプレビューの後、高速リリースを有効にしたお客様は、同じ機能を毎月実稼動環境でも使用できます。</span>\
+<span class="preview">迅速リリースについて詳しくは、[組織での迅速リリースを有効または無効にする](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)を参照してください。</span>
 
 {{planning-important-intro}}
 
@@ -104,6 +102,11 @@ at GA, check that the Workfront plans article linked below has Planning info
 
 ## ワークスペースのデフォルトのレコード権限の設定
 
+>[!IMPORTANT]
+>
+><span class="preview"> プレビュー環境でワークスペースの既定のレコード権限を設定できなくなりました。</span>
+
+
 1. ワークスペース > **詳細** メニュー![詳細メニュー](assets/more-menu.png) > **設定** > **レコードタイプ**&#x200B;に移動します。
 
    ![Workspace レコードタイプの設定領域](assets/workspace-record-types-settings-area.png)
@@ -129,6 +132,10 @@ at GA, check that the Workfront plans article linked below has Planning info
 
 ## レコードタイプのデフォルトのレコード権限の設定
 
+レコードへのアクセスに使用する環境によって、レコードタイプのデフォルトのレコード権限の設定が異なります。
+
+### 実稼動環境のレコードタイプに対するデフォルトのレコード権限の設定
+
 1. レコードタイプ > **詳細** メニュー![詳細メニュー](assets/more-menu.png) > **設定** > **レコード設定**&#x200B;に移動します。
 
    ![&#x200B; レコードタイプ設定エリアの「レコード設定」タブ &#x200B;](assets/record-settings-tab-in-record-type-settings-area.png)
@@ -146,3 +153,27 @@ at GA, check that the Workfront plans article linked below has Planning info
    >* 既にレコードタイプに対するContributeまたはManage権限を持つエンティティのみを選択できます。
 
    変更は自動的に保存されます。 保存すると、ルールはすぐに有効になり、そのレコードタイプ用に作成されたすべてのレコードに自動的に適用されます。
+
+
+<div class="preview">
+
+### プレビューでのレコードタイプのデフォルトのレコード権限の設定
+
+1. レコードタイプ > **詳細** メニュー![詳細メニュー](assets/more-menu.png) > **設定** > **レコード設定**&#x200B;に移動します。
+
+   ![&#x200B; レコードタイプ設定エリアの「レコード設定」タブ &#x200B;](assets/record-settings-tab-in-record-type-settings-area-with-only-invited-drop-down.png)
+1. Select **レコードタイプへのアクセス権を持つすべてのユーザーは、権限ドロップダウンメニューで**&#x200B;を表示して、このレコードタイプのすべてのレコードを表示するアクセス権を全員に付与できます。
+1. （オプション）レコードタイプから&#x200B;**継承された権限**&#x200B;の&#x200B;**無効化**&#x200B;設定の選択を解除します。 この選択を解除すると、ユーザーはレコードタイプから権限を継承しません。
+
+   レコード作成者は、レコードを管理するための権限を常に持っています。
+
+1. 権限ドロップダウンメニューから、「**招待されたユーザーのみが**&#x200B;にアクセスできます」を選択し、**Selectのユーザー** フィールドにユーザー、グループ、チーム、役割、または会社を追加します。
+1. 追加した各エンティティの権限を調整します。
+
+   >[!NOTE]
+   >
+   >レコード作成者は常に含まれ、削除できません。
+
+   変更は自動的に保存されます。 保存すると、ルールはすぐに有効になり、そのレコードタイプ用に作成されたすべてのレコードに自動的に適用されます。
+
+</div>

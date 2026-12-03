@@ -30,20 +30,20 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '781'
-ht-degree: 7%
+source-wordcount: '891'
+ht-degree: 9%
 ---
 # 別のワークスペースから既存のレコードタイプを追加
 
 {{planning-important-intro}}
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">このページでハイライト表示されている情報は、まだ一般に利用できない機能を示します。 すべてのユーザーのプレビュー環境でのみ使用できます。 リリースからプレビューの後、高速リリースを有効にしたお客様は、同じ機能を毎月実稼動環境でも使用できます。</span>
+
+<span class="preview">迅速リリースについて詳しくは、[組織での迅速リリースを有効または無効にする](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)を参照してください。</span>
+
 
 ワークスペース管理者は、別のワークスペースにあるレコードタイプを、Adobe Workfront Planningで管理するワークスペースに追加できます。
 
@@ -167,36 +167,31 @@ And
 1. 「**続行**」をクリックします。
 1. （条件付き） **レコードタイプを選択** ボックスで、既存のワークスペースから追加するレコードタイプのカードをクリックし、**追加**&#x200B;をクリックします。
 
-プレビュー環境を使用している場合は、クリックして複数のレコードタイプを選択し、「**追加**」をクリックします。 使用可能なすべてのワークスペースのすべてのグローバルレコードタイプがリストに表示されます。
+   クリックして複数のレコードタイプを選択し、**追加**&#x200B;をクリックします。 使用可能なすべてのワークスペースのすべてのグローバルレコードタイプがリストに表示されます。
 
-選択したセカンダリワークスペースにレコードタイプが追加され、セカンダリワークスペース ![&#128279;](assets/global-icon-secondary-workspace.png)の&#x200B;**グローバルレコードタイプ** アイコン  グローバルレコードアイコンがレコードタイプのカードに表示されます。
-グローバルレコードタイプアイコンには、セカンダリワークスペースのレコードタイプに表示される矢印が含まれ、レコードタイプが既存のレコードタイプから追加されたことを示します。
+   選択したセカンダリワークスペースにレコードタイプが追加され、セカンダリワークスペース ![&#128279;](assets/global-icon-secondary-workspace.png)の&#x200B;**グローバルレコードタイプ** アイコン  グローバルレコードアイコンがレコードタイプのカードに表示されます。
 
-次のことが発生します。
+   >[!TIP]
+   >
+   >グローバルレコードタイプアイコンには、セカンダリワークスペースのレコードタイプに表示される矢印が含まれ、レコードタイプが既存のレコードタイプから追加されたことを示します。
 
-* 次の情報も、既存のグローバルレコードタイプから追加されます。
 
-  * すべてのオリジナルフィールド
-  * すべてのレコードの接続
-* セカンダリワークスペースからレコードタイプの元のワークスペースから追加されたレコードを表示することはできません。
-* 少なくともそのワークスペースに対する表示権限がある場合は、元のワークスペースでのみ、そのワークスペース内のレコードタイプの元のワークスペースから追加されたレコードを表示できます。
-* 読み取り専用の&#x200B;**Workspace** フィールドが、新しいレコードタイプのテーブルビューに追加されます。 このフィールドには、各レコードが作成されたワークスペースが表示されます。
+   次のことが発生します。
 
-  >[!NOTE]
-  >
-  >新しいレコードタイプの外観、追加設定、元のフィールドは編集できません。 レコードタイプとそのすべての元のフィールドと設定は、元のワークスペースからのみ編集できます。
-  >
+   * 次の情報も、既存のグローバルレコードタイプから追加されます。
 
-  <!--
-      At release, change the note above with this:
-      >[!NOTE]
-      >
-      >In the Production environment, you cannot edit the new record type's appearance, additional settings, or original fields. You can edit the record type and all its original fields and settings only from the original workspace.
-      >
-      ><span class="preview">In the Preview environment you cannot edit the new record type's appearance, additional settings, or original fields, but you can add more fields to it. </span>
-      >
-      >For information, see [Cross-workspace record type overview](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
-      -->
+     * すべてのオリジナルフィールド
+     * すべてのレコードの接続
+   * セカンダリワークスペースからレコードタイプの元のワークスペースから追加されたレコードを表示することはできません。
+   * 少なくともそのワークスペースに対する表示権限がある場合は、元のワークスペースでのみ、そのワークスペース内のレコードタイプの元のワークスペースから追加されたレコードを表示できます。
+   * 読み取り専用の&#x200B;**Workspace** フィールドが、テーブルビューの両方のワークスペースのグローバルレコードタイプに追加されます。 このフィールドには、各レコードが作成されたワークスペースが表示されます。
+
+     >[!NOTE]
+     >
+     >実稼動環境では、読み込んだレコードタイプの外観、追加設定、元のフィールドを編集することはできません。 レコードタイプとそのすべての元のフィールドと設定は、元のワークスペースからのみ編集できます。
+     >
+     ><span class="preview"> プレビュー環境では、新しいレコードタイプの外観、追加設定、または元のフィールドを編集することはできませんが、追加のフィールドを追加することはできます。 新しいフィールドは、セカンダリワークスペースのローカルです。</span>
+     >      
 
 1. （オプション）セカンダリワークスペース ![&#128279;](assets/global-icon-secondary-workspace.png)のグローバルレコードタイプアイコン  グローバルレコードアイコンにカーソルを合わせると、レコードタイプが追加された元のワークスペースの名前が表示されます。
 1. （オプション）をクリックし、新しく追加したレコードタイプをワークスペース内の任意のセクションにドラッグ&amp;ドロップします。
@@ -209,13 +204,16 @@ And
 
    詳しくは、[&#x200B; レコードタイプの削除](/help/quicksilver/planning/architecture/delete-record-types.md)の「グローバルレコードタイプの削除」の節を参照してください。
 
+1. <span class="preview"> テーブルビューで、右上隅の&#x200B;**+** アイコンをクリックして、新しいフィールドを追加します。</span>
+
+   <span class="preview"> セカンダリ ワークスペースには、最大100件のフィールドを追加できます。 ローカルフィールドは、独自のワークスペースからのみ表示されます。</span>
+
+   <span class="preview">詳細については、[&#x200B; フィールドの作成](/help/quicksilver/planning/fields/create-fields.md)を参照してください。</span>
+
 <!--
-This will be released later with another epic: 
-1. In the table view, click the **+** icon in the upper-right corner to add new fields. For information, see [Create fields](/help/quicksilver/planning/fields/create-fields.md).
-1. (Optional) Click the **More** menu ![More menu](assets/more-menu.png) in the new record type's card, or to the right of the record type's name on its page, then click **Share** to share it with other users in the same workspace, or adjust their permissions to the record type.
+1. <span class="preview">(Optional) Click the **More** menu ![More menu](assets/more-menu.png) in the imported record type's card, or to the right of the record type's name on its page, then click **Share** to share it with other users in the same workspace, or adjust their permissions to the record type.</span>
 -->
 
-&lt;! – セカンダリグローバル RT?？に自動処理を追加したり、フォームをリクエストしたりできる場合はLilitにチェックを入れます。該当する場合は、これらの記事へのリンクを含むステップを追加します。—>
 
 
 

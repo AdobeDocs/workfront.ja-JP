@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '3174'
+source-wordcount: '3191'
 ht-degree: 25%
 ---
 # レコードの編集
@@ -84,6 +84,12 @@ ht-degree: 25%
 <tr> 
    <td role="rowheader"><p>Adobe計画ライセンス</p></td> 
    <td><p>計画標準</p>
+   </td> 
+  </tr>
+
+<tr> 
+   <td role="rowheader"><p>Adobe Workfront ライセンス設定</p></td> 
+   <td><p><span class="preview">通貨タイプのフィールドを編集するには、財務データへの編集アクセス権が必要です</span></p>
    </td> 
   </tr> 
   <tr> 
@@ -278,7 +284,7 @@ Old:
    * 列の列ヘッダーをクリックして選択、コピーし、別の列の列見出しをクリックして、コピーした列の内容をペーストします。 列には、類似したフィールドタイプが含まれている必要があります。
    * Shift キーを押したまま、表内の複数の行をクリックして選択し、選択した行の情報をコピーしてから、別の行をクリックして、選択した情報を新しい行とその後の行にペーストします。 これはプレビュー環境では不可能です。
    * 1つのセルから情報をコピーし、複数のセルを選択して、同じ情報を複数のセルに貼り付けます。 複数のセルを選択し、隣接する行や列から同じ情報を複数のセルに貼り付けることができます。
-   * コピーする情報を含む既存のセルの右下隅を選択し、同じ情報を貼り付ける隣接するセルにドラッグ&amp;ドロップします。 すべてのセルに同じタイプの情報が含まれている必要があります。
+   * コピーするデータを含む既存のセルの右下隅にSelectを置き、同じデータを貼り付ける隣接するセルにドラッグ&amp;ドロップします。 すべてのセルに同じタイプの情報が含まれている必要があります。
 
      ![&#x200B; テーブルビューでのコピーペースト用に右下のコーナーをドラッグ可能](assets/dragable-lower-right-corner-for-copy-paste-in-table-view.png)
 

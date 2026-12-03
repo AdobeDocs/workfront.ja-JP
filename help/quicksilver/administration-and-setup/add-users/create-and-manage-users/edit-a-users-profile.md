@@ -30,12 +30,17 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 43dda4542793db997d906b2afecaaee1ac829176
 workflow-type: tm+mt
-source-wordcount: '3451'
-ht-degree: 64%
+source-wordcount: '3800'
+ht-degree: 59%
 ---
 # ユーザーのプロファイルの編集
+
+<!-- becky check me: Added the Preview notice below because this article now has highlighted date-effective job role content. The source says the date-effective-user-job-roles flag is currently on only for some customers (agency package, some sandboxes). Confirm whether the notice should instead say this is limited availability. Remove the notice and the preview highlighting when the feature is GA. -->
+
+<div class="preview">このページで強調表示されている情報は、まだ一般に利用できない機能を指します。 すべてのユーザーのプレビュー環境でのみ使用できます。</div>
+
 
 Adobe Workfront 管理者は、ユーザーを作成し、既存ユーザーのプロファイルを管理できます。 ユーザーの作成については、[ユーザーの追加](../../../administration-and-setup/add-users/create-and-manage-users/add-users.md)を参照してください。
 
@@ -78,7 +83,7 @@ Adobe Workfront 管理者は、ユーザーを作成し、既存ユーザーの�
 
 {{step-1-to-users}}
 
-1. ユーザーを選択し、**編集** アイコン ![編集アイコン &#x200B;](assets/edit-icon.png)をクリックします。
+1. ユーザーをSelectしてから、**編集** アイコン ![編集アイコン &#x200B;](assets/edit-icon.png)をクリックします。
 
    ユーザーの編集ボックスが表示されます。
 
@@ -93,7 +98,7 @@ Adobe Workfront 管理者は、ユーザーを作成し、既存ユーザーの�
   >
   >Workfrontでユーザー名を編集しても、Adobe Admin Consoleでユーザー名は編集されません。
 
-* **電子メールアドレス**: ユーザーの電子メールアドレスは、Workfrontのユーザー名でもあります。 このフィールドでは大文字と小文字が区別され、一意である必要があります。 ユーザーが、一意でないメールアドレスを 10 分以内に 3 回追加しようとすると、reCAPTCHA 応答が表示されます。
+* **電子メールアドレス**: ユーザーの電子メールアドレスは、Workfrontのユーザー名でもあります。 このフィールドでは大文字と小文字を区別し、一意である必要があります。 ユーザーが、一意でないメールアドレスを 10 分以内に 3 回追加しようとすると、reCAPTCHA 応答が表示されます。
 
   「**私はロボットではありません**」設定を選択してから続行します。
 
@@ -163,7 +168,7 @@ Adobe Workfront 管理者は、ユーザーを作成し、既存ユーザーの�
 
 ### 通知
 
-新しいユーザーに対して有効にするメール通知を選択します。
+Select新しいユーザーに対して有効にする必要があるメール通知。
 
 Workfront 管理者は、システムレベルおよびグループレベルのすべてのレイアウトテンプレートを表示できます。
 
@@ -173,7 +178,7 @@ Workfront 管理者は、システムレベルおよびグループレベルの�
 
 * **ユーザーがアクティブです**：このオプションを有効にすると、ユーザーがアクティブであることを示します。 アクティブなユーザーは Workfront のライセンスを使用しています。 このフィールドを無効にすると、ユーザーは非アクティブになり、Workfrontにログインできなくなります。
 
-* **アクセス レベル**：このユーザーに割り当てるアクセス レベルを選択します。
+* **アクセス レベル**：このユーザーに割り当てるアクセス レベルは、Selectです。
 
   ユーザーにアクセスレベルを割り当てる場合、自分のアクセスレベルと同じかそれ以下のレベルを割り当てることができます。 （例えば、アクセスレベルが標準の場合、管理者アクセスレベルを割り当てることはできません）。
 
@@ -208,7 +213,7 @@ Workfront 管理者は、システムレベルおよびグループレベルの�
 * **ダイレクトレポート**: ユーザーの会社を指定した場合は、ユーザーのダイレクトレポートも指定できます。 1 人のユーザーが複数の部下を持つことができます。 先にユーザーが会社に関連付けられていないと、このフィールドは表示されません。
 * **ホームチーム**：ユーザーのホームチームを指定します。 ユーザーが持つことができるホームチームは 1 つだけです。 ホームチームは、レイアウトテンプレートを割り当てる場合や、ユーザーに割り当てられたタスクやイシューに対して「作業をする」ボタンを定義する場合に重要になります。
 * **他のチーム**：ユーザーは複数のチームに属することができます。 ユーザーは、ホームエリア内のチームのいずれかに割り当てられた作業アイテムを表示できます。
-* **現在のホームグループ**: ユーザーを割り当てる適切なグループを選択します。 その結果、ユーザーはグループと共有されているオブジェクトにアクセスできるようになります。 また、レイアウトテンプレートをユーザーのホームグループと共有することもできます。
+* **現在のホームグループ**: Selectは、ユーザーを割り当てるのに適切なグループです。 その結果、ユーザーはグループと共有されているオブジェクトにアクセスできるようになります。 また、レイアウトテンプレートをユーザーのホームグループと共有することもできます。
 
   必須フィールドです。 すべてのユーザーは、ホームグループに関連付ける必要があります。 1つを選択しない場合、ホームグループは新しいユーザーのホームグループとして割り当てられます。
 
@@ -276,10 +281,36 @@ Workfront 管理者は、システムレベルおよびグループレベルの�
   リソース管理の環境設定の指定について詳しくは、[リソース管理の環境設定の指定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-resource-mgmt-preferences.md)を参照してください。
 
 <!--
-<span class="preview">(Optional) Date effective job role assignments are used in financial calculations if the user's job role changes during a project.</span>
-
-  <span class="preview">Click **Define roles by date**, select the **Primary Role** and **Other Roles**, and enter the allocation percentage for each role. The roles could be the same as the existing roles (using different percentages), or new roles. Select the Start date when these roles become active. This can be a future date. When the newest roles become active, you can click **Show previous roles** to see the previous, inactive roles.</span>
+becky check me: Replaced the commented-out date effective job roles text with the content below, based on the feature flag overview for date-effective-user-job-roles. Please check:
+1. The UI labels: Define roles by date, Remove date definition, Show previous roles, and the Start date field. Confirm where the section appears relative to Primary Role and Other Roles.
+2. The source says roles are saved with dates only when the feature is on. When it is off, Job Roles shows without dates. Confirm that nothing else needs to be said about the off state.
+3. Confirm that the allocation percentages for each dated set of roles must also total 100%, as they do for the undated roles.
+4. Confirm the rule that a rate set directly on the user always overrides a role rate, and the list of areas that use the dated roles (actual cost and revenue, planned cost and revenue, staffing plans, Resource Planner).
+5. The example below (Junior Designer, Senior Designer, Art Director) comes from the source. Confirm the dates and wording.
 -->
+
+<div class="preview">
+
+（オプション） **日付ごとに役割を定義**: ユーザーの担当業務が時間の経過とともに変化する場合、異なる期間に対して異なる担当業務をユーザーに割り当てることができます。 Workfrontでは、ユーザーの現在のロールのみを使用するのではなく、財務情報を計算する作業日にアクティブなジョブロールを使用します。
+
+「**日付で役割を定義**」をクリックし、**プライマリの役割**&#x200B;および&#x200B;**その他の役割**」を選択し、各役割の割り当て率を入力します。 役割は、既存の役割と同じ（異なる割合を使用）または新しい役割にすることができます。 これらのロールがアクティブになる&#x200B;**開始日**&#x200B;をSelectします。 未来の日付にすることができます。
+
+開始していない役割は今後のブロックに表示され、終了した役割は期限切れとして表示されます。 新しい役割がアクティブになると、**以前の役割を表示**&#x200B;をクリックして、以前の非アクティブな役割を表示できます。 日付を削除するには、**日付定義の削除**&#x200B;をクリックします。
+
+例えば、ユーザーは1月から3月までのジュニアDesigner、4月から12月までのシニアDesigner、翌年のアートディレクターです。 2月に記録された時間は、ジュニアDesignerの料金で請求され、ユーザーがアートディレクターになった後でも5月にシニアDesignerの料金で記録されます。 来年度に予定されている作業は、アートディレクター率を使用しています。
+
+Workfrontでは、次の領域で日付有効な担当業務を使用します。
+
+* 実際のコストと収益（時間が記録された日付でのユーザーの役割に基づく）
+* タスクと割り当てに関する計画されたコストと収益。 予定日にユーザーの役割が変更された場合、料金は平均されます。
+* 人員計画
+* リソースプランナーの1時間あたりのコスト （ユーザーの日付付き役割の平均比率）
+
+>[!NOTE]
+>
+>ユーザーのプロファイルに直接設定されたコスト率または請求レートは、常に担当業務のレートよりも優先されます。 担当業務の日付は、ユーザーがプロファイルにレートを設定していない場合にのみレートに影響します。
+
+</div>
 
 * **スケジュール**：スケジュールをユーザーに関連付けます。 ユーザーのスケジュールは、ユーザーが割り当てられているタスクのタイムラインを計算します。
 
@@ -303,7 +334,7 @@ Workfront 管理者は、システムレベルおよびグループレベルの�
 
 * **デフォルトの時間タイプ**：ユーザーのデフォルトの時間タイプを選択します。 これは、ユーザーが時刻をログに記録する際にデフォルトで使用される時間タイプです。
 * **利用可能な時間タイプ**：ユーザーが使用できる時間タイプを選択します。 これらの時間タイプは、ユーザーが時間を記録できる Workfront のどこにでも表示されます。 ユーザーは、プロジェクトレベルおよびユーザーレベルで有効になっている時間タイプのみを表示できます。 ユーザーが使用できる時間タイプについて詳しくは、[時間タイプと可用性の定義](/help/quicksilver/timesheets/create-and-manage-timesheets/define-hour-types-and-availability.md)を参照してください。
-* **時間を**&#x200B;に記録：ユーザーが作業項目の時間を時間または日数で記録するかどうかを選択します。 詳しくは、[時間を時間単位で記録するか日単位で記録するかを設定](/help/quicksilver/timesheets/config-timesheet-prefs/config-time-logged-hrs-days.md)を参照してください。
+* **作業時間を**&#x200B;に記録：Selectでは、時間または日数で作業項目の作業時間を記録する必要があるかどうかを指定します。 詳しくは、[時間を時間単位で記録するか日単位で記録するかを設定](/help/quicksilver/timesheets/config-timesheet-prefs/config-time-logged-hrs-days.md)を参照してください。
 * **FTE**：これは、ユーザーのフルタイム換算です。 Workfront ではこの数値を使用して、システムレベルの「リソース管理環境設定」が「規定のスケジュール」に設定されている場合にのみ、規定のスケジュールに基づいてユーザーの空き時間が計算されます。
 
   FTE は、ユーザーが作業に費やせる時間を示します。 これには、オーバーヘッドや、プロジェクト作業に費やされた時間が含まれます。 例えば、ミーティングやトレーニングに費やした時間も FTE に含まれます。
@@ -358,14 +389,14 @@ Workfront 管理者は、システムレベルおよびグループレベルの�
 レート属性は、ジョブロールやユーザーなど、レートが存在するWorkfrontの領域でサポートされます。 ユーザーのプロファイルに属性が適用されると、割り当ては自動的に正しいレートに解決されます。
 
 1. 「**新しいセットを追加**」をクリックします。
-1. 属性値を選択します。
+1. 属性値をSelectします。
 
    Workfront管理者は、使用可能な属性を設定します。 これには、代理店、所在地、コストセンター、顧客、または組織に必要なその他の属性が含まれます。
 
 1. （オプション）有効な日付を持つ属性の別のセットを追加するには：
 
    1. 「**新しいセットを追加**」をクリックします。
-   1. 現在の属性セットの&#x200B;**終了日**&#x200B;を選択します。
+   1. 現在の属性セットの&#x200B;**終了日**&#x200B;をSelectに設定します。
 
       次のセットの&#x200B;**開始日**&#x200B;が自動的に追加されます。
 

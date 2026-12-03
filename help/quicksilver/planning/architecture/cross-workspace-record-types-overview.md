@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
+source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
 workflow-type: tm+mt
-source-wordcount: '1974'
+source-wordcount: '2078'
 ht-degree: 3%
 ---
 # クロスワークスペースのレコードタイプの概要
@@ -153,13 +153,15 @@ Adobe Workfront Planningでは、レコードタイプに対してクロスワ�
 
 * 元のワークスペースからグローバルレコードタイプ用に作成されたフィールドは、レコードタイプが追加されたすべてのワークスペースから表示されます。
 
+  プライマリワークスペースのレコードタイプには、最大500個のフィールドを追加できます。
+
   フィールド設定は、元のワークスペースからのみ編集できます。
 
   元のワークスペースで作成されたフィールドの設定は、セカンダリワークスペースでの権限に関係なく、すべてのメンバーのセカンダリワークスペースで読み取り専用です。
 
   セカンダリワークスペース管理者は、元のワークスペースで設定されたフィールドのフィールド設定を変更できません。 元のワークスペースのフィールド設定を変更できるのは、元のワークスペースのワークスペースマネージャーのみです。
 
-  <!--<span class="preview">Fields created for the global record types in their secondary workspaces are not visible in the primary workspace.</span>-->
+  セカンダリ ワークスペース内のグローバル レコード タイプ用に作成された<span class="preview"> フィールドは、プライマリ ワークスペースには表示されません。</span>
 
 ### セカンダリワークスペースのグローバルレコードタイプに関する考慮事項
 
@@ -193,18 +195,17 @@ Adobe Workfront Planningでは、レコードタイプに対してクロスワ�
 
     セカンダリワークスペースのレコードタイプに追加されたビジネスルールは、このワークスペースのレコードにのみ適用されます。
 
+  * 新しいフィールドを追加
+
+    フィールドはセカンダリワークスペースにのみ存在し、他のワークスペースには表示されません。
+
+    セカンダリワークスペースのレコードタイプには、最大100個のローカルフィールドを追加できます。
+
+    セカンダリワークスペースから共有されたビューは、それらのワークスペースで作成されたフィールドが含まれている場合、他のワークスペースではアクセスできません。
+
+    プライマリワークスペースで作成されたフィールドのみが、他のワークスペースで表示されます。
+
   </div>
-
-  <!--
-    move the second div below this bullet at release: 
-    * Add new fields
-
-        The fields exist only in the secondary workspace and they are not visible in any other workspace. 
-
-        A view shared from the secondary workspace will not be accessible in any other workspace if it contains fields created in those workspaces. 
-        
-        Only fields created in the primary workspace are visible in other workspaces. 
-    -->
 
 
 

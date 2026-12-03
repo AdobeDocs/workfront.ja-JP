@@ -30,10 +30,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
 workflow-type: tm+mt
-source-wordcount: '2016'
-ht-degree: 14%
+source-wordcount: '2111'
+ht-degree: 15%
 ---
 # ビューを共有
 
@@ -41,15 +41,15 @@ ht-degree: 14%
 there are several mentions on how to share public links for global record types in secondary workspaces in this articel; you have to update all of these mentions when something changes
 -->
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">このページでハイライト表示されている情報は、まだ一般に利用できない機能を示します。 すべてのユーザーのプレビュー環境でのみ使用できます。 リリースからプレビューの後、高速リリースを有効にしたお客様は、同じ機能を毎月実稼動環境でも使用できます。</span>
+
+<span class="preview">迅速リリースについて詳しくは、[組織での迅速リリースを有効または無効にする](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)を参照してください。</span>
+
 
 {{planning-important-intro}}
 
-Adobe Workfront Planning でレコードを操作する際に、他のユーザーとビューを共有して、共同作業を確実に行えます。
+Adobe Workfront プランニングでレコードを操作する際に、他のユーザーとビューを共有して、共同作業を確実に行えます。
 
 >[!IMPORTANT]
 >
@@ -199,6 +199,7 @@ Old:
 
 
 * ビューにアクセスできる組織外のユーザーは、他のビューを作成したり、共有ビューを編集したり、ビュー内のレコード情報を追加、削除、編集したりすることはできません。
+* グローバルレコードタイプのセカンダリワークスペースのローカルフィールドを含む<span class="preview"> ビューは、他のワークスペースではアクセスできません。 ローカル グローバル レコード フィールドは、作成されたワークスペースでのみ表示されます。</span>
 
 ## ビューに対する権限を内部的に共有する
 

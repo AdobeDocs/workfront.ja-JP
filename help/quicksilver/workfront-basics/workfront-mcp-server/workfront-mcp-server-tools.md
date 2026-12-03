@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 13131dd1a22f35a1ff6700575fd3b02c1bdfcf34
+source-git-commit: 11925c0d9486b2714e0e33b99866fcdd45a536c3
 workflow-type: tm+mt
-source-wordcount: '3627'
+source-wordcount: '3776'
 ht-degree: 5%
 ---
 
@@ -246,9 +246,34 @@ AI エージェンティックプラットフォームがWorkfront アイテム�
 
 | タイトル | ツール名 | 機能 | アクション |
 | --- | --- | --- | --- |
-| リソースの検索 | `planning_search_resources` | ワークスペース、レコードタイプ、名前でビューを検索します。 | 読み取り |
+| リソースを検索 | `planning_search_resources` | ワークスペース、レコードタイプ、名前でビューを検索します。 | 読み取り |
 | 共有データを検索 | `planning_search_sharing_data` | 共有と権限のユーザー、グループ、チーム、役割、会社名を検索します。 | 読み取り |
 | ユーザーを検索 | `planning_search_users` | ページネーションをサポートするユーザーを検索します。 | 読み取り |
+
+<div class="preview">
+
+### プランニングカレンダー
+
+ツールは、設定の「日付と時間」セクションにあるプランニングの地域の休日とカスタムイベントを参照します。
+
+| タイトル | ツール名 | 機能 | アクション |
+| ------- | ----------- | -------------- | -------- |
+| カレンダーリスト | planning_get_calendar_list | カレンダーのリストを返します。 | 読み取り |
+| ホリデーカレンダーがある国を探す | planning_get_holiday_countries | 休暇カレンダーで使用可能な国を返します。 | 読み取り |
+| 休日のプレビュー | planning_preview_holidays | カレンダーに追加される前に、休日をプレビューします。 | 読み取り |
+| 休日を探す | planning_get_calendar_holidays | カレンダーの休日を返します。 | 読み取り |
+| カレンダーのタイムラインを検索 | planning_get_calendar_timeline | カレンダーのタイムラインを返します。 | 読み取り |
+| カレンダーイベントの検索 | planning_search_calendar_events | カレンダー内のイベントを検索します。 | 読み取り |
+| カレンダーの作成 | planning_create_calendar | カレンダーを作成します。 | 編集 |
+| カレンダーの更新 | planning_update_calendar | カレンダーを更新します。 | 編集 |
+| カレンダーの削除 | planning_delete_calendar | カレンダーを削除します。 | 編集 |
+| カレンダーイベントの作成 | planning_create_calendar_events | 1つ以上のカレンダーイベントを作成します。 | 編集 |
+| カレンダーイベントの更新 | planning_update_calendar_event | カレンダーイベントを更新します。 | 編集 |
+| カレンダーイベントの削除 | planning_delete_calendar_events | 1つ以上のカレンダーイベントを削除します。 | 編集 |
+
+</div>
+
+
 
 ## ワークフローツール
 

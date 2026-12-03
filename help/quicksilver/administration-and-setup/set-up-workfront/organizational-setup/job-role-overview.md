@@ -32,12 +32,17 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: b524776012c6437f9b753b437093ecfd8a8d387b
 workflow-type: tm+mt
-source-wordcount: '440'
-ht-degree: 99%
+source-wordcount: '504'
+ht-degree: 86%
 ---
 # 担当業務の概要
+
+<!-- becky check me: Added the Preview notice below because this article now has highlighted date-effective job role content. The source says the date-effective-user-job-roles flag is currently on only for some customers (agency package, some sandboxes). Confirm whether the notice should instead say this is limited availability. Remove the notice and the preview highlighting when the feature is GA. -->
+
+<div class="preview">このページで強調表示されている情報は、まだ一般に利用できない機能を指します。 すべてのユーザーのプレビュー環境でのみ使用できます。</div>
+
 
 担当業務は、ユーザーが満たせる可能性のある機能的能力またはスキルセットを表します。 この記事では、[!DNL Adobe Workfront] における担当業務の様々な使用法について説明します。
 
@@ -50,6 +55,9 @@ ht-degree: 99%
 担当業務は、以下の目的で使用できます。
 
 * ユーザーを担当業務に関連付けて、ユーザーが実行できるスキルを示すことができます。 1 人のユーザーを複数の担当業務に関連付けることができます。 詳しくは、[ユーザーを追加](../../../administration-and-setup/add-users/create-and-manage-users/add-users.md)および[ユーザーのプロファイルを編集](../../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md)を参照してください。
+<!-- becky check me: Added the next bullet to point to date effective job roles. Confirm the wording and placement. -->
+
+* <span class="preview">異なる期間に対して、ユーザーに異なる担当業務を割り当てることができます。 次に、Workfrontは、コストと収益を計算する際に、作業日に有効な担当業務を使用します。 詳しくは、[&#x200B; ユーザーのプロファイルの編集](../../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md)を参照してください。</span>
 * [!DNL Workfront] リソース管理ツールを使用する場合は、ユーザーを担当業務に関連付ける必要があります。 場合によっては、これは [!DNL Workfront] でリソースを管理するための前提条件です。 詳しくは、[リソース管理の概要](../../../resource-mgmt/resource-mgmt-overview/get-started-resource-management.md)を参照してください。
 * 担当業務をリソースプールに追加できます。 追加された役割に関連付けられたすべてのユーザーが、リソースプールの一員になります。 詳しくは、[リソースプールの作成](../../../resource-mgmt/resource-planning/resource-pools/create-resource-pools.md)を参照してください。
 * 誰が作業を完了できるかがまだわからない場合は、担当業務を作業アイテムに割り当てるためのプレースホルダーとして使用できます。

@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: fb5bc6f0563c8009b4b4496ffceef621c89c660c
+source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
 workflow-type: tm+mt
-source-wordcount: '598'
-ht-degree: 21%
+source-wordcount: '653'
+ht-degree: 19%
 ---
 <!--keep the 30 connection limit in yellow till Jan 2026-->
 
@@ -51,7 +51,8 @@ Workfront プランニングで作成できるオブジェクトの数の制限�
 | 1つのWorkfront インスタンスのワークスペースの数 | 無制限* |
 | 1 つのワークスペースのセクションの数 | 50 |
 | 1つのワークスペースのレコードタイプの数 | 100（すべてのセクションのレコードタイプと、ワークスペーステンプレートを使用して作成されたレコードタイプを含みます） |
-| 1 つのレコードタイプのレコード数 | 25,000 |
+| 実稼動中の1つのレコードタイプのレコード数 | 25,000 |
+| <span class="preview"> プレビューの1つのレコードタイプのレコード数</span> | <span class="preview">計画Select: 25,000 <br>計画Prime: 50,000 <br>計画Ultimate: 100,000 </span> |
 | 1つのワークスペースのレコード数 | Planning Select: 25,000 <br> Planning Prime: 500,000 <br> Planning Ultimate: 1,000,000 |
 | Workfront Planningの1つのインスタンスの合計レコード数 | Planning Select: 500,000 <br> Planning Prime: 2,000,000 <br> Planning Ultimate：無制限 |
 | 1 つのレコードタイプまたは分類のフィールド数 | 500 |
@@ -78,6 +79,10 @@ Workfront プランニングで作成できるオブジェクトの数の制限�
 | <span class="preview"> レコードタイプごとのルックアップフィールドの数</span> | 40 |
 | <span class="preview"> レコードタイプごとの長テキスト検索フィールドの数</span> | 5 |
 | <span class="preview">1つの長テキスト検索フィールド セル （テーブル ビュー内）の値の文字数</span> | 5万文字 |
+| <span class="preview"> グローバル レコード タイプを</span>にインポートできるワークスペースの数 | 100 |
+| <span class="preview"> グローバルレコードタイプに含めることができるフィールドの数</span> | プライマリの元のワークスペースの<span class="preview">500 <br>、その他のすべてのセカンダリ ワークスペースの100 ローカル フィールド </span> |
+
+
 
 * 管理が困難になったり、ワークフローが断片化しすぎたりする可能性があるため、ワークスペースを過剰に多く用意しないことをお勧めします。
 
