@@ -30,10 +30,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '309'
-ht-degree: 31%
+source-wordcount: '306'
+ht-degree: 27%
 ---
 # レコードビューの複製
 
@@ -178,4 +178,4 @@ Old:
 
    ![&#x200B; オプション付きの表示に関する詳細メニュー](assets/more-menu-for-views-expanded-with-delete-option.png)
 
-   ビューが複製され、新しいビューの名前が次のパターンに従います。`Original view's name (Copy)` 新しいビュータブは、すべてのビュータブの最後に表示されます。
+   ビューが複製され、新しいビューの名前が次のパターンに従います。`Original view's name (Copy)` 新しいビューが&#x200B;<span class="preview">**マイビュー** セクション </span>に表示されます。

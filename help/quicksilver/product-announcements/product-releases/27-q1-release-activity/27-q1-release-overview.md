@@ -5,10 +5,10 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: a80733494dbf95ddb5a43b70dd02f2ea6a10038d
+source-git-commit: 08273a42d24aa68533cc5c2034a09e85e61e5627
 workflow-type: tm+mt
-source-wordcount: '1837'
-ht-degree: 12%
+source-wordcount: '2723'
+ht-degree: 9%
 ---
 
 # 2027年第1四半期リリースの概要
@@ -41,7 +41,10 @@ ht-degree: 12%
 * [アジャイルの機能強化](#agile-enhancements)
 * [AIの機能強化](#ai-enhancements)
 * [ドキュメントの機能強化](#documents-enhancements)
-* [プロジェクトの強化](#project-enhancements)
+* [財務管理の機能強化](#financial-management-enhancements)
+* [プロジェクトの機能強化](#project-enhancements)
+* [レポートの機能強化](#reporting-enhancements)
+* [機能強化の要求](#requesting-enhancements)
 * [その他の機能強化](#other-enhancements)
 
 ### 管理者機能の強化
@@ -54,6 +57,73 @@ ht-degree: 12%
             <td><strong>プレビュー</strong></td>
             <td><strong>迅速リリース</strong></td>
             <td><strong>四半期ごと</strong></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">一括編集で高度な表示ロジックを適用するための新しいシステム環境設定</a></p>
+                <p>[!BADGE Workflow Prime以降]{type=Informative}</p>
+                <p>システム環境設定の新しい設定を使用して、オブジェクトを一括編集する際に高度な表示ロジックが機能するかどうかを設定できるようになりました。</p>
+            </td>
+            <td><p>2026年12月3日（PT）</p></td>
+            <td><p>2026年12月17日（PT）</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">基本表示ロジックを高度な表示ロジックに変換</a></p>
+                <p>[!BADGE Workflow Prime以降]{type=Informative}</p>
+                <p>「詳細ロジック」オプションをオンにすると、既存の基本表示ロジックが自動的に高度な表示ロジック式に変換されます。</p>
+            </td>
+            <td><p>2026年12月3日（PT）</p></td>
+            <td><p>2026年12月17日（PT）</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">レイアウトテンプレートでカスタムアプリケーションをピン留めしたページとして追加する</a></p>
+                <p>管理者は、カスタムアプリケーションをレイアウトテンプレートのピン留めページとして追加できるようになりました。</p>
+            </td>
+            <td><p>2026年12月3日（PT）</p></td>
+            <td><p>2026年12月17日（PT）</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+<!--
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">Control MCP tools access by access level</a></p>
+                <p>You can now control what each user can do through the Workfront MCP server by setting an MCP tools access level on each access level.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">Share companies</a></p>
+                <p>You can now share companies the same way you share other objects such as projects and tasks.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+-->
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">カスタム四半期の変更</a></p>
+                <p>設定の「カスタム四半期」領域の名前が「日付」および「イベント」に変更され、プランニング・パッケージを持つ顧客に対する新しいセクションが追加されました。</p>
+            </td>
+            <td><p>2026年12月3日（PT）</p></td>
+            <td><p>2026年12月17日（PT）</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">数式の定数</a></p>
+                <p>管理者は、計算フィールドで参照できる、グローバルに定義された再利用可能な式を作成できるようになりました。</p>
+            </td>
+            <td><p>2026年12月2日（PT）</p></td>
+            <td><p>未定</p></td>
+            <td><p>未定</p></td>
         </tr>
         <tr>
             <td>
@@ -76,8 +146,8 @@ ht-degree: 12%
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">カスタムフィールドをお気に入りにマーク</a></p>
-                <p>カスタムフィールドをお気に入りとしてマークできるようになりました。これにより、フィルター、ビュー、グループ化を作成する際や、フォームデザイナーのフィールドライブラリで、使用可能なフィールドの上部に表示されます。</p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">カスタムフィールドを特集フィールドとしてマーク</a></p>
+                <p>フィルター、ビュー、グループ化を作成する際や、フォームデザイナーのフィールドライブラリで、カスタムフィールドを注目項目としてマークして、使用可能なフィールドの上部に表示できるようになりました。</p>
             </td>
             <td><p>2026年10月29日（PT）</p></td>
             <td><p>2026年12月17日（PT）</p></td>
@@ -141,6 +211,33 @@ ht-degree: 12%
         </tr>
         <tr>
             <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">AI共同作業者の新しい「共同作業者を追加」ページ</a></p>
+                <p>AI共同作業者を追加すると、新しい「共同作業者を追加」ページは、カスタム、Adobe ネイティブ、すぐに使用できる共同作業者を整理し、トリガーエリアを追加します。</p>
+            </td>
+            <td><p>2026年12月3日（PT）</p></td>
+            <td><p>2026年12月17日（PT）</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">すぐに使用できる新しい事前定義済みのAI コラボレーター</a></p>
+                <p>コラボレーターの追加ページから、メタデータマネージャー、実稼動スペシャリスト、バージョン比較、およびコンテキストサマライザー事前構築済みAI コラボレーターをオンにできるようになりました。</p>
+            </td>
+            <td><p>2026年12月3日（PT）</p></td>
+            <td><p>2026年12月17日（PT）</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">プランニングカレンダーとタイムラインイベントが、Workfront MCP サーバーから利用できるようになりました</a></p>
+                <p>Workfront MCP サーバーのプランニングカレンダーツールを使用して、Workfront プランニングカレンダー、休日、カスタムイベントを作成および管理できるようになりました。</p>
+            </td>
+            <td><p>2026年12月3日（PT）</p></td>
+            <td><p>2026年12月17日（PT）</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">受注コーディネーターの事前定義済みAI Collaboratorの設定</a></p>
                 <p>[!BADGE Concurrent release]{type=Neutral}</p>
                 <p>管理者は、AI共同作業者として事前に構築された受注コーディネーターを作業エージェントとして設定し、問題が見つからない、不明確な、または一貫性のない情報をチェックできるようになりました。</p>
@@ -192,7 +289,16 @@ ht-degree: 12%
             <td><strong>迅速リリース</strong></td>
             <td><strong>四半期ごと</strong></td>
         </tr>
-            <tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">統合ドキュメント承認の委任</a></p>
+                <p>統合ドキュメントの承認を別のユーザーに委任し、レビューを承認、却下、または完了としてマークできるようになりました。</p>
+            </td>
+            <td><p>2026年12月3日（PT）</p></td>
+            <td><p>2026年12月17日（PT）</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">Adobeのクラウドストレージと統一されたレビューと承認に関するWorkfront Fusionのシナリオを評価</a></p>
                 <p>Adobe クラウドストレージと統一されたレビューと承認をサポートするバージョンのWorkfrontに移行する前に、Fusionの移行評価スキルを使用して、どのWorkfront Fusion シナリオで更新が必要かを確認できるようになりました。 </p>
@@ -235,17 +341,6 @@ ht-degree: 12%
             <td><p>January 21, 2027</p></td>
         </tr>
 -->
-<!--
-        <tr>
-            <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">Delegate unified document approvals</a></p>
-                <p>You can now delegate your unified document approvals to another user, who can approve, reject, or mark reviews complete on your behalf.</p>
-            </td>
-            <td><p>October 29, 2026</p></td>
-            <td><p>November 12, 2026</p></td>
-            <td><p>January 21, 2027</p></td>
-        </tr>
--->
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">統一されたレビューと承認のメール通知を設定</a></p>
@@ -258,32 +353,48 @@ ht-degree: 12%
     </tbody>
 </table>
 
-<!--
-
-### Financial Management enhancements
+### 財務管理の機能強化
 
 <table>
     <tbody>
         <tr>
-            <td><strong>Feature</strong>
+            <td><strong>機能</strong>
             </td>
-            <td><strong>Preview</strong></td>
-            <td><strong>Fast release</strong></td>
-            <td><strong>Quarterly</strong></td>
+            <td><strong>プレビュー</strong></td>
+            <td><strong>迅速リリース</strong></td>
+            <td><strong>四半期ごと</strong></td>
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md">Deactivate exchange rates</a></p>
-                <p>System administrators can now deactivate currencies from the list of exchange rates and activate them again later.</p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md">ユーザーに対する有効な担当業務の日付</a></p>
+                <p>期間ごとに異なる担当業務をユーザーに割り当てることができるようになりました。Workfrontでは、作業日にアクティブな担当業務を使用して財務情報を計算します。</p>
             </td>
-            <td><p>October 29, 2026</p></td>
-            <td><p>November 12, 2026</p></td>
+            <td><p>2026年12月3日（PT）</p></td>
+            <td><p>2026年12月17日（PT）</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+<!--
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md">Apply markup to billable expenses</a></p>
+                <p>You can now apply markup to billable expenses, which is added to the planned and actual revenue of the project.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
             <td><p>January 21, 2027</p></td>
+        </tr>
+-->
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md">為替レートを無効にする</a></p>
+                <p>システム管理者は、為替レートのリストから通貨を非アクティブ化し、後で再びアクティブ化できるようになりました。</p>
+            </td>
+            <td><p>2026年12月3日（PT）</p></td>
+            <td><p>2026年12月17日（PT）</p></td>
+            <td><p>2027年1月21日</p></td>
         </tr>
     </tbody>
 </table>
-
--->
 
 ### プロジェクトの強化
 
@@ -296,6 +407,26 @@ ht-degree: 12%
             <td><strong>迅速リリース</strong></td>
             <td><strong>四半期ごと</strong></td>
         </tr>
+<!--
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-projects.md">Project hierarchy now available</a></p>
+                <p>The new Hierarchy area of a project, program, or portfolio shows a collapsible list of all associated projects, tasks, and issues.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-projects.md">Associate projects with a parent project</a></p>
+                <p>You can now group related projects under a parent project to create object hierarchies that represent the relationships between projects.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+-->
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-projects.md">コメントスレッドを解決</a></p>
@@ -327,6 +458,106 @@ ht-degree: 12%
     </tbody>
 </table>
 
+### レポートの機能強化
+
+<table>
+    <tbody>
+        <tr>
+            <td><strong>機能</strong>
+            </td>
+            <td><strong>プレビュー</strong></td>
+            <td><strong>迅速リリース</strong></td>
+            <td><strong>四半期ごと</strong></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">Canvas ダッシュボードのWorkfront オブジェクトレポートに、接続されたプランニングレコードを含める</a></p>
+                <p>Workfront オブジェクトに接続されているプランニングレコードのデータをCanvas ダッシュボードレポートに含めることができるようになりました。</p>
+            </td>
+            <td><p>2026年12月3日（PT）</p></td>
+            <td><p>2026年12月17日（PT）</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">テーブルとドリルダウンの時間セグメント別に日付フィールドをグループ化する</a></p>
+                <p>テーブルまたはドリルダウンの日付フィールドでグループ化する場合、日、週、月、年など、グループ化する時間セグメントを選択できるようになりました。</p>
+            </td>
+            <td><p>2026年12月3日（PT）</p></td>
+            <td><p>2026年12月17日（PT）</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">表示できないダッシュボードへのアクセスをリクエスト</a></p>
+                <p>表示権限のないダッシュボードから直接アクセスをリクエストできるようになりました。</p>
+            </td>
+            <td><p>2026年12月3日（PT）</p></td>
+            <td><p>2026年12月17日（PT）</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">カンバスダッシュボードの表レポートの並べ替え環境設定</a></p>
+                <p>レポート作成者は、Canvas ダッシュボードのテーブルレポートに最大3つのデフォルトのソートレベルを保存できるようになりました。</p>
+            </td>
+            <td><p>2026年12月3日（PT）</p></td>
+            <td><p>2026年12月17日（PT）</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">フィルターとクイック検索キャンバスダッシュボードのプランニング段落フィールド</a></p>
+                <p>カンバスダッシュボードのリッチテキスト（段落）フィールドの内容によって、プランニングレコードを検索できるようになりました。</p>
+            </td>
+            <td><p>2026年12月3日（PT）</p></td>
+            <td><p>2026年12月17日（PT）</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">Canvas ダッシュボードで既存のクラシックレポートをより簡単に検索して選択できます</a></p>
+                <p>レポートリストでは、カンバスダッシュボードに追加する際に、適切なクラシックレポートを見つける方法が増えました。</p>
+            </td>
+            <td><p>2026年12月3日（PT）</p></td>
+            <td><p>2026年12月17日（PT）</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">PDFのレガシーレポートとリストの書き出しに保持されるリッチテキスト形式</a></p>
+                <p>従来のレポートまたはリストをPDFに書き出すときに、リッチテキストカスタムフィールドに適用した書式が表示されるようになりました。</p>
+            </td>
+            <td><p>2026年12月3日（PT）</p></td>
+            <td><p>2026年12月17日（PT）</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+    </tbody>
+</table>
+
+### 機能強化の要求
+
+<table>
+    <tbody>
+        <tr>
+            <td><strong>機能</strong>
+            </td>
+            <td><strong>プレビュー</strong></td>
+            <td><strong>迅速リリース</strong></td>
+            <td><strong>四半期ごと</strong></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-requests.md">新しいリクエストエクスペリエンス用にリクエストランディングページを再設計</a></p>
+                <p>リクエストランディングページにはページヘッダーが再設計され、リクエストキューを検索するための検索ボックスには「+ リクエスト」ボタンが追加されました。</p>
+            </td>
+            <td><p>2026年12月2日（PT）</p></td>
+            <td><p>2026年12月17日（PT）</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+    </tbody>
+</table>
+
 ### その他の機能強化
 
 <table>
@@ -340,6 +571,44 @@ ht-degree: 12%
         </tr>
         <tr>
             <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">拡張リストの「新規」ボタンと「書き出し」ボタンを再設計</a></p>
+                <p>強化リストの「新規」、「追加」、「書き出し」ボタンが一致し、新しい青い「追加」、「書き出し」ボタンが表示されるようになりました。</p>
+            </td>
+            <td><p>2026年12月3日（PT）</p></td>
+            <td><p>2026年12月17日（PT）</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">カスタムセクションを追加して拡張ビューを整理する</a></p>
+                <p>拡張リストでカスタムセクションを作成して、マイビュー、共有ビュー、システムビューと並べて、ビューを整理できるようになりました。</p>
+            </td>
+            <td><p>2026年12月3日（PT）</p></td>
+            <td><p>2026年12月17日（PT）</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">拡張リストでのビューのコピーの変更</a></p>
+                <p>新しい「コピー」オプションでは、編集できないビューがコピーされ、環境設定でコピーすると、変更内容をコピーできるようになりました。また、管理しているビューをコピーできます。</p>
+            </td>
+            <td><p>2026年12月3日（PT）</p></td>
+            <td><p>2026年12月17日（PT）</p></td>
+            <td><p>2027年1月21日</p></td>
+        </tr>
+<!--
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Filter date fields by relative dates in enhanced lists</a></p>
+                <p>You can now filter date fields by relative dates, such as "Is today" or "Is this month," in enhanced lists.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+-->
+        <tr>
+            <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">タスク、問題、ドキュメントの概要パネルのルックアンドフィールを更新しました</a></p>
                 <p>概要パネルのルックアンドフィールが更新され、情報とフィールドが別々のタブに整理されます。</p>
             </td>
@@ -347,17 +616,6 @@ ht-degree: 12%
             <td><p>2026年12月17日（PT）</p></td>
             <td><p>2027年1月21日</p></td>
         </tr>
-<!--
-        <tr>
-            <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Enhanced list button and icon improvements</a></p>
-                <p>Button text and icons in all enhanced lists now match for a more consistent interface across Workfront.</p>
-            </td>
-            <td><p>November 5, 2026</p></td>
-            <td><p>December 17, 2026</p></td>
-            <td><p>January 21, 2027</p></td>
-        </tr>
--->
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">強化リストの合計レコード数を確認する</a></p>
@@ -376,17 +634,6 @@ ht-degree: 12%
             <td><p>2026年11月12日（PT）</p></td>
             <td><p>2027年1月21日</p></td>
         </tr>
-<!--
-        <tr>
-            <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Add sections to organize enhanced views</a></p>
-                <p>You can now create sections in the View dropdown menu of an enhanced list to organize related views.</p>
-            </td>
-            <td><p>October 29, 2026</p></td>
-            <td><p>November 12, 2026</p></td>
-            <td><p>January 21, 2027</p></td>
-        </tr>
--->
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">拡張リストの更新</a></p>

@@ -28,12 +28,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 039e2feb5b235023f23405bc17f098cf0872e294
+source-git-commit: 7da34e4e87518dc88dab658c9cc198ca9eef4c0a
 workflow-type: tm+mt
-source-wordcount: '3574'
+source-wordcount: '3612'
 ht-degree: 28%
 ---
 # カスタムフォームおよびフィールドへの論理ルールの追加
+
+{{preview-fast-release-general}}
 
 ロジックルールを使用すると、フォームのフィールドをさらにカスタマイズできます。
 
@@ -133,8 +135,8 @@ ht-degree: 28%
 1. 「**カスタムフォーム**」をクリックします。
 1. 新規カスタムフォームを作成するか、既存のフォームを開きます。 詳しくは、[&#x200B; カスタムフォームの作成](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)を参照してください。
 1. 必要に応じて、フォームにフィールドを追加します。 少なくとも1つの複数選択フィールド（ラジオボタン、ドロップダウン、チェックボックス）が、表示されるターゲットフィールドの前に配置されていなければなりません。
-1. ターゲットフィールドを選択し、**ロジックを追加**&#x200B;をクリックします。
-1. ロジックビルダーの「**表示**」タブを選択します。
+1. ターゲットフィールドをSelectし、**ロジックを追加**&#x200B;をクリックします。
+1. ロジックビルダーの「**表示**」タブにSelectを追加します。
 1. 「**表示ルールを追加**」をクリックします。
 
    ![表示ロジックビルダー](assets/simple-display-logic1.png)
@@ -191,11 +193,15 @@ ht-degree: 28%
 1. 「**カスタムフォーム**」をクリックします。
 1. 新規カスタムフォームを作成するか、既存のフォームを開きます。 詳しくは、[&#x200B; カスタムフォームの作成](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)を参照してください。
 1. 必要に応じて、フォームにフィールドを追加します。
-1. ロジックを適用するフィールドを選択し、**ロジックを追加**&#x200B;をクリックします。
-1. ロジックビルダーの「**表示**」タブを選択します。
+1. ロジックを適用するフィールドをSelectし、**ロジックを追加**&#x200B;をクリックします。
+1. ロジックビルダーの「**表示**」タブにSelectを追加します。
 1. **詳細モード**&#x200B;を有効にします。
 
    表示ロジックのシンプル モードをサポートしていないフィールドタイプの場合、このオプションは自動的にオンにされる場合があります。
+
+   >[!NOTE]
+   >
+   ><span class="preview">基本表示ロジックが既にフィールドに適用されている場合、詳細設定モードをオンにすると、既存の基本表示ロジックは自動的に詳細表示ロジック式に変換されます。 ロジックを再作成する必要はありません。</span>
 
    ![表示ロジックの詳細モード &#x200B;](assets/advanced-display-logic-blank-editor.png)
 
@@ -217,7 +223,7 @@ ht-degree: 28%
 1. 新規カスタムフォームを作成するか、既存のフォームを開きます。 詳しくは、[&#x200B; カスタムフォームの作成](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)を参照してください。
 1. 必要に応じて、フォームにフィールドを追加します。 スキップロジックの定義フィールドは、複数選択フィールド（ラジオボタン、ドロップダウン、チェックボックス）である必要があります。
 1. 定義フィールドを選択し、画面左下の「**ロジックを追加**」をクリックします。
-1. ロジックビルダーの「**スキップ**」タブを選択します。
+1. ロジックビルダーの「**スキップ**」タブをSelectします。
 1. 「**スキップルールを追加**」をクリックします。
 
    ![スキップロジックビルダー](assets/skip-logic1.png)
@@ -268,8 +274,8 @@ IF({status} = 'PLN', ARRAY({description}, ','))
 1. 「**カスタムフォーム**」をクリックします。
 1. 新規カスタムフォームを作成するか、既存のフォームを開きます。 詳しくは、[&#x200B; カスタムフォームの作成](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)を参照してください。
 1. 必要に応じて、フォームにフィールドを追加します。
-1. ロジックを適用するフィールドを選択し、**ロジックを追加**&#x200B;をクリックします。
-1. ロジックビルダーの「**デフォルト値**」タブを選択します。
+1. ロジックを適用するフィールドをSelectし、**ロジックを追加**&#x200B;をクリックします。
+1. ロジックビルダーの「**デフォルト値**」タブをSelectします。
 
    ![&#x200B; デフォルト値ロジック ビルダー](assets/default-value-blank-editor.png)
 
@@ -313,8 +319,8 @@ IF({DE:Budget Field} < 0,
 1. 「**カスタムフォーム**」をクリックします。
 1. 新規カスタムフォームを作成するか、既存のフォームを開きます。 詳しくは、[&#x200B; カスタムフォームの作成](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)を参照してください。
 1. 必要に応じて、フォームにフィールドを追加します。
-1. ロジックを適用するフィールドを選択し、**ロジックを追加**&#x200B;をクリックします。
-1. ロジックビルダーの「**検証**」タブを選択します。
+1. ロジックを適用するフィールドをSelectし、**ロジックを追加**&#x200B;をクリックします。
+1. ロジックビルダーの「**検証**」タブにSelectを追加します。
 
    ![検証ロジックビルダー](assets/validation-logic-blank-editor.png)
 
@@ -355,8 +361,8 @@ IF(
 1. 「**カスタムフォーム**」をクリックします。
 1. 新規カスタムフォームを作成するか、既存のフォームを開きます。 詳しくは、[&#x200B; カスタムフォームの作成](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)を参照してください。
 1. 必要に応じて、フォームにフィールドを追加します。
-1. ロジックを適用するフィールドを選択し、**ロジックを追加**&#x200B;をクリックします。
-1. ロジックビルダーの「**書式設定**」タブを選択します。
+1. ロジックを適用するフィールドをSelectし、**ロジックを追加**&#x200B;をクリックします。
+1. ロジックビルダーの「**フォーマット**」タブにSelectを追加します。
 
    ![&#x200B; ロジックビルダーの書式設定](assets/formatting-logic-blank-editor.png)
 
@@ -418,8 +424,8 @@ IF($$USER.{role}.{name}="Resource Manager", true)
 1. 「**カスタムフォーム**」をクリックします。
 1. 新規カスタムフォームを作成するか、既存のフォームを開きます。 詳しくは、[&#x200B; カスタムフォームの作成](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)を参照してください。
 1. 必要に応じて、フォームにフィールドを追加します。
-1. ロジックを適用するフィールドを選択し、**ロジックを追加**&#x200B;をクリックします。
-1. ロジックビルダーの「**編集可能性**」タブを選択します。
+1. ロジックを適用するフィールドをSelectし、**ロジックを追加**&#x200B;をクリックします。
+1. ロジックビルダーの「**編集可能性**」タブにSelectを追加します。
 
    ![編集可能性ロジックビルダー](assets/editability-blank-editor.png)
 

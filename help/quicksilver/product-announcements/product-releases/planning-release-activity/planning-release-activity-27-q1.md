@@ -18,16 +18,340 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: bcd87200467aa7f62af4c4c54f692b174ab3e517
+source-git-commit: 12313b324508721db1516fb49a18c6ffd5b6b311
 workflow-type: tm+mt
-source-wordcount: '1852'
-ht-degree: 3%
+source-wordcount: '4014'
+ht-degree: 2%
 ---
 # Adobe Workfront Planningの2027年第1四半期のリリースアクティビティ
 
 この記事では、2027年第1四半期リリース中にWorkfront Planningでリリースされる機能について説明します。
 
 Adobe Workfront計画でリリースされたすべての機能の一覧については、[Adobe Workfront計画リリースアクティビティ：記事インデックス &#x200B;](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md)を参照してください。
+
+## リクエストフォームのタイトルと説明をフォームビルダーで直接編集できます
+
+>[!NOTE]
+>
+>プレビュー：2026年12月2日（PT）
+>プロダクション高速リリース：2026年12月17日（PT）
+>すべての人のための制作：2027年1月21日
+
+リクエストフォームのタイトルと説明をフォームビルダーで直接編集できるようになったため、フォームのタイトルの「その他」メニューから開く個別の編集ボックスはありません。
+
+詳しくは、[Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md)でのリクエストフォームの作成と管理を参照してください。
+
+## 承認済みのリクエストで計画レコードを作成できない場合のフィードバックがより明確になる
+
+>[!NOTE]
+>
+>プレビュー：2026年12月2日（PT）
+>プロダクション高速リリース：2026年12月17日（PT）
+>すべての人のための制作：2027年1月21日
+
+1対1の接続されたアイテムが別のレコードで既に使用されているため、承認済みのリクエストがそのプランニングレコードを作成できない場合、Workfrontはリクエスト担当者に通知し、その理由を説明するようになりました。 競合の原因となった計画参照フィールドはリクエストで強調表示されるので、依頼者はリクエストを編集して別のオプションを選択できます。
+
+## 新しいリクエストエクスペリエンス用にリクエストランディングページを再設計
+
+>[!NOTE]
+>
+>プレビュー：2026年12月2日（PT）
+>プロダクション高速リリース：2026年12月17日（PT）
+>すべての人のための制作：2027年1月21日
+
+新しいリクエストエクスペリエンスを使用する際に、リクエストランディングページを次のように改善しました。
+
+* ページヘッダーのルックアンドフィールを再設計
+* リクエストフォームを検索するための検索ボックスに「**+ リクエスト**」ボタンが追加されました
+
+詳しくは、[&#x200B; レコードを作成するためのAdobe Workfront計画リクエストの送信](/help/quicksilver/planning/requests/submit-requests.md)を参照してください。
+
+## GenStudioのアクティベーションにおけるネイティブなブランド接続フィールド
+
+>[!NOTE]
+>
+>プレビュー：2026年12月3日（PT）
+>プロダクション高速リリース：2026年12月3日（PT）
+>すべての人のための制作：2026年12月3日
+>[!BADGE スケジュール外]{type=Neutral}
+
+>[!NOTE]
+>
+>この機能は、Adobe GenStudio for Performance Marketingにアクセスできるお客様が利用できます。
+
+アクティベーションレコードタイプに、従来のブランドフィールドに代わるネイティブのブランド接続フィールドが含まれるようになりました。 既存のブランド値は自動的に新しいフィールドに移行され、レガシーフィールドは環境から削除されます。 あなたの側に何の行動も必要ありません。
+
+## プランニングカレンダーとタイムラインイベントが、Workfront MCP サーバーから利用できるようになりました
+
+>[!NOTE]
+>
+>プレビュー：2026年12月3日（PT）
+>プロダクション高速リリース：2026年12月17日（PT）
+>すべての人のための制作：2027年1月21日
+
+Workfront MCP サーバーのプランニングカレンダーツールを使用して、Workfront プランニングカレンダー、休日、カスタムイベントを作成および管理できるようになりました。 これらのツールは、Claude、Copilot、その他のAI ハーネスなど、MCP互換のあらゆるAI クライアントから機能します。
+
+詳しくは、[Adobe Workfront MCP server tools](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md)を参照してください。
+
+## カスタムイベントと休日の設定
+
+>[!NOTE]
+>
+>プレビュー：2026年12月3日（PT）
+>プロダクション高速リリース：2026年12月17日（PT）
+>すべての人のための制作：2027年1月21日
+
+システム管理者は、Workfront計画パッケージを購入した際に、セットアップ領域で共有イベントカレンダーを設定できるようになりました。 これには、地域の祝日、会計四半期、カスタムイベントカレンダーが含まれます。 カスタムイベントは、CSVまたはExcel ファイルから一括でインポートできます。 Workfrontでは、祝日とカスタムイベントは表示されません。 これらは、組織全体のプランニングタイムラインおよびカレンダービューでのみ表示されます。
+
+詳しくは、[&#x200B; カスタム四半期、日付、イベントの設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md)を参照してください。
+
+## レコードタイプのレコード設定領域のレコード権限と再設計に粒度を追加する
+
+>[!NOTE]
+>
+>プレビュー：2026年12月3日（PT）
+>プロダクション高速リリース：2026年12月17日（PT）
+>すべての人のための制作：2027年1月21日
+
+レコードの共有時に「**招待されたユーザーのみが**」オプションを使用して、レコードへの権限を持つユーザーを制限できるようになりました。 ワークスペース権限を持つユーザーのみがレコードに追加できます。
+
+この機能強化を行う前は、ワークスペース内のすべてのユーザーが、デフォルトですべてのレコードに対する表示権限を持っていました。
+
+このアップデートの一環として、以下のアップデートも行いました。
+
+* レコードにデフォルトの権限を付与するために、レコードタイプの「レコード設定」領域を再設計しました。
+* レコードにデフォルトの権限を付与するためのワークスペースの「レコードタイプ」領域を削除しました。
+
+詳しくは、[&#x200B; レコードの共有](/help/quicksilver/planning/access/share-records.md)および[&#x200B; レコードのデフォルト権限の設定](/help/quicksilver/planning/access/set-default-record-permissions.md)を参照してください。
+
+## Planningで財務フィールドを編集するために必要な財務データ
+
+>[!NOTE]
+>
+>プレビュー：2026年12月3日（PT）
+>プロダクション高速リリース：2026年12月17日（PT）
+>すべての人のための制作：2027年1月21日
+
+Workfront Planningで財務フィールドを管理するには、ユーザーがアクセスレベルで財務データにアクセスできるようにする必要があります。
+
+Workfront Planningで通貨フィールドを作成または編集する際に、フィールドの管理に必要な財務データアクセスのレベルを指定できる新しい設定が追加されました。 追加のアクセスが必要ないオプションがあります。
+
+>[!NOTE]
+>
+>この設定は、通貨フィールドでのみ使用できます。
+
+詳しくは、[フィールドの作成](/help/quicksilver/planning/fields/create-fields.md)を参照してください。
+
+## 送信済みリクエストに対する依頼者以外のユーザーの追加の権限
+
+>[!NOTE]
+>
+>プレビュー：2026年12月3日（PT）
+>プロダクション高速リリース：2026年12月17日（PT）
+>すべての人のための制作：2027年1月21日
+
+Workspace管理者は、依頼者以外のユーザーが送信したリクエストに対するアクセス権を定義できるようになりました。
+
+リクエストフォームの「権限」エリアを編集すると、フォームを使用して送信されたリクエストに対する他のユーザーの追加アクセス権を定義できます。
+
+ワークスペースのユーザー、またはシステム内の他のユーザー、グループ、チーム、ジョブロール、または会社に権限を付与できます。 リクエストキューで定義すると、リクエストの送信時に権限が自動的に付与され、権限の変更は新しいリクエストにのみ適用されます。
+
+この機能強化の前は、要求者にのみ権限を付与することができました。
+
+詳しくは、[Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md)でのリクエストフォームの作成と管理を参照してください。
+
+## カスタムレイアウトテンプレートが割り当てられていない場合、メインメニューのプランニング表示がプランニングライセンスに従うようになりました
+
+>[!NOTE]
+>
+>プレビュー：2026年12月3日（PT）
+>プロダクション高速リリース：2026年12月17日（PT）
+>すべての人のための制作：2027年1月21日
+
+Workfront PlanningとWorkflowの両方を使用している組織の場合、レイアウトテンプレートが割り当てられていないユーザーには、ワークフローライセンスではなく、プランニングライセンスに基づいたメインメニューに「プランニング」が表示されるようになりました。
+
+プランニング標準ライセンスを持つユーザーには、ワークフローライトを含むワークフローライセンスタイプに関係なく、プランニングが表示されます。 Planning Contributor ライセンスを持つユーザー、またはPlanning ライセンスを持たないユーザーには、メインメニューにPlanningが表示されません。 プランニング領域にアクセスする前に、プランニング領域を含むレイアウトテンプレートが必要です。
+
+割り当てられたレイアウトテンプレートを持つユーザーは影響を受けません。既存のメニュー設定は引き続き適用されます。
+
+詳しくは、[Adobe Workfront計画アクセスの概要](/help/quicksilver/planning/access/access-overview.md)を参照してください。
+
+## 数値フィールドと単一行テキストフィールドの一意の値
+
+>[!NOTE]
+>
+>プレビュー：2026年12月3日（PT）
+>プロダクション高速リリース：2026年12月17日（PT）
+>すべての人のための制作：2027年1月21日
+
+フィールドを作成する場合や、既存のフィールドを編集する場合に、数値フィールドと1行テキストフィールドの値を一意にできるようになりました。 インポート、リクエストフォーム、Workfront MCP サーバーの使用時など、値が重複するフィールドにフラグが付けられ、拒否されます。 空の値は無視されます。 レコードの詳細ページでは、重複は識別されません。
+
+詳しくは、[フィールドの作成](/help/quicksilver/planning/fields/create-fields.md)を参照してください。
+
+## セカンダリワークスペースのグローバルレコードタイプにフィールドを作成する
+
+>[!NOTE]
+>
+>プレビュー：2026年12月3日（PT）
+>プロダクション高速リリース：2026年12月17日（PT）
+>すべての人のための制作：2027年1月21日
+
+既存のグローバルレコードタイプを使用して作成されたレコードタイプに新しいフィールドを追加できるようになりました。 レコードタイプを追加したセカンダリワークスペースからフィールドを作成できます。
+
+これらのフィールドはセカンダリワークスペースに固有であり、一元化されたレコードタイプが存在する元のワークスペースや、それを使用している他のセカンダリワークスペースには表示されません。
+
+>[!NOTE]
+>
+>セカンダリワークスペースから共有されたビューは、それらのワークスペースで作成されたフィールドが含まれている場合、他のワークスペースではアクセスできません。 プライマリワークスペースで作成されたフィールドのみが、他のワークスペースで表示されます。
+
+詳しくは、[&#x200B; クロスワークスペースレコードタイプの概要](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md)を参照してください。
+
+## グローバルレコードタイプのフィールド制限が、ワークスペースごとにカウントされるようになりました
+
+>[!NOTE]
+>
+>プレビュー：2026年12月3日（PT）
+>プロダクション高速リリース：2026年12月17日（PT）
+>すべての人のための制作：2027年1月21日
+
+グローバルレコードタイプのフィールド制限が、レコードタイプが属するワークスペースごとに設定されるようになりました。
+
+このアップデートでは、次の制限が実装されています。
+
+* グローバルレコードタイプは、元のワークスペースに最大500個のフィールドを含めることができます。
+* グローバルレコードタイプは、セカンダリワークスペースに最大100個のローカルフィールドを含めることができます。 グローバルレコードタイプには、元のワークスペースのフィールドも表示されます。
+* グローバルなレコードタイプは、100個のワークスペースにインポートできます。
+
+全体的な制限に加えて、各レコードタイプで許可されるルックアップフィールド、ロングテキストフィールド、接続フィールドの数には制限があります。 この制限は変わりません。
+
+詳しくは、[&#x200B; クロスワークスペースのレコードタイプの概要](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md)および[Adobe Workfront計画オブジェクトの制限の概要](/help/quicksilver/planning/general/limitations-overview.md)を参照してください。
+
+## 1つのレコードタイプのレコード数の増加
+
+>[!NOTE]
+>
+>プレビュー：2026年12月3日（PT）
+>プロダクション高速リリース：2026年12月17日（PT）
+>すべての人のための制作：2027年1月21日
+
+Planningでは、最大100,000件のレコードを含むレコードタイプをサポートし、パフォーマンスが向上しました。 プランニングビューでは、情報が段階的に読み込まれるようになりました。そのため、レコードの数が多いレコードタイプでもビューの読み込みが速く、レスポンシブに保たれます。
+
+Planning パッケージに応じて、1つのレコードタイプの新しいレコード制限は次のとおりです。
+
+* プランニングSelectの場合：25,000 レコード
+* Prime計画の場合：50,000 レコード
+* Ultimate計画の場合：100,000 レコード
+
+この機能強化の前は、すべてのパッケージの制限は25,000 レコードでした。
+
+詳しくは、[Adobe Workfront計画オブジェクト制限の概要](/help/quicksilver/planning/general/limitations-overview.md)を参照してください。
+
+## テーブルビューのグループ化に使用できるフィールド集計
+
+>[!NOTE]
+>
+>プレビュー：2026年12月3日（PT）
+>プロダクション高速リリース：2026年12月17日（PT）
+>すべての人のための制作：2027年1月21日
+
+テーブルビュー内のグループ化されたレコードには、各グループ化のサマリー行と、アグリゲーターが使用可能な各列のサマリー行が表示されるようになりました。 グループ化と概要は同じ集計を使用し、ネストされたグループ化はすべての子レコードを含む独自の概要を取得します。 アグリゲーターは、レコードのフィルタリング、検索、再グループ化、編集を行うと、自動的に更新されます。
+
+詳しくは、[テーブルビューの管理](/help/quicksilver/planning/views/manage-the-table-view.md)を参照してください。
+
+## テーブルビュー用の新しい拡張リッチテキストエディター
+
+>[!NOTE]
+>
+>プレビュー：2026年12月3日（PT）
+>プロダクション高速リリース：2026年12月17日（PT）
+>すべての人のための制作：2027年1月21日
+
+リッチテキストセルを大きなエディターに展開して、長い段落フィールドを読み取り、編集できるようになりました。 書式ツールバーと文字数の制限があるビューを開くには、セルエディターの&#x200B;**エディターを展開** アイコンをSelectします。 フィールドに適用するには、変更内容を保存する必要があります。 編集権限のないフィールドのエディターボックスが読み取り専用ビューで開きます。
+
+詳しくは、[レコードの編集](/help/quicksilver/planning/records/edit-records.md)を参照してください。
+
+## Workfront Planningでビューを整理するためのカスタムセクションの追加
+
+>[!NOTE]
+>
+>プレビュー：2026年12月3日（PT）
+>プロダクション高速リリース：2026年12月17日（PT）
+>すべての人のための制作：2027年1月21日
+
+ビューをより効率的に整理するために、次の節をPlanningのビューのリストに追加しました。
+
+* 自分で作成したビューを表示する&#x200B;**マイ ビュー**。 以前は、リストビューでマイビューを利用できました。 すべてのレコードビューで使用できるようになりました。
+* 共有されたビューの&#x200B;**共有ビュー**。 共有ビューは、以前はリストビューで使用できました。 すべてのレコードビューで使用できるようになりました。
+
+さらに、ビューやビューを共有して移動できるカスタムセクションを作成できるようになりました。 システムビュー（リストビューでのみ使用可能）は移動できません。
+
+詳しくは、[レコードビューの管理](/help/quicksilver/planning/views/manage-record-views.md)を参照してください。
+
+## リスト表示のコピーの変更
+
+>[!NOTE]
+>
+>プレビュー：2026年12月3日（PT）
+>プロダクション高速リリース：2026年12月17日（PT）
+>すべての人のための制作：2027年1月21日
+
+リストビューでビューをコピーする機能に次の更新を加えました。
+
+* 新しいオプション **コピー**&#x200B;を使用すると、編集権限のないビューをコピーできます。 これには、共有されたシステムビューやビューが含まれます。 「コピー」オプションは、常に元のビュー設定をコピーし、ビューに加えた変更は含まれません。 コピーしたビューはマイビューに保存されます。
+* 環境設定&#x200B;**を使用して** コピーするオプションの名前が&#x200B;**変更を加えてコピー**&#x200B;に変更されました。 このオプションは、変更したシステムビュー、または変更した共有ビューでのみ使用できます。 コピーしたビューはマイビューに保存されます。
+* 管理したビューをコピーできるようになりました。 以前は不可能でした。
+
+この機能は、Planningのレコードのプロジェクト接続ページで使用できます。
+
+詳しくは、[Adobe Workfront Planningでのリスト表示の管理](/help/quicksilver/planning/views/manage-the-list-view.md)を参照してください。
+
+<!--
+
+## Filter date fields by relative dates in Planning list views
+
+>[!NOTE]
+>
+>Preview: December 3, 2026
+>Production fast release: December 17, 2026
+>Production for everyone: January 21, 2027
+
+You can now filter date fields by relative dates, such as "Is today," "Is yesterday," "Is tomorrow," "Is this month," "Is last month," and "Is next month" in Planning list views.
+
+These options display in a new "Relative dates" section of the filter condition dropdown, and the filter updates each time the view loads.
+
+Relative dates are available for filters in the list view in Planning.
+
+For information, see [Manage the list view in Adobe Workfront Planning](/help/quicksilver/planning/views/manage-the-list-view.md).
+
+-->
+
+## Workfront オブジェクト接続レコードフィールドのフィルター
+
+>[!NOTE]
+>
+>プレビュー：2026年12月2日（PT）
+>プロダクション高速リリース：2026年12月17日（PT）
+>すべての人のための制作：2027年1月21日
+
+特定の条件を満たすWorkfront オブジェクトタイプをPlanningで接続フィールドとして追加する際に、フィルタリングできるようになりました。
+
+フィルター条件を満たすWorkfront オブジェクトのみが、レコードを編集する際に、接続されたフィールドにオプションとして表示されます。
+
+この機能では、プロジェクト、ポートフォリオ、プログラム、グループ、会社の次のWorkfront オブジェクトタイプを接続する際に、「新規接続」タブに新しい&#x200B;**レコードフィルタリングルール** オプションを追加しました。 この機能強化の前は、フィルターは2つのレコードタイプを接続する場合にのみ使用できました。
+
+詳しくは、[レコードタイプの接続](/help/quicksilver/planning/architecture/connect-record-types.md)を参照してください。
+
+## 「自分が使用しているワークスペース」の上部にワークスペースをピン留めする
+
+>[!NOTE]
+>
+>プレビュー：2026年12月2日（PT）
+>プロダクション高速リリース：2026年12月17日（PT）
+>すべての人のための制作：2027年1月21日
+
+最もよく使用するワークスペースをピン留めして、「自分が使用しているワークスペース」ページに最初に表示されるようにできるようになりました。 ピン留めされたワークスペースは、ピン留めした順序で先頭に表示され、他のすべてのワークスペースはアルファベット順に表示されます。 順序を変更またはリセットするには、ワークスペースのピン留めを解除して再度ピン留めを行います。
+
+詳しくは、[ワークスペースの編集](/help/quicksilver/planning/architecture/edit-workspaces.md)を参照してください。
 
 ## 新しいWorkfront テンプレート：AEM ワークフローを使用したプロジェクトの作成と複数のレコードの作成
 
@@ -127,20 +451,6 @@ CX Enterprise Coworkerを使用して、アイデア創出ブリーフを作成�
 
 詳しくは、[テーブルビューの管理](/help/quicksilver/planning/views/manage-the-table-view.md)を参照してください。
 
-<!--
-
-## Record-level permissions - restricted access to records
-
-PLACEHOLDER: The release note field on the Workfront task points to an anchor story that no longer exists, so there is no description yet. Add the description and help link before unhiding.
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
--->
-
 ## クロスワークスペースの接続がオフの場合、セカンダリワークスペースで接続されたグローバルレコードタイプのレコードの接続を許可する
 
 >[!NOTE]
@@ -170,54 +480,6 @@ PLACEHOLDER: The release note field on the Workfront task points to an anchor st
 レコード数は、クイック検索ボックスの左側、テーブル、タイムライン、またはリストビューの右上隅に表示されます。
 
 詳しくは、[テーブルビューの管理](/help/quicksilver/planning/views/manage-the-table-view.md)を参照してください。
-
-<!--
-
-## Field aggregators available for groupings in the table view
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-Grouped records in the table views now show a summary row for each grouping, plus a grand total for the full table. Groupings and the grand total use the same summary functions, and nested groupings get their own summaries that include all child records. Aggregators update automatically as you filter, search, regroup, or edit records.
-
-For information, see [Manage the table view](/help/quicksilver/planning/views/manage-the-table-view.md).
-
-## Add sections to organize Planning views
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-You can now create sections in the Workfront Planning View dropdown menu to organize related views as your list grows. You can name each section when you create it, then move views from My Views and Shared with Me into your custom sections. System views stay fixed in the System section.
-
-For information, see [Manage record views](/help/quicksilver/planning/views/manage-record-views.md).
-
--->
-
-<!--
-
-## Filters for Workfront objects connected record fields
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-You can now filter for certain Workfront object types that meet a filter criteria when you add them as a connected field in Planning.
-
-Only those Workfront objects that meet your filtering criteria will display as options in connected fields when editing a record.
-
-For this feature, we added a new Record filtering rules option in the New connection tab when connecting the following Workfront object types: projects, portfolios, programs, groups, companies. Prior to this enhancement, filters were available only when connecting two record types.
-
-For information, see [Connect record types](/help/quicksilver/planning/architecture/connect-record-types.md).
-
--->
 
 ## ルックアップフィールド番号の制限
 
@@ -299,28 +561,6 @@ For more information, see [Configure business rules](/help/quicksilver/planning/
 * タイムラインビューにクイック検索を適用すると、1000以上の項目が見つかり、タイムラインの下部にある「さらに読み込む」をクリックすると、検索に一致するレコードをさらに表示できます。
 
 詳しくは、[テーブルビューの管理](/help/quicksilver/planning/views/manage-the-table-view.md)および[タイムラインビューの管理](/help/quicksilver/planning/views/manage-the-timeline-view.md)を参照してください。
-
-<!--
-
-## Additional permissions for users other than requestors to submitted requests
-
->[!NOTE]
->
->Preview: October 28, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-Workspace managers can now define what access to submitted requests users other than requestors have.
-
-By editing the Permissions area of a request form, you can define additional access for other users to requests submitted using the form.
-
-You can grant permissions to workspace users or any other users, groups, teams, job roles or companies in the system. Once defined in the request queue, the permissions are granted automatically when the request is submitted, and any permission changes apply only to new requests.
-
-Prior to this enhancement, you could only grant permissions to requestors.
-
-For information, see [Create and manage a request form in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
-
--->
 
 ## タイムラインビューでの手動によるグループ化の並べ替え
 

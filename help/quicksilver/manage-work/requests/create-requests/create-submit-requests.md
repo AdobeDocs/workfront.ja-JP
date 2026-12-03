@@ -38,9 +38,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4ee702aeded88e330ec456a0e6b5cf1813bfb64e
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '2873'
+source-wordcount: '2953'
 ht-degree: 69%
 ---
 # リクエストの作成と送信
@@ -51,6 +51,10 @@ ht-degree: 69%
 <p>(NOTE: Linked to the UI - do not change/ remove; THIS IS NOW SPLIT IN THREE ARTICLES>> MAKE SURE THE TRANSITION TO THE OTHER TWO IS CLEAR SINCE THIS IS LINKED TO UI)</p>
 <p>(NOTE: this article is linked from Submitting Workfront Requests from Salesforce) </p>
 -->
+
+<span class="preview">このページでハイライト表示されている情報は、まだ一般に利用できない機能を示します。 すべてのユーザーのプレビュー環境でのみ使用できます。 リリースからプレビューの後、高速リリースを有効にしたお客様は、同じ機能を毎月実稼動環境でも使用できます。</span>
+
+<span class="preview">迅速リリースについて詳しくは、[組織での迅速リリースを有効または無効にする](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)を参照してください。</span>
 
 予定作業は、Adobe Workfront ではプロジェクトとタスクで表されます。 ただし、予定外の作業が要求という形で突然舞い込んでくる環境で働いているかもしれません。 Workfront には、リクエストキューを使用してこのタイプの環境に対応するワークフローが用意されています。
 
@@ -158,7 +162,7 @@ Workfront web アプリでリクエストを作成するには：
 
 {{step1-to-requests}}
 
-1. （オプションおよび条件付き）画面の右上にある「**新しいエクスペリエンスに切り替え**」設定を選択します。
+1. （オプションおよび条件付き）画面の右上にある「**新しいエクスペリエンスに切り替え**」設定をSelectします。
 
 1. （条件付き）従来のリクエスト用エクスペリエンスを使用している場合は、ページの右上隅にある「**新しいリクエスト**」をクリックします。
 
@@ -169,13 +173,17 @@ Workfront web アプリでリクエストを作成するには：
 
    **新しいリクエスト** ボックスが開きます。
 
-1. （条件付き）新しいエクスペリエンスに切り替えた場合は、Workfront リクエストキューのパスまたはフォームのいずれかを選択するか、検索バーをクリックします。
+1. （条件付き）新しいエクスペリエンスに切り替えた場合は、次のいずれかの操作を行います。
 
-   検索バーをクリックすると、最も最近使用したキューとフォームが最初に表示されるドロップダウンが表示されます。 リストから1つを選択するか、入力を開始して、キューまたはフォームが表示されたら選択します。
+   * Select Workfront リクエストキューのパスまたはフォーム
+   * ページ上部の会話ボックスをクリックします
+   * <span class="preview"> プレビュー環境で、会話ボックスの&#x200B;**リクエスト**&#x200B;をクリックします。</span>
 
-   >[!TIP]
-   >
-   >このリストには、Workfront リクエストキューとWorkfront Planning リクエストフォームの両方が含まれます
+     会話ボックスをクリックすると、最も最近使用したキューとフォームが最初に表示されるドロップダウンが表示されます。 リストから1つSelectするか、入力を開始し、キューまたはフォームが表示されたら選択します。
+
+     >[!TIP]
+     >
+     >このリストには、Workfront リクエストキューとWorkfront Planning リクエストフォームの両方が含まれています。
 
 1. （条件付き）新しいエクスペリエンスに切り替えた場合は、トピックグループとキューのトピックを選択して、フォームの更新を続行します。
 

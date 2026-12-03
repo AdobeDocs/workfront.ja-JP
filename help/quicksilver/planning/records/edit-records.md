@@ -30,22 +30,22 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '3191'
+source-wordcount: '3314'
 ht-degree: 25%
 ---
 # レコードの編集
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">このページでハイライト表示されている情報は、まだ一般に利用できない機能を示します。 すべてのユーザーのプレビュー環境でのみ使用できます。 リリースからプレビューの後、高速リリースを有効にしたお客様は、同じ機能を毎月実稼動環境でも使用できます。</span>
+
+<span class="preview">迅速リリースについて詳しくは、[組織での迅速リリースを有効または無効にする](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)を参照してください。</span>
+
 
 {{planning-important-intro}}
 
-レコードに関連付けられたフィールドの値を編集することで、Adobe Workfront プランニング内のレコード情報を編集できます。
+レコードに関連付けられたフィールドの値を編集することで、Adobe Workfront Planning 内のレコード情報を編集できます。
 
 レコードの作成と編集を開始する前に、レコードタイプを作成する必要があります。
 
@@ -191,13 +191,17 @@ Old:
   * [レコードタイプのカレンダービューでレコードを編集する](#edit-a-record-in-the-calendar-view-of-a-record-type)
   * [レコードタイプのタイムラインビューでのレコードの編集](#edit-a-record-in-the-timeline-view-of-a-record-type)
 
-<!--
 <div class="preview">
 
-* Single-line text and number fields can be set to have unique values. Any duplicate values are highlighted with a warning. For information, see [Create fields](/help/quicksilver/planning/fields/create-fields.md). 
+* 1行のテキストおよび数値フィールドは、一意の値を持つように設定できます。 重複する値は警告で強調表示され、保存されません。
+
+  空の値は無視されます。
+
+  レコードの詳細ページでは、重複は強調表示されません。
+
+  詳しくは、[フィールドの作成](/help/quicksilver/planning/fields/create-fields.md)を参照してください。
 
 </div>
--->
 
 ## レコードの編集
 
@@ -249,8 +253,6 @@ Old:
 
 1. レコードの行内をクリックして、レコードに関する情報の編集をインラインで開始します。
 
-   ![書式設定テーブル表示を含むレコード段落フィールドを編集](assets/edit-record-paragraph-field-with-formatting-table-view.png)
-
    >[!TIP]
    >
    >  次のフィールドは読み取り専用で、Workfront によって自動的に更新されるので、情報を編集できません。
@@ -267,13 +269,11 @@ Old:
    * 箇条書きリストを追加
    * 番号付きリストを追加
 
-   <!--update screen shot at release of new rich test box and move it below the next step-->
-
    ![段落フィールドのリッチテキストツールバー](assets/rich-text-toolbar-on-paragraph-field.png)
 
-   <!--
-    1. <span class="preview">(Optional) Click the **Expand** icon ![Expand icon](assets/expand-icon.png) in the upper-right corner of the rich-text editing box to enlarge it, add your changes, then click **Save**.</span>
-    -->
+
+1. <span class="preview"> （オプション）リッチテキスト編集ボックスの右上隅にある&#x200B;**エディター** アイコン ![展開アイコン &#x200B;](assets/expand-icon.png)をクリックして拡大し、変更を追加してから、**保存**&#x200B;をクリックします。</span>
+
 
 1. （オプション）接続されたレコードフィールドをダブルクリックして、接続済みレコードやオブジェクトを別のレコードに追加します。 詳しくは、[レコーのを接続](/help/quicksilver/planning/records/connect-records.md)を参照してください。
 1. キーボードの **Enter** キーを押すか、行の外側をクリックして変更を保存します。 変更点は自動的に保存されます。 テーブルビューの右上隅に&#x200B;**保存済み**&#x200B;インジケータが短時間表示され、変更が保存されたことを示します。

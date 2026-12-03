@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '2111'
+source-wordcount: '2113'
 ht-degree: 15%
 ---
 # ビューを共有
@@ -259,7 +259,7 @@ Old:
 
 1. 「**保存**」をクリックします。
 
-   ビューを共有したユーザーは、そのビューに対する権限を持つことに関するアプリ内およびメール通知を受け取ります。<!--<span class="preview">Shared views display in users' **Shared views** section. </span>-->
+   ビューを共有したユーザーは、そのビューに対する権限を持つことに関するアプリ内およびメール通知を受け取ります。<!--<span class="preview">Shared views display in users' **Shared Views** section. </span>-->
 
 1. コピーしたリンクを他のユーザーと共有します。 リンクを受け取ったユーザーが、レコードタイプのページにアクセスして、選択したビューで表示するには、ユーザーがアクティブユーザーであり、Workfront にログインしている必要があります。
 
@@ -293,9 +293,9 @@ Workfront Planningでビューを公開するには：
 
    レコードタイプページが開きます。
 
-1. 「表示」タブで、次のいずれかの操作を行います。
+1. 表示ドロップダウンメニューから、次のいずれかの操作を行います。
 
-   * 共有するビューのタブ名にカーソルを合わせ、ビュー名の右側にある&#x200B;**More** メニュー![More メニュー](assets/more-menu.png)をクリックし、**Share**&#x200B;をクリックします。
+   * 共有するビューのビュー名にカーソルを合わせ、ビュー名の右側にある&#x200B;**More** メニュー![More メニュー](assets/more-menu.png)をクリックし、**Share**&#x200B;をクリックします。
 
    ![共有オプションを使用して拡張されたビューの詳細メニュー](assets/more-menu-for-views-expanded-with-share-option.png)
    * 「**共有** > **現在のビューを共有**」をクリックします
@@ -390,9 +390,9 @@ Workfront Planningでビューを公開するには：
 {{step1-to-planning}}
 
 1. ビューの共有を停止するワークスペースを開き、レコードタイプカードをクリックします。 レコードタイプページが開きます。
-1. 「表示」タブで、次のいずれかの操作を行います。
+1. 表示ドロップダウンメニューから、次のいずれかの操作を行います。
 
-   * 共有するビューのタブ名にカーソルを合わせ、ビュー名の右側にある&#x200B;**More** メニュー![More メニュー](assets/more-menu.png)をクリックし、**Share**&#x200B;をクリックします。
+   * 共有するビュー名にカーソルを合わせ、ビュー名の右側にある&#x200B;**詳細** メニュー![詳細メニュー](assets/more-menu.png)をクリックし、**共有**&#x200B;をクリックします。
 
    * 「**共有** > **現在のビューを共有**」をクリックします
 

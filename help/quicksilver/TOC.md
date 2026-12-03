@@ -3,9 +3,9 @@ user-guide-title: Workfront ガイド
 user-guide-description: 組織で Adobe Workfront を実装し、効果的に使用する方法を学ぶには、本ドキュメント、チュートリアル、その他のリソースを使用します。
 role: User
 feature-set: Workfront
-source-git-commit: 48d02c946361b528b95998d8bf6288d6ae5d1de7
+source-git-commit: cdcd1ea61a6af7982ffd5ce990fcda488fba242d
 workflow-type: tm+mt
-source-wordcount: '14791'
+source-wordcount: '14801'
 ht-degree: 90%
 ---
 # Workfront ガイド {#using}
@@ -23,8 +23,10 @@ ht-degree: 90%
       * [2027年第1四半期：アジャイル機能の強化](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-agile.md)
       * [2027年第1四半期：AIの強化](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md)
       * [2027年第1四半期ドキュメントの機能強化](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md)
-      * {hide-from-toc}[2027年第1四半期の財務管理の機能強化](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md)
+      * [2027年第1四半期の財務管理の強化](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md)
       * [2027年第1四半期プロジェクトの機能強化](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-projects.md)
+      * [2027年第1四半期レポートの強化](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md)
+      * [2027年第1四半期の機能強化のリクエスト](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-requests.md)
       * [2027年第1四半期その他の機能強化](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md)
     * 2026年第4四半期リリース {#release-26-q4}
       * [2026年第4四半期リリースの概要](/help/quicksilver/product-announcements/product-releases/26-q4-release-activity/26-q4-release-overview.md)

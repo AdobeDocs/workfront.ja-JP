@@ -32,9 +32,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf5e862df3570b568d7eb03cbf9b44674cff19ed
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '3288'
+source-wordcount: '3300'
 ht-degree: 3%
 ---
 # Adobe Workfront Planning リクエストを送信して、レコードを作成
@@ -197,8 +197,12 @@ Not sure how to change the request status, but dev also said: Changing the names
    >
    >* 少なくとも1つのワークスペースを表示するアクセス権があります。
 
-1. **送信するリクエストをクリックしてください。** リクエストフォームのリストを開くためのバー。
-1. リストからリクエストフォームを選択するか、リクエストフォーム名の入力を開始してから、リストに表示されたらリクエストフォームを選択します。
+1. **送信するリクエストをクリックしてください。** リクエストフォームのリストを開くための会話ボックス
+
+   または
+
+   <span class="preview"> プレビュー環境で、会話ボックス内の&#x200B;**リクエスト**&#x200B;をクリックします。</span>
+1. リストからリクエストフォームをSelectするか、リクエストフォーム名の入力を開始し、リストに表示されたらリクエストフォームを選択します。
 
    ウィンドウが開き、上部にリクエストフォーム名が表示されます。
 

@@ -28,10 +28,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '4376'
-ht-degree: 36%
+source-wordcount: '4450'
+ht-degree: 35%
 ---
 # テーブルビューの管理
 
@@ -236,7 +236,7 @@ Old:
 
 テーブルビューには最大 500 個のフィールド（または列）を追加できます。
 
-1. レコードタイプページに移動し、テーブルビューのタブをクリックするか、**+ ビュー**&#x200B;をクリックして新しいビューを追加し、**テーブル**&#x200B;を選択します。
+1. レコードタイプページに移動し、表示ドロップダウンメニューからテーブルビュー名をクリックするか、新しいビューを追加してから、**テーブル**&#x200B;を選択します。
 
 1. [フィールドの作成](/help/quicksilver/planning/fields/create-fields.md)の記事の説明に従って、フィールド（または列）の追加を開始します。
 
@@ -328,7 +328,7 @@ Old:
 
 1. （条件付き）表示するフィールドのタイプに応じて、次のいずれかの操作を行います。
 
-   * これらのフィールドタイプのいずれかでフォーマットされた数値、通貨、割合、および数式フィールドの場合は、列<!--<span class="preview">or at the bottom of a grouping</span>-->の下部にある集計ドロップダウンメニューを展開し、次のオプションから選択します。
+   * これらのフィールドタイプのいずれかでフォーマットされた数値、通貨、パーセント、および数式フィールドの場合は、列の下部にある集計ドロップダウンメニューを展開し、次のオプションから選択します。
 
      * **SUM**：列内のすべてのセルの合計を表示します。
      * **MIN**：列のすべてのセルの最小値を表示します。
@@ -362,7 +362,8 @@ Old:
      * 最終変更者
      * レコード ID
    * 数式フィールドと検索フィールドには、フィールド形式に対応する集計が含まれています。
-   * &#x200B;<!--column-level <span class="preview">or group-level</span>--> アグリゲーターは、画面に読み込まれたすべてのレコードを計算する際に結果を表示します。利用可能なすべてのレコードを計算するわけではありません。
+   * <span class="preview">列の下部に集計を適用した後、グループ化が適用されている場合、集計は列全体の値（テーブルの下部）と各グループ化の下部に適用されます。</span>
+   * 列レベル <span class="preview">またはグループレベル </span>のアグリゲーターは、画面に読み込まれたすべてのレコードを計算する際に結果を表示します。使用可能なすべてのレコードを計算するわけではありません。
 
 
 
@@ -675,13 +676,12 @@ FROM LISA: This is the old section. I commented it out vs deleting.
 
    グループ化はテーブルに自動的に適用され、レコードがグループ化の区切り線の下に表示されます。
 
-   <!--
-    <div class="preview">
+   <div class="preview">
 
-    500 records display by default. There might be more records that belong to the visible groupings that are not uploaded by default. Continue to scroll to upload all records. 
+   デフォルトでは500件のレコードが表示されます。 表示されているグループに属するレコードが、デフォルトではアップロードされない場合があります。 引き続きスクロールして、すべてのレコードをアップロードします。
 
-    </div>
-    -->
+   </div>
+
 
 1. （オプション）「**条件を追加**」をクリックし、上記の手順を繰り返して最大3つのグループ化を追加します。
 

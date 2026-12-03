@@ -20,9 +20,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '2096'
+source-wordcount: '2189'
 ht-degree: 2%
 ---
 
@@ -127,6 +127,10 @@ Workfrontのアクセス要件について詳しくは、[Workfront ドキュメ
 
 ## リスト表示の管理 {#manage-a-list-view}
 
+>[!NOTE]
+>
+>リストビューを使用して表示されるすべての領域に、この節で説明するすべての要素があるわけではありません。
+
 Workfront計画のリストビューは、Workfrontの拡張リストと似ています。 拡張ビューからのほとんどの要素は、Workfront Planningのリストビューにも存在します。
 
 詳しくは、[拡張リストの使用](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md)を参照してください。
@@ -181,14 +185,17 @@ Removed - more direct steps below:
       >[!TIP]
       >
       >ビューはシステム全体で共有されます。 1つのレコードタイプのプロジェクトビューを作成すると、接続されたプロジェクトを表示する他のレコードタイプで表示できます。
-      ><!--<span class="preview">You can create custom sections for your views. For more information, see [Manage record views](/help/quicksilver/planning/views/manage-record-views.md). </span>-->
+      ><span class="preview"> ビューのカスタム セクションを作成できます。 詳しくは、[&#x200B; レコードビューの管理](/help/quicksilver/planning/views/manage-record-views.md)を参照してください。</span>
 
-   1. 既存のビューの名前にカーソルを合わせて、**詳細** メニュー![詳細メニュー](assets/more-menu.png)をクリックし、次のいずれかをクリックします。
-      * **名前を変更**&#x200B;して、ビューに新しい名前を付けます
-      * **共有**&#x200B;して、他のユーザーとビューを共有します。 誰かがビューを共有すると、ビュードロップダウンメニューの&#x200B;**共有ビュー**&#x200B;領域に表示されます。
-      * **削除**、ビューを削除します。
-      * **環境設定を使用してコピー** <span class="preview"><!--or **Copy with my changes**</span>-->し、共有された元のビューをコピーする代わりに、変更を加えたビューをコピーします。 これは、システム ビューと共有ビューでのみ使用できます。
-        <!--* <span class="preview">**Copy**, to copy the view</span>-->
+   1. 既存のビューの名前にカーソルを合わせて&#x200B;**詳細** メニュー![詳細メニュー](assets/more-menu.png)をクリックし、アクセスするビューの種類に応じて、次のいずれかをクリックします。
+      * **名前を変更**&#x200B;して、ビューに新しい名前を付けます。 これは&#x200B;**マイビュー**&#x200B;でのみ使用できます。
+      * **共有**&#x200B;して、他のユーザーとビューを共有します。 誰かがビューを共有すると、ビュードロップダウンメニューの&#x200B;**共有ビュー**&#x200B;領域に表示されます。 **マイ ビュー**&#x200B;および&#x200B;**共有ビュー**&#x200B;で利用できます。
+      * **削除**、ビューを削除します。 **システムビュー**&#x200B;では利用できません。
+      * <span class="preview">**コピー**、ビューをコピーします。</span>
+      * **環境設定を使用してコピー** <span class="preview">または&#x200B;**自分の変更を適用してコピー**</span>。自分と共有した元のビューをコピーする代わりに、変更を適用してビューをコピーします。 これは、**システムビュー**&#x200B;および&#x200B;**共有ビュー**&#x200B;でのみ使用できます。
+      * <span class="preview"> セクションに移動して、ビューを作成した既存のセクションまたは新しいセクションに移動します。 詳しくは、[&#x200B; レコードビューの管理](/help/quicksilver/planning/views/manage-record-views.md)を参照してください。</span>
+
+
 
       >[!NOTE]
       >
@@ -280,7 +287,7 @@ Removed - more direct steps below:
          書式設定は、リスト表示にすぐに適用されます。
          「**セルを書式設定**」アイコンの横に青い点があり、ビューに特殊な書式設定が適用されていることを示します。
 
-   1. （オプション）「**グループ化**」アイコン「![&#x200B; グループ化」アイコン「](assets/grouping-icon.png)」をクリックして、リスト内の項目を共通フィールドでグループ化します。 オプションのいずれかを選択するか、検索バーを使用してフィールドを検索します。
+   1. （オプション）「**グループ化**」アイコン「![&#x200B; グループ化」アイコン「](assets/grouping-icon.png)」をクリックして、リスト内の項目を共通フィールドでグループ化します。 Selectのいずれかのオプションを使用するか、検索バーを使用してフィールドを検索します。
 
       フィールドをグループ化するには、リスト内の列である必要があります。 すべてのフィールドタイプをグループ化に使用できるわけではありません。
 

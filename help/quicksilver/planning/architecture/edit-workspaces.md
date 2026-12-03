@@ -30,23 +30,23 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 578d30796b90bde9123847cc231e1a7948de4d52
 workflow-type: tm+mt
-source-wordcount: '819'
-ht-degree: 23%
+source-wordcount: '952'
+ht-degree: 22%
 ---
 # ワークスペースの編集
 
-<!--
-<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">このページの情報は、まだ一般に提供されていない機能を指します。 すべてのユーザーのプレビュー環境でのみ使用できます。 リリースからプレビューの後、高速リリースを有効にしたお客様は、同じ機能を毎月実稼動環境でも使用できます。</span>
+
+<span class="preview">迅速リリースについて詳しくは、[組織での迅速リリースを有効または無効にする](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)を参照してください。</span>
+
 
 
 {{planning-important-intro}}
 
-Adobe Workfront Planning では、ワークスペースは、チームが作業を計画する一元的な場所です。
+Adobe Workfront プランニングでは、ワークスペースは、チームが作業を計画する一元的な場所です。
 
 ワークスペースは、チームが使用するレコードタイプのコレクションで、チームの作業ライフサイクルを表します。 Adobe Workfront Planning では、ワークスペースを完全にカスタマイズできます。
 
@@ -185,6 +185,12 @@ Old:
    >「**サンプルワークスペース**」タブのワークスペースは編集できません。 マルチワークスペーステンプレートバンドルを使用して、「サンプルワークスペース」タブと同様のワークスペースを作成し、独自のワークスペースを編集することをお勧めします。 詳しくは、[ワークスペースの概要](/help/quicksilver/planning/architecture/create-workspaces.md)を参照してください。
 1. （オプション）「**すべてを表示**」をクリックして、追加のワークスペースを表示します。 **すべてを表示** リンクは、2行以上のワークスペースカードがある場合にのみ表示されます。
 1. （オプション）「**表示回数**」をクリックして、画面に表示されるワークスペースの数を制限します。
+1. <span class="preview"> （オプションと条件付き）自分が所属する&#x200B;**ワークスペース** タブで、ワークスペースカードにカーソルを合わせ、**詳細** メニューをクリックし、**ピン**&#x200B;をクリックします。</span>
+
+   <span class="preview"> ワークスペースはタブの上部にピン留めされています。 他のすべてのワークスペースは、ピン留めされたワークスペースの後にアルファベット順に表示されます。</span>
+
+1. <span class="preview"> （オプションおよび条件付き）ピン留めされたワークスペースまたは&#x200B;**詳細** メニューの&#x200B;**ピン** アイコン ![](assets/pin-icon.png)をクリックし、次に&#x200B;**ピン留めを解除**&#x200B;して、タブの上部にあるピン留めされたワークスペース領域からワークスペースを削除します。</span>
+
 1. ワークスペースを編集するには、次のいずれかの操作を行います。
 
    * ワークスペースカードにカーソルを合わせ、カードの右上隅にある&#x200B;**詳細** メニュー![詳細メニュー](assets/more-menu.png)をクリックします
@@ -210,7 +216,7 @@ Old:
 
    * ワークスペースの名前を追加します。<!--did they add a label for this field?-->
    * **説明**: ワークスペースに関する情報を追加します。
-   * ワークスペースに関連付けるアイコンを選択します。
+   * Select ワークスペースに関連付けるアイコン。
 
 1. 「**保存**」をクリックして「ワークスペースを編集」ボックスを閉じ、変更を適用します。
 

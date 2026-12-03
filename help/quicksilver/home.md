@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e6e1bd35cc525995ea48509b48640fb9f24a6c23
+source-git-commit: 21c508e2d95c9b73d1ffeaf2f5c701b9e3ef7a9b
 workflow-type: tm+mt
 source-wordcount: '481'
 ht-degree: 94%
@@ -157,4 +157,7 @@ Adobe Workfront 製品および技術ドキュメントのホームページへ�
 ### コミュニティフォーラムで回答を検索
 
 * **質問する**：ドキュメントで質問の答えが見つからない場合は、[Workfront コミュニティフォーラム](https://experienceleaguecommunities.adobe.com/t5/workfront/ct-p/workfront?profile.language=ja)に投稿して、他のユーザーや専門家に支援を求めてください。
+
+
+
 

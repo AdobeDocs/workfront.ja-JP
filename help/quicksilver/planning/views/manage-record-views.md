@@ -30,20 +30,17 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '1394'
-ht-degree: 33%
+source-wordcount: '1653'
+ht-degree: 28%
 ---
 # レコードビューの管理
 
-<!--
+<span class="preview">このページでハイライト表示されている情報は、まだ一般に利用できない機能を示します。 すべてのユーザーのプレビュー環境でのみ使用できます。 リリースからプレビューの後、高速リリースを有効にしたお客様は、同じ機能を毎月実稼動環境でも使用できます。</span>
 
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
+<span class="preview">迅速リリースについて詳しくは、[組織での迅速リリースを有効または無効にする](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)を参照してください。</span>
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
-
--->
 
 {{planning-important-intro}}
 
@@ -234,23 +231,20 @@ Old:
   >
   >一部のビュー要素は、すべてのビューで使用できるわけではありません。
 
-<!--    
 <div class="preview">
 
-* Record views are organized in the following sections, by default: 
+* レコードビューは、デフォルトで次のセクションに整理されています。
 
-    * **My views**: Views you created. 
-    * **Shared views**: Views shared with you by others. 
-    * **System views**: Views created by the system. System views are available only for list views. 
+  * **マイ ビュー**：作成したビュー。
+  * **共有ビュー**：他のユーザーが共有したビュー。
+  * **システムビュー**: システムによって作成されたビュー。 システムビューは、リストビューでのみ使用できます。
 
-    You cannot rename of modify default view sections. 
+  デフォルトのビューセクションを変更する名前は変更できません。
 
-* You can create custom sections for your views and move your views or the views shared with you to the custom sections. You cannot move system views to a custom view. 
+* ビューのカスタムセクションを作成し、ビューまたは共有されたビューをカスタムセクションに移動できます。 システム ビューをカスタム ビューに移動することはできません。
 
 </div>
--->
 
-<!--above - check for casing, right now it shows capital "V" for these sections-->
 
 ## レコードビューの類似点と相違点
 
@@ -284,6 +278,8 @@ Old:
 | 全画面表示 | ✓ | ✓ | ✓ |  |
 | ビューでのレコードの作成 | ✓ | ✓ | ✓ | ✓ |
 | つながりごとにレコードを分解し |          | ✓ |    |  |
+| ビューのコピーまたは複製 | ✓ | ✓ | ✓ | ✓ |
+| <span class="preview"> カスタムセクションを表示</span> | ✓ | ✓ | ✓ | ✓ |
 
 ## ビューを作成または編集 {#create-or-edit-views}
 
@@ -316,9 +312,9 @@ Old:
    * タイムライン
    * カレンダー
 
-1. 表示タイプを選択し、**作成**&#x200B;をクリックします。 新しいビューがドロップダウンメニュー<!--<span class="preview">in the **My views** section</span>-->に追加されます。
+1. 表示タイプを選択し、**作成**&#x200B;をクリックします。 **マイビュー** セクション </span>のドロップダウンメニュー<span class="preview">に新しいビューが追加されました。
 
-   <!--<span class="preview">Shared views are listed under the **Shared views** section. </span>-->
+   <span class="preview">共有ビューは、**共有ビュー** セクションの下に表示されます。</span>
 
    >[!TIP]
    >
@@ -331,17 +327,25 @@ Old:
 
    ![&#x200B; ビューボックスを作成](assets/create-view-box.png)
 
-   <!--
-    1. <span class="preview">(Optional) From a view you created or that is shared with you, hover over the name of the view, then click the **More** menu ![More menu](assets/more-menu.png) > **Move to section** > choose a section to move the view to another section</span>
-        <span class="preview">Or</span>
-        <span class="preview">Click **New section** to create a section.</span>
-        <span class="preview">The **New section** box opens.</span>
-    1. <span class="preview">(Conditional) In the **New section** box, add a name for the section, then click **Create**.</span>
-        <span class="preview">![New section box for views](assets/new-section-box-with-create-button.png)</span>
-        <span class="preview">The view you selected is placed under the new section. You can move views between sections any time.</span>
-        <span class="preview">Sections you create are visible only to you. Other users can create their own sections.</span>
-    1. <span class="preview">(Optional) Hover over the name of a section, click the **More** menu ![More menu](assets/more-menu.png), then click **Rename** to rename a section.</span>
-    -->
+
+1. <span class="preview"> （オプション）作成したビューまたは共有されたビューから、ビューの名前にカーソルを合わせ、**詳細** メニュー![詳細メニュー](assets/more-menu.png) > **セクションに移動** > セクションを選択してビューを別のセクションに移動</span>します
+
+   <span class="preview">または</span>
+
+   <span class="preview">新しいセクション **をクリックして、セクションを作成します。</span>**
+
+   <span class="preview">新しいセクション **の** ボックスが開きます。</span>
+
+1. <span class="preview"> （条件付き） **新しいセクション** ボックスで、セクションの名前を追加し、**作成**&#x200B;をクリックします。</span>
+
+   <span class="preview">![&#x200B; ビューの新しいセクション ボックス &#x200B;](assets/new-section-box-with-create-button.png)</span>
+
+   <span class="preview">選択したビューは、新しいセクションの下に配置されます。 セクション間では、いつでもビューを移動できます。</span>
+
+   作成した<span class="preview"> セクションは、自分のみが表示できます。 他のユーザーが独自のセクションを作成できます。</span>
+
+1. <span class="preview"> （オプション）セクションの名前にカーソルを合わせ、**詳細** メニュー![詳細メニュー](assets/more-menu.png)をクリックし、**名前変更**&#x200B;をクリックしてセクションの名前を変更します。</span>
+
 1. （オプション）既存のビューを編集するには、現在のビュー名の右側にあるドロップダウンメニューをクリックし、**検索** フィールドにビュー名を入力して、キーボードのEnter キーを押します。
 
    >[!TIP]
@@ -382,7 +386,6 @@ Old:
    ビューは新しいタブとして表示されます。 ビューは、作成時または共有時からの時間順で表示されます。
 1. （オプション）最後のビューの横にある&#x200B;**詳細** メニュー![詳細キャリアダウンアイコン ビュー](assets/more-caret-down-icon-views.png)をクリックすると、選択したレコードタイプのすべてのビューが表示されます。
 
-   最後のビュータブの後の&#x200B;**その他**&#x200B;メニューに、追加のビューが表示されます。 **その他**&#x200B;メニューの横の数字は、追加のビューの数を示します。
 1. （オプション）作成後にビューの名前を変更するには、ビューのドロップダウンメニューをクリックし、**詳細** メニュー![詳細メニュー](assets/more-menu.png) > **名前変更**&#x200B;をクリックしてビュー名を更新します
 
    または

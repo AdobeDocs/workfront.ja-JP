@@ -17,12 +17,18 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: ee344fe88ba7e4fb78a6d80ccbfe5cfa1ecbec47
+source-git-commit: 36439072c82a799e02dc30103292c16a65a52a46
 workflow-type: tm+mt
-source-wordcount: '1961'
+source-wordcount: '2681'
 ht-degree: 2%
 ---
 # AI共同作業者の設定
+
+<!--
+becky check me: Added the Preview notice below because this article now has highlighted content for the new Add Collaborator page. Confirm the Preview and release dates and remove the notice and the preview highlighting when the feature is GA.
+-->
+
+<div class="preview">このページで強調表示されている情報は、まだ一般に利用できない機能を指します。 すべてのユーザーのプレビュー環境でのみ使用できます。</div>
 
 AI協力者とは、AI エージェントをプロジェクト、タスク、イシューに組み込む方法のひとつです。 AI共同作業者を設定し、ユーザーと同じように割り当てることができます。
 
@@ -45,6 +51,27 @@ AI共同作業者が使用するライセンスには請求されません。 �
 * プロジェクトコーディネーター：外部エージェントを設定することなく、プロジェクトのステータスを監視し、プロジェクトの更新を送信できる、すぐに使用できる共同作業者です。
 
   詳細については、[&#x200B; プロジェクト コーディネーターの共同作業者を使用](/help/quicksilver/manage-work/projects/manage-projects/use-project-coordinator.md)を参照してください。
+
+<!--
+becky check me: Added the next section to describe the new Add Collaborator page, based on screenshots. Please check:
+1. The page title (Add Collaborator) and the three group names: Custom Collaborators, Adobe Native Collaborators, Ready to use.
+2. The card names: Review agent, Project coordinator, Intake coordinator, CX Coworker. The Production environment sections still use the names AI Reviewer, Work Agent, and Project Coordinator. Confirm the terms to use for each environment. Work Agent is not a term in Preview, so the Preview sections do not use it.
+5. Added Production environment and Preview environment sections to each procedure, because the new UI is in Preview only. Confirm the heading names and that the Production steps still match the product.
+3. The Ready to use collaborators: Metadata Manager, Production Specialist, Version Comparer, Context Summarizer. Confirm whether these are live and whether more display below the screenshot (for example, Resource PTO Detector).
+4. What the Ready to use toggle does (creates the collaborator? requires a name, access level, and groups?). The screenshot shows only On/Off toggles.
+-->
+
+<div class="preview">
+
+プレビュー環境では、**共同作業者の追加** ページが、共同作業者の種類（レビュー担当者、作業担当者、プロジェクトコーディネーター）の選択に代わり、実稼動環境で使用される&#x200B;**続行**&#x200B;が続きます。 このページでは、オプションを次の領域に整理します。
+
+* **カスタムコラボレーター**：別のプラットフォームからエージェントを接続するか（**サードパーティのエージェントを接続**）、Adobe Agent Builderで構築したエージェントを接続します（**カスタムエージェントを接続**）。
+* **Adobe ネイティブ共同作業者**: Selectは、Adobeが提供する共同作業者の1人です：**担当者のレビュー**、**プロジェクトコーディネーター**、**受注コーディネーター**、または&#x200B;**CX Coworker**。 各カードには、共同作業者が行う作業の種類（レビュー、プロジェクト、タスク/イシューなど）が表示されます。
+* **使用する準備ができました**: Metadata Manager、Production Specialist、Version Comparer、Context Summarizerなどの事前定義済みの共同作業者を切り替えスイッチでオンにします。
+
+事前構築済みの共同作業者について詳しくは、[事前構築済みのAI共同作業者の設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md)を参照してください。
+
+</div>
 
 
 ## アクセス要件
@@ -114,9 +141,14 @@ AI レビュー担当者は、Workfrontブランド、つまりAdobe Brand Intel
 
 1. 左側のナビゲーションで、**AI Collaborators**&#x200B;をクリックします。
 1. 画面の右上隅にある「**新しい共同作業者**」をクリックします。
-1. **Reviewer**&#x200B;をクリックしてから、**Continue**&#x200B;をクリックします。
+1. 実稼動環境で、**Reviewer**&#x200B;をクリックし、**Continue**&#x200B;をクリックします。
+
+   または
+
+   <span class="preview">Preview環境で、**コラボレーターを追加** ページの&#x200B;**Adobe ネイティブコラボレーター**&#x200B;の下にある「**エージェントをレビュー**」をクリックします。</span>
+
 1. 「共同作業者の名前」フィールドに、共同作業者の名前を入力します。 これは、タスクで使用可能な担当者のリストに表示される名前です。
-1. 共同作業者がブランドを使用するか、レビューにAdobe Brand Intelligenceを使用するかを選択します。
+1. Select共同作業者がブランドを使用するか、レビューにAdobe Brand Intelligenceを使用するかを指定します。
 1. （条件付き） AI共同作業者がブランドを使用する場合は、使用するブランドとブランドガイドラインを選択します。
 1. 「**保存**」をクリックします。
 
@@ -132,16 +164,17 @@ AI レビュー担当者は、Workfrontブランド、つまりAdobe Brand Intel
 
 作業エージェントとして機能するエージェントを作成する際のベストプラクティスの一覧については、[作業エージェントのエージェント作成に関するベストプラクティス &#x200B;](#best-practices-for-creating-an-agent-for-a-work-agent)を参照してください。
 
-* [Workfrontでの作業エージェントの設定](#configure-a-work-agent-in-workfront)
+* [実稼動環境での作業エージェントの設定](#configure-a-work-agent-in-workfront)
+* [プレビュー環境での共同作業者の設定](#configure-a-collaborator-in-the-preview-environment)
 * [作業エージェント用のエージェントを作成するためのベストプラクティス](#best-practices-for-creating-an-agent-for-a-work-agent)
 
-### Workfrontでの作業エージェントの設定
+### 実稼動環境での作業エージェントの設定 {#configure-a-work-agent-in-workfront}
 
 {{step-1-to-setup}}
 
 1. 左側のナビゲーションで、**AI Collaborators**&#x200B;をクリックします。
 1. 画面の右上隅にある「**新しい共同作業者**」をクリックします。
-1. **作業エージェント**&#x200B;を選択し、**続行**&#x200B;をクリックします。
+1. Select **作業エージェント**&#x200B;を選択し、**続行**&#x200B;をクリックします。
 1. 「AI共同作業者の名前」フィールドに、共同作業者の名前を入力します。 これは、タスクで使用可能な担当者のリストに表示される名前です。
 1. 「AI共同作業者の説明」フィールドに、共同作業者の目的または実行するアクションの説明を入力します。
 1. 「アクセスレベル」フィールドで、この共同作業者のアクセスレベルを選択します。 このアクセスレベルは、共同作業者の機能を制御し、アクセスレベルはユーザーの機能を制御するのと同じように制御します。
@@ -174,10 +207,63 @@ AI レビュー担当者は、Workfrontブランド、つまりAdobe Brand Intel
    * 通知の送信：エージェントは、更新ストリームにコメントを作成し、作業をリクエストしたユーザー、エージェントを割り当てたユーザー、またはプロジェクトを所有するユーザーをタグ付けします。
    * テキストベースのドキュメントのアップロード
    * タスクを完了としてマーク
-   * タスクフィールドの書き込み：エージェントが書き込むことができるフォームとフィールドを選択します。
-   * プロジェクトフィールドの書き込み：エージェントが書き込むことができるフォームとフィールドを選択します。
+   * タスクフィールドの書き込み：Agentが書き込むことができるフォームとフィールドをSelectします。
+   * プロジェクトフィールドの書き込み：Agentが書き込むことができるフォームとフィールドをSelectします。
 
 1. 「**保存**」をクリックします。
+
+### プレビュー環境での共同作業者の設定 {#configure-a-collaborator-in-the-preview-environment}
+
+<div class="preview">
+
+{{step-1-to-setup}}
+
+1. 左側のナビゲーションで、**AI Collaborators**&#x200B;をクリックします。
+1. 画面の右上隅にある「**新しい共同作業者**」をクリックします。
+1. **共同作業者を追加** ページで、設定する共同作業者のタイプをクリックします。
+
+   * Copilot Studio、Claude、OpenAI、IBM、Writerなどのプラットフォームからエージェントを接続するには、**カスタムコラボレーター**&#x200B;の下で、**サードパーティのエージェントを接続**&#x200B;をクリックします。
+   * Adobe Agent Builderで構築したエージェントを接続するには、**カスタムコラボレーター**&#x200B;の下の「**カスタムエージェントを接続**」をクリックします。
+   * Adobeが提供する共同作業者を使用するには、**Adobe Native Collaborators**&#x200B;で、**CX Coworker**&#x200B;または&#x200B;**受注コーディネーター**&#x200B;をクリックします。
+
+1. 「AI共同作業者の名前」フィールドに、共同作業者の名前を入力します。 これは、タスクで使用可能な担当者のリストに表示される名前です。
+1. 「AI共同作業者の説明」フィールドに、共同作業者の目的または実行するアクションの説明を入力します。
+1. 「アクセスレベル」フィールドで、この共同作業者のアクセスレベルを選択します。 このアクセスレベルは、共同作業者の機能を制御し、アクセスレベルはユーザーの機能を制御するのと同じように制御します。
+1. （オプション）グループ フィールドで、共同作業者が関連付けるグループを選択します。
+
+   >[!NOTE]
+   >
+   >グループ管理者の場合、このフィールドには管理者であるグループのみが表示されます。 グループ管理者は、少なくとも1つのグループを選択する必要があります。
+
+1. （条件付き）Adobe Native共同作業者を選択した場合、外部プラットフォームの資格情報を指定する必要はありません。 Adobe ネイティブ共同作業者について詳しくは、[事前構築済みのAI共同作業者の設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md)を参照してください。
+
+   >[!NOTE]
+   >
+   >事前定義済みのAI Collaboratorを有効にすると、プロビジョニングに約30秒かかります。 共同作業者の準備が整うまで、スピナーが表示されます。
+
+1. （条件付き）サードパーティのエージェントを&#x200B;**接続**&#x200B;することを選択した場合は、エージェントのプラットフォームの認証の詳細を入力します。
+
+   | Platform | 必須の認証 |
+   |---|---|
+   | Claude Managed Agents | Anthropic API キー<br> エージェント ID<br>環境ID |
+   | Copilot Studio | Web チャネルシークレット |
+   | IBM watsonx Orchestrate | サービス URL<br>API キー<br> エージェント ID |
+   | OpenAI エージェント | API キー<br> エージェント ID |
+   | ライタープレイブック | API キー</br>Playbook ID |
+
+1. （条件付き）サードパーティのエージェントを接続&#x200B;**またはカスタムエージェントを接続**&#x200B;を選択した場合は、**接続をテスト**&#x200B;をクリックします。 **&#x200B;**&#x200B;これにより、接続が正しくセットアップされたかどうかを確認できます。
+1. **トリガー**&#x200B;領域で、共同作業者が割り当てられたタスクまたは問題をいつ開始するかを確認します。 デフォルトでは、共同作業者は割り当てられ、作業を開始する準備ができたときに開始されます。 これを変更するには、**Edit** アイコンをクリックし、トリガーを選択します。 詳細については、**これらのトリガーの仕組み**&#x200B;をクリックしてください。
+1. （条件付き）サードパーティまたはカスタムエージェントを選択した場合、共同作業者が作業を完了した後、**で、共同作業者が実行するアクションを切り替えることができます**&#x200B;領域。
+
+   * 通知の送信：エージェントは、更新ストリームにコメントを作成し、作業をリクエストしたユーザー、エージェントを割り当てたユーザー、またはプロジェクトを所有するユーザーをタグ付けします。
+   * テキストベースのドキュメントのアップロード
+   * タスクを完了としてマーク
+   * タスクフィールドの書き込み：Agentが書き込むことができるフォームとフィールドをSelectします。
+   * プロジェクトフィールドの書き込み：Agentが書き込むことができるフォームとフィールドをSelectします。
+
+1. 「**保存**」をクリックします。
+
+</div>
 
 タスクへの割り当て方法など、作業エージェントの詳細については、[作業エージェントの使用](/help/quicksilver/manage-work/tasks/assign-tasks/use-task-collaborators.md)を参照してください。
 
@@ -223,11 +309,17 @@ Workfrontで作業エージェントとして使用するエージェントを�
 
 プロジェクトコーディネーターは、プロジェクトの状況を監視し、作業を軌道に乗せるのに役立つ、すぐに利用できる共同作業者です。 作業エージェントとは異なり、プロジェクトコーディネーターは外部エージェントを設定する必要がありません。
 
+
 {{step-1-to-setup}}
 
 1. 左側のナビゲーションで、**AI Collaborators**&#x200B;をクリックします。
 1. 画面の右上隅にある「**新しい共同作業者**」をクリックします。
-1. **プロジェクトコーディネーター**&#x200B;を選択し、**続行**&#x200B;をクリックします。
+1. 実稼動環境で、**プロジェクトコーディネーター**&#x200B;を選択し、**続行**&#x200B;をクリックします。
+
+   または
+
+   <span class="preview"> プレビュー環境の&#x200B;**コラボレーターを追加** ページの&#x200B;**Adobe ネイティブコラボレーター**&#x200B;で、**プロジェクトコーディネーター**&#x200B;をクリックします。</span>
+
 1. 「**AI Collaborator Name**」フィールドに、プロジェクトコーディネーターの名前を入力します。 これは、プロジェクトの共同作業者として表示される名前です。
 1. （オプション）「**AI Collaborator Description**」フィールドに、プロジェクトコーディネーターの役割や目的の説明を入力します。
 1. 「**アクセスレベル**」フィールドで、プロジェクトコーディネーターのアクセスレベルを選択します。 このアクセスレベルは、共同作業者がプロジェクトで実行できる操作を制御します。アクセスレベルは、ユーザーが実行できる操作を制御するのと同じ方法です。
