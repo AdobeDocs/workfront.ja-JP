@@ -21,17 +21,19 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 67b9e51f20f9f585ff259c68977b45d4bb1e1305
 workflow-type: tm+mt
-source-wordcount: '455'
+source-wordcount: '493'
 ht-degree: 10%
 ---
 # カンバスダッシュボードでのレポートデータのグループ化
 
+{{highlighted-preview}}
+
 >[!IMPORTANT]
 >
->Canvas ダッシュボード機能は現在、ベータ版ステージに参加しているユーザーのみが利用できます。 機能の一部が完了していないか、この段階で意図したとおりに動作しない可能性があります。 ご利用のエクスペリエンスに関するフィードバックは、Canvas ダッシュボードのベータ版の概要記事の「[&#x200B; フィードバックを提供](/help/quicksilver/product-announcements/betas/canvas-dashboards-beta/canvas-dashboards-beta-information.md#provide-feedback)」セクションの手順に従って送信してください。<br>
->バグや技術的な問題についてフィードバックがある場合は、Workfront サポートにチケットを送信してください。 詳しくは、[&#x200B; カスタマーサポートにお問い合わせください](/help/quicksilver/workfront-basics/tips-tricks-and-troubleshooting/contact-customer-support.md).<br>を参照してください
+>Canvas ダッシュボード機能は現在、ベータ版ステージに参加しているユーザーのみが利用できます。 機能の一部が完了していないか、この段階で意図したとおりに動作しない可能性があります。 ご利用のエクスペリエンスに関するフィードバックは、Canvas ダッシュボードのベータ版の概要記事の「[ フィードバックを提供](/help/quicksilver/product-announcements/betas/canvas-dashboards-beta/canvas-dashboards-beta-information.md#provide-feedback)」セクションの手順に従って送信してください。<br>
+>バグや技術的な問題についてフィードバックがある場合は、Workfront サポートにチケットを送信してください。 詳しくは、[ カスタマーサポートにお問い合わせください](/help/quicksilver/workfront-basics/tips-tricks-and-troubleshooting/contact-customer-support.md).<br>を参照してください
 
 
 グループ化によってレポート結果が整理され、関連するレコードが一緒に表示されます。 グループ化の仕組みはレポートタイプによって異なるため、この記事では、それぞれのレポートについて個別のセクションを用意しています。
@@ -78,7 +80,7 @@ ht-degree: 10%
 
 ## 前提条件
 
-データをグループ化する前に、ダッシュボードにレポートを作成するか、ダッシュボードを作成している必要があります。 詳しくは、[&#x200B; キャンバスダッシュボードの作成](/help/quicksilver/reports-and-dashboards/canvas-dashboards/create-dashboards/create-dashboards.md)を参照してください。
+データをグループ化する前に、ダッシュボードにレポートを作成するか、ダッシュボードを作成している必要があります。 詳しくは、[ キャンバスダッシュボードの作成](/help/quicksilver/reports-and-dashboards/canvas-dashboards/create-dashboards/create-dashboards.md)を参照してください。
 
 ## 表レポートの行をグループ化
 
@@ -87,6 +89,8 @@ ht-degree: 10%
 1. **設定** ダイアログボックスで、左側のパネルの&#x200B;**グループ設定** アイコンをクリックします。
 
 1. 「**グループ化を追加**」をクリックし、グループ化するフィールドを選択します。 グループ化は、右側のプレビューに表示されます。
+
+1. <span class="preview"> （オプション）日付フィールドを特定の期間でグループ化するには、**グループ化**&#x200B;をクリックし、目的のオプションを選択します。</span>
 
 1. （オプション）を繰り返して、グループ化をさらに追加します。
 
@@ -97,6 +101,8 @@ ht-degree: 10%
 1. **設定** ダイアログボックスで、左側のパネルの&#x200B;**ドリルダウングループ設定** アイコンをクリックします。
 
 1. 「**グループ化を追加**」をクリックし、ドリルダウンテーブルをグループ化するフィールドを選択します。
+
+1. <span class="preview"> （オプション）日付フィールドを特定の期間でグループ化するには、**グループ化**&#x200B;をクリックし、目的のオプションを選択します。</span>
 
 ## ピボットテーブルレポートでのセグメントの設定
 
@@ -110,4 +116,4 @@ ht-degree: 10%
 
 ## ダッシュボードでのグループ化されたデータの表示
 
-レポートビューアーは、グループ化されたデータを展開、折りたたみ、並べ替えることができます。 詳しくは、[Canvas ダッシュボードを使用](/help/quicksilver/reports-and-dashboards/canvas-dashboards/use-canvas-dashboards.md)の「[&#x200B; グループ化されたデータを使用したレポートの表示](/help/quicksilver/reports-and-dashboards/canvas-dashboards/use-canvas-dashboards.md#view-reports-with-grouped-data)」を参照してください。
+レポートビューアーは、グループ化されたデータを展開、折りたたみ、並べ替えることができます。 詳しくは、[Canvas ダッシュボードを使用](/help/quicksilver/reports-and-dashboards/canvas-dashboards/use-canvas-dashboards.md)の「[ グループ化されたデータを使用したレポートの表示](/help/quicksilver/reports-and-dashboards/canvas-dashboards/use-canvas-dashboards.md#view-reports-with-grouped-data)」を参照してください。
