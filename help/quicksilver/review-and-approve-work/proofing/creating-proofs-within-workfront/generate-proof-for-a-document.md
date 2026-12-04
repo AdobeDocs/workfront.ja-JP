@@ -26,10 +26,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9405aecd5043a8e626e5999461c28f08f81ae249
 workflow-type: tm+mt
-source-wordcount: '617'
-ht-degree: 98%
+source-wordcount: '651'
+ht-degree: 92%
 ---
 # ドキュメント用のプルーフを作成する
 
@@ -88,7 +88,8 @@ If a proof fails to generate after following the steps described in the followin
 
    >[!TIP]
    >
-   >ユーザープロファイルで「**ドキュメントのアップロード時にプルーフを自動生成**」を有効にして、この処理を自動化します。 詳しくは、[個人設定を行う](../../../workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md)を参照してください。
+   >ユーザープロファイルで「**ドキュメントのアップロード時にプルーフを自動生成**」を有効にして、この処理を自動化します。 詳しくは、[設定の設定](../../../workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md)を参照してください。 <br>
+   >この設定は、ドキュメントがAdobe Experience Manager Assetsにリンクされたフォルダーにアップロードされている場合は機能しません。 詳しくは、「[Experience Manager AssetsまたはAssets Essentials用のリンクされたアセットの校正](/help/quicksilver/documents/adobe-workfront-for-experience-manager-assets-essentials/proof-linked-asset-aem.md)」を参照してください。
 
 1. 表示される&#x200B;**新規プルーフ**&#x200B;ページで、以下の操作を実行できます。
 
