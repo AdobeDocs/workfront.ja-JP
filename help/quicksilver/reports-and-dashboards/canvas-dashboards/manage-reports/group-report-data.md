@@ -21,12 +21,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 67b9e51f20f9f585ff259c68977b45d4bb1e1305
 workflow-type: tm+mt
-source-wordcount: '455'
+source-wordcount: '493'
 ht-degree: 10%
 ---
 # カンバスダッシュボードでのレポートデータのグループ化
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -88,6 +90,8 @@ ht-degree: 10%
 
 1. 「**グループ化を追加**」をクリックし、グループ化するフィールドを選択します。 グループ化は、右側のプレビューに表示されます。
 
+1. <span class="preview"> （オプション）日付フィールドを特定の期間でグループ化するには、**グループ化**&#x200B;をクリックし、目的のオプションを選択します。</span>
+
 1. （オプション）を繰り返して、グループ化をさらに追加します。
 
 ## グラフおよびKPI レポートでのドリルダウン グループの設定
@@ -97,6 +101,8 @@ ht-degree: 10%
 1. **設定** ダイアログボックスで、左側のパネルの&#x200B;**ドリルダウングループ設定** アイコンをクリックします。
 
 1. 「**グループ化を追加**」をクリックし、ドリルダウンテーブルをグループ化するフィールドを選択します。
+
+1. <span class="preview"> （オプション）日付フィールドを特定の期間でグループ化するには、**グループ化**&#x200B;をクリックし、目的のオプションを選択します。</span>
 
 ## ピボットテーブルレポートでのセグメントの設定
 
