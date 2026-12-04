@@ -28,7 +28,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
 source-wordcount: '5209'
 ht-degree: 27%
@@ -689,8 +689,12 @@ Old:
 
 1. <span class="preview"> （条件付き、オプション）システム管理者の場合は、次のいずれかをクリックしてセットアップ エリアに移動し、イベントまたは休日カレンダーを設定します：</span>
 
-   * <span class="preview">**イベントカレンダーの編集**</span>
-   * <span class="preview">**ホリデーカレンダーを編集**</span>
+   <div class="preview">
+
+   * **イベントカレンダーの編集**
+   * **ホリデーカレンダーを編集**
+
+   </div>
 
    詳しくは、[Adobe Workfront Planningのカスタム四半期の設定](/help/quicksilver/planning/architecture/configure-dates-and-events-for-planning.md)を参照してください。
 
