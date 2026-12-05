@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 53a9b4426d38c1fb512933f2f027d3258735d88c
 workflow-type: tm+mt
-source-wordcount: '617'
-ht-degree: 98%
+source-wordcount: '520'
+ht-degree: 90%
 ---
 # The projects are imported as new initiatives.プレビューサンドボックス環境でのレポートの送信
 
@@ -88,22 +88,13 @@ Adobe Workfront テスト環境で「レポート配信」オプションを設�
 
 ## プレビュー環境でレポートをスケジューリング
 
-* [プレビュー環境でレポートをスケジューリング](#schedule-reports-in-the-preview-environment)
-
-### プレビュー環境でレポートをスケジューリング
-
-配信されたレポートがプレビュー環境で生成されるかどうかは、「**このテスト環境からEメールを受信する**」が有効になっているかどうかに依存します。
-
-サンドボックス環境からのメールの有効化について詳しくは、[プレビューサンドボックス環境からのメール配信を有効にする](../../../workfront-basics/using-notifications/enable-delivery-emails-from-preview-sandbox-environment.md)を参照してください。
-
-![&#x200B; サンドボックスからのメールの受信オプション &#x200B;](assets/receive-emails-from-sandbox-setting-edit-350x223.png)
 
 プレビュー環境でのレポートの配信スケジュール設定は、本番環境でのレポートのスケジュール設定と同じです。 レポートの配信スケジュールについて詳しくは、[レポート配信の概要](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-report-deliveries.md)を参照してください。
 
-プレビュー環境でレポートの配信をスケジューリングする場合、次のシナリオが考えられます。
+>[!IMPORTANT]
+>
+>プレビュー環境でレポートの配信をスケジュールすると、「このテスト環境からメールを受信」設定が有効になっている場合でも、レポートを受信しているユーザーに電子メールが送信されず、ファイルが生成されません。
 
-* レポートを受信するユーザーに対して「**このテスト環境からEメールを受信する**」が無効になっている場合、レポートの配信をスケジューリングする際にファイルは生成されません。
-* レポートを受信するユーザーに対して「**このテスト環境からEメールを受信する**」を有効にすると、レポートの配信をスケジューリングする際に生成されたファイルがユーザーの「ドキュメント」タブに追加されます。
 
 ## カスタム更新サンドボックス環境でレポートをスケジューリング
 
