@@ -89,7 +89,7 @@ ht-degree: 67%
 1. 「**フィルタールールを追加**」をクリックしてから、**フィールドをSelect**&#x200B;をクリックします。
 
 1. **Select a フィールド** ダイアログボックスで、「**時間**」、「**エントリ日**」の順に選択します。
-   ![時間単位レポートの期間によるフィルタリング ](assets/qs-filtering-hour-report-by-timeframe-350x357.png)
+   ![時間単位レポートの期間によるフィルタリング &#x200B;](assets/qs-filtering-hour-report-by-timeframe-350x357.png)
 
 1. 表示されるドロップダウンで、次のいずれかのオプションを選択します。
 
