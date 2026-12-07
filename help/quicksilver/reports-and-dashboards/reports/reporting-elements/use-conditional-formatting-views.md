@@ -152,7 +152,7 @@ ht-degree: 94%
     <tbody> 
      <tr> 
       <td role="rowheader"><strong>テキストの色</strong></td> 
-      <td> <p>カラーセレクターを使用して、テキストが表示されるカラーを選択します。</p> <p><b>メモ</b></p> <p> フィールドにハイパーリンクが含まれている場合、テキストの色の選択はこのフィールドには適用されません。</p> </td> 
+      <td> <p>Select カラーセレクターを使用して、テキストが表示されるカラー。</p> <p><b>メモ</b></p> <p> フィールドにハイパーリンクが含まれている場合、テキストの色の選択はこのフィールドには適用されません。</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>テキスト形式</strong></td> 
@@ -164,7 +164,7 @@ ht-degree: 94%
      </tr> 
      <tr> 
       <td role="rowheader"><strong>背景</strong></td> 
-      <td>カラーセレクターを使用して、テキストの背景のカラーを選択します。</td> 
+      <td>Select カラーセレクターを使用して、テキストの背景色を指定します。</td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>アイコンを表示</strong></td> 

@@ -113,7 +113,7 @@ Workfront にログインしている必要があります。
 
    * 「**[!UICONTROL ここに質問を入力]**」フィールドにコマンドを入力して、[!DNL Workfront] に直接アクセスします。
 
-     コマンドでは大文字と小文字が区別されません。
+     コマンドでは大文字と小文字を区別しません。
 
      [!DNL Workfront] ボットは、[!DNL Workfront] ボットチャットチャネルのリクエストで返信します。
 
@@ -128,7 +128,7 @@ Workfront にログインしている必要があります。
    項目の検索について詳しくは、 [!DNL Microsoft Teams]&#x200B;[&#128279;](../../workfront-integrations-and-apps/using-workfront-with-microsoft-teams/search-for-and-share-wf-items-in-ms-teams.md) 記事に記載される  [!DNL Microsoft Teams]&#x200B;[&#128279;](../../workfront-integrations-and-apps/using-workfront-with-microsoft-teams/search-for-and-share-wf-items-in-ms-teams.md) section in the Search for and share [!DNL Adobe Workfront]  項目での項目の検索と共有 [!DNL Adobe Workfront] を参照してください。
 
 1. 次のいずれかのコマンドを入力して、Workfront でこれらのアクションを実行します。\
-   コマンドでは大文字と小文字が区別されません。
+   コマンドでは大文字と小文字を区別しません。
 
    * **[!UICONTROL ログイン]** で [!DNL Workfront] にログインする
    * **[!DNL Log out]** で Workfront からログアウトする

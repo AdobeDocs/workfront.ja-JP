@@ -73,6 +73,6 @@ ht-degree: 98%
 
 ### 回答
 
-ユーザーが統合ユーザー管理（UUM）またはAdobe Identity Management システム（IMS）に対して有効になっている場合、「**国**」フィールドでは、国コードの値（US、GB、IN など）のみを使用できます。 読み込む前に、キックスタートテンプレートの「**setCountry**」フィールドで国コードの値が使用されていることを確認します。
+ユーザーが統合ユーザー管理（UUM）またはAdobe ID 管理システム（IMS）に対して有効になっている場合、「**国**」フィールドでは、国コードの値（US、GB、IN など）のみを使用できます。 読み込む前に、キックスタートテンプレートの「**setCountry**」フィールドで国コードの値が使用されていることを確認します。
 
 キックスタートを使用して Workfront でデータを正しく読み込む方法について詳しくは、[キックスタートテンプレートを使用して Adobe Workfront にデータを読み込む](/help/quicksilver/administration-and-setup/manage-workfront/using-kick-starts/import-data-via-kickstarts.md)を参照してください。

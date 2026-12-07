@@ -144,7 +144,7 @@ ht-degree: 91%
   <tr valign="top"> 
    <td> <p><strong>等しくない</strong> </p> </td> 
    <td> <p><strong>notin</strong> </p> </td> 
-   <td> <p>これは、<strong>in</strong> とは反対で、<i>大文字と小文字が区別</i>されます。 指定したリストにない結果のみを返します。</p> <p>この修飾子は、テキストモードのフィルターでのみ使用できます。 フィルターのテキストモードについて詳しくは、<a href="../../../reports-and-dashboards/reports/text-mode/edit-text-mode-in-filter.md" class="MCXref xref">テキストモードを使用したフィルターの編集</a>を参照してください。</p> <p>メモ：<span>フィルターを適用するフィールドに複数のオプションが含まれる場合、指定した選択肢、指定した選択肢と追加の選択肢の両方を含む結果をフィルタリングします。</span> </p> </td> 
+   <td> <p>これは、<strong>in</strong> とは反対で、<i>大文字と小文字を区別</i>します。 指定したリストにない結果のみを返します。</p> <p>この修飾子は、テキストモードのフィルターでのみ使用できます。 フィルターのテキストモードについて詳しくは、<a href="../../../reports-and-dashboards/reports/text-mode/edit-text-mode-in-filter.md" class="MCXref xref">テキストモードを使用したフィルターの編集</a>を参照してください。</p> <p>メモ：<span>フィルターを適用するフィールドに複数のオプションが含まれる場合、指定した選択肢、指定した選択肢と追加の選択肢の両方を含む結果をフィルタリングします。</span> </p> </td> 
   </tr>
   <tr valign="top"> 
    <td> <p> </p> </td> 
