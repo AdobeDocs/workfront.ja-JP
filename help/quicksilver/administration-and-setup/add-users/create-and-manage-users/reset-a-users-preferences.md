@@ -137,7 +137,7 @@ Adobe Workfront 管理者は、Workfront システム内の任意のユーザー
 
    >[!NOTE]
    >
-   >大文字と小文字が区別されます。 U 文字は大文字で、残りの文字は小文字にする必要があります。 例：
+   >大文字と小文字を区別します。 U 文字は大文字で、残りの文字は小文字にする必要があります。 例：
    >
    >`https://experience.adobe.com/#/@company/so:(domain)-(environment)/workfront/resetUser`
 
