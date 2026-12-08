@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 08273a42d24aa68533cc5c2034a09e85e61e5627
+source-git-commit: 09f33910db3807bcee5701199224fcd96be6ed71
 workflow-type: tm+mt
-source-wordcount: '2723'
+source-wordcount: '2796'
 ht-degree: 9%
 ---
 
@@ -32,7 +32,7 @@ ht-degree: 9%
 >
 >* [!BADGE 同時リリース]{type=Neutral}
 >   これらの機能は、機能の一部である他のAdobe製品のリリーススケジュールなどの技術的な状況により、プレビュー環境と実稼動環境で同時にリリースされます。
->* [!BADGE &#x200B; オフスケジュール]{type=Neutral}
+>* [!BADGE  オフスケジュール]{type=Neutral}
 >   これらの機能は、標準のWorkfront リリーススケジュール外でリリースされます。
 
 ## Adobe Workfront の機能強化
@@ -666,8 +666,8 @@ ht-degree: 9%
 
 ## その他のエリアに関するリリースノート
 
-* [Adobe Workfront Fusion リリース アクティビティ &#x200B;](https://experienceleague.adobe.com/ja/docs/workfront-fusion/using/fusion-release-activity/fusion-release-activity)。
-* [Adobe Workfront計画リリース アクティビティ &#x200B;](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md)。
+* [Adobe Workfront Fusion リリース アクティビティ ](https://experienceleague.adobe.com/ja/docs/workfront-fusion/using/fusion-release-activity/fusion-release-activity)。
+* [Adobe Workfront計画リリース アクティビティ ](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md)。
 
 現時点では、リリースには以下に関するアップデートは含まれていまません。
 
@@ -687,7 +687,7 @@ Desktop Proofing Viewerがバージョン 2.3.0からバージョン 2.4.0に更
 
 このアップデートは、Mac と Windows の両方に対応しています。
 
-デスクトップ校正ビューアのダウンロードと更新について詳しくは、[&#x200B; デスクトップ校正ビューアの更新](/help/quicksilver/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer.md)を参照してください。
+デスクトップ校正ビューアのダウンロードと更新について詳しくは、[ デスクトップ校正ビューアの更新](/help/quicksilver/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer.md)を参照してください。
 
 ### バージョン 2.3.0
 
@@ -702,9 +702,21 @@ Desktop Proofing Viewerがバージョン 2.3.0からバージョン 2.4.0に更
 
 * パフォーマンスとセキュリティを向上させるために、基盤となるフレームワーク（Electron）をChrome バージョン 156で実行される最新バージョンに更新しました。
 
-デスクトップ校正ビューアのダウンロードと更新について詳しくは、[&#x200B; デスクトップ校正ビューアの更新](https://experienceleague.adobe.com/ja/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer)を参照してください。
+デスクトップ校正ビューアのダウンロードと更新について詳しくは、[ デスクトップ校正ビューアの更新](https://experienceleague.adobe.com/en/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer)を参照してください。
 
 ## お知らせ
+
+<!--
+becky check me: Draft announcement for the AI Assistant end of availability, based on the banner text in the AI Assistant articles. Confirm the wording and the date (April 15, 2027). Check whether Workfront Planning is affected and update the note as necessary.
+-->
+
+### AI アシスタントは、2027年4月15日以降ご利用いただけなくなります
+
+2026年9月から、AI アシスタントは、業務を遂行するための会話型インターフェイスであるCX Enterprise Coworkerに移行中です。 AI アシスタントは、2027年4月15日以降ご利用いただけなくなります。
+
+現在、AI アシスタントを使用して作業の要約、情報の検索、ヘルプの取得などを行っている場合は、その日付より前に、代わりにCoworkerを使用することを計画してください。
+
+共同作業者について詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)を参照してください。
 
 ### Workfront Planningのアイデア創出スペースがOpen Betaで利用可能に
 
@@ -713,7 +725,7 @@ Desktop Proofing Viewerがバージョン 2.3.0からバージョン 2.4.0に更
 >プレビュー：2026年11月12日（PT）
 >プロダクション高速リリース：2026年11月12日（PT）
 >すべての人のための制作：2026年11月12日
->[!BADGE 同時リリース &#x200B;]{type=Neutral}
+>[!BADGE 同時リリース ]{type=Neutral}
 
 >[!NOTE]
 >
@@ -759,7 +771,7 @@ CX Enterprise Coworkerを使用して、アイデア創出ブリーフを作成�
 
 ### Workfront Maintenance Updates
 
-For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html?lang=ja).
+For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html).
 
 -->
 

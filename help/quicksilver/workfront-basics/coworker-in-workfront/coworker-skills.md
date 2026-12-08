@@ -10,16 +10,16 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 58aec1c9c7dc45c5ecb6ad5d070a4e34b29c458c
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '486'
-ht-degree: 3%
+source-wordcount: '462'
+ht-degree: 4%
 ---
 # CX Enterprise CoworkerでのWorkfrontのスキル
 
 >[!IMPORTANT]
 >
->CX Enterprise Coworkerは現在、ヘルスケアや金融などの機密性の高いデータを扱う企業では利用できません。 AI アシスタントは、これらの組織で利用できます。 詳しくは、[AI アシスタントの概要](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)を参照してください。
+>AI アシスタントは、2027年4月15日以降ご利用いただけなくなります。
 
 この記事では、WorkfrontのCX Enterprise Coworkerで現在利用可能なスキルを紹介します。
 

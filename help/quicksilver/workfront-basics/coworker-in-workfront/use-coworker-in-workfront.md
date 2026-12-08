@@ -10,16 +10,12 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 4ce90527f9255cab318f64d6a489d0e81822bf4b
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '552'
+source-wordcount: '518'
 ht-degree: 8%
 ---
 # WorkfrontでのCX Enterprise Coworkerの使用
-
->[!IMPORTANT]
->
->CX Enterprise Coworkerは現在、ヘルスケアや金融などの機密性の高いデータを扱う企業では利用できません。 AI アシスタントは、これらの組織で利用できます。 詳しくは、[AI アシスタントの概要](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)を参照してください。
 
 Workfront内からCX Enterprise Coworkerにアクセスできます。
 
@@ -30,7 +26,7 @@ WorkfrontでCoworkerを使用する場合、次のような情報とオブジェ
 
 Coworkerは大規模なAdobe CX Enterprise エコシステムの一部であるため、Coworkerを使用して他のAdobe製品の情報やオブジェクトを操作できます。これは、Workfrontの右側のパネルで行うことも、WorkfrontからAdobe Coworkerのインターフェイスに移動することもできます。
 
-Workfront以外でのCoworkerとその機能について詳しくは、[Adobe CX Enterprise Coworker チャットの概要](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/overview)を参照してください。
+Workfront以外でのCoworkerとその機能について詳しくは、[Adobe CX Enterprise Coworker チャットの概要](https://experienceleague.adobe.com/en/docs/coworker/content/chat/overview)を参照してください。
 
 
 ## アクセス要件
@@ -61,12 +57,12 @@ Workfront以外でのCoworkerとその機能について詳しくは、[Adobe CX
 * Coworkerで操作する前に、Workfront オブジェクトに対する既存のアクセス権と権限が必要です。 例えば、Coworkerでプロジェクトに関する情報を表示するには、少なくともプロジェクトへの表示アクセス権が必要です。
 * Workfrontで変更を加えるには、組織のシステム環境設定で「MCP ツールを書き込む」オプションを有効にする必要があります。 デフォルトでは、Coworkerには読み取り専用の機能があります。
 
-  詳細と手順については、[&#x200B; システム環境設定の設定](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md)を参照してください。
+  詳細と手順については、[ システム環境設定の設定](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md)を参照してください。
 
 
 ## Workfrontでの共同作業の使用
 
-1. Workfront ページの上部で、同僚アイコン ![同僚アイコン &#x200B;](assets/coworker-icon.png)をクリックします。
+1. Workfront ページの上部で、同僚アイコン ![同僚アイコン ](assets/coworker-icon.png)をクリックします。
 1. 質問を入力するか、画面の右側にあるパネルにプロンプトを表示します。
 
 1. Coworkerが必要な回答を提供しない場合は、プロンプトを調整して、もう一度試してください。
@@ -80,14 +76,14 @@ Workfront以外でのCoworkerとその機能について詳しくは、[Adobe CX
      * オブジェクトの参照
    * **プランモード**：共同作業者チャットにステップバイステップのプランを提案するよう依頼し、承認のために一時停止してから実行します。 これをオフにすると、同僚チャットが直接動作します。
    * **文字起こしビュー**:Coworker Chatの内部アクティビティ（標準、フォーカス、詳細）の表示量を制御します。
-   * **マイク**：音声入力でメッセージを指示します。 録音を停止するには、もう一度選択します。
+   * **マイク**：音声入力でメッセージを指示します。 Selectが再びレコーディングを停止。
    * **送信**: メッセージを送信します。 同僚のチャットが応答している間、これは割り込みに使用できる停止制御になります。
 
-   これらのアクションについて詳しくは、[Adobe CX Enterprise Coworker ドキュメントのチャット入力ボックス &#x200B;](https://experienceleague.adobe.com/ja/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#the-chat-input-box)を参照してください。
+   これらのアクションについて詳しくは、[Adobe CX Enterprise Coworker ドキュメントのチャット入力ボックス ](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#the-chat-input-box)を参照してください。
 
-1. 以前のチャットを表示および管理するには、同僚パネルのチャットアイコン ![&#x200B; チャットアイコン &#x200B;](assets/ai-icon.png)をクリックします。
+1. 以前のチャットを表示および管理するには、同僚パネルのチャットアイコン ![ チャットアイコン ](assets/ai-icon.png)をクリックします。
 
-   チャットについて詳しくは、Adobe CX Enterprise Coworker ドキュメントの[&#x200B; チャットの管理](https://experienceleague.adobe.com/ja/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#manage-your-chats)を参照してください。
-1. 同僚パネルを展開するには、展開アイコン ![展開アイコン &#x200B;](assets/coworker-expand-icon.png)をクリックします。
-1. Adobe CX Enterprise Coworker インターフェイスに移動するには、ページの右上隅にあるアプリアイコン ![&#x200B; アプリアイコン &#x200B;](assets/apps-icon.png)をクリックし、使用可能なアプリケーションのリストから「同僚」を選択します。
+   チャットについて詳しくは、Adobe CX Enterprise Coworker ドキュメントの[ チャットの管理](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#manage-your-chats)を参照してください。
+1. 同僚パネルを展開するには、展開アイコン ![展開アイコン ](assets/coworker-expand-icon.png)をクリックします。
+1. Adobe CX Enterprise Coworker インターフェイスに移動するには、ページの右上隅にあるアプリアイコン ![ アプリアイコン ](assets/apps-icon.png)をクリックし、使用可能なアプリケーションのリストから「同僚」を選択します。
 

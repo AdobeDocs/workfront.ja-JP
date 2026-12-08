@@ -22,16 +22,16 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a05d8d51a3a2595d0c2a75aa9f992e4f14b091fe
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '357'
+source-wordcount: '356'
 ht-degree: 12%
 ---
 # AI アシスタントの有効化と無効化
 
 >[!IMPORTANT]
 >
->2026年9月から、AI アシスタントは、業務を遂行するための会話型インターフェイスであるCX Enterprise Coworkerに移行中です。 共同作業者について詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)を参照してください。
+>2026年9月から、AI アシスタントは、業務を遂行するための会話型インターフェイスであるCX Enterprise Coworkerに移行中です。 AI アシスタントは、2027年4月15日以降ご利用いただけなくなります。 共同作業者について詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)を参照してください。
 
 Workfront管理者は、組織内のどのユーザーがAI アシスタントを有効にするかを制御できます。 これはアクセスレベルで管理されます。
 
@@ -71,14 +71,14 @@ Workfront管理者は、組織内のどのユーザーがAI アシスタント�
 
 {{step-1-to-setup}}
 
-1. 左側のナビゲーションで「**システム**」を選択し、「**環境設定**」を選択します。
+1. 左側のナビゲーションでSelect **System**&#x200B;を選択し、**環境設定**&#x200B;を選択します。
 1. **AIの環境設定** セクションまでスクロールします。
 1. 「**AIを有効にする**」切替スイッチをオンにします。
 
 >[!IMPORTANT]
 >
 >AI アシスタントを使用するには、Adobeで署名済みの生成AI契約書をファイルに含める必要があります。
->生成AI契約書について詳しくは、「[Adobe生成AI契約書に署名する](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement)」を参照してください。詳しくは、WorkfrontのAI アシスタントの記事を参照してください。
+>生成AI契約書について詳しくは、[Adobe生成AI契約書に署名](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)を参照してください。
 
 ## アクセスレベルのAI アシスタントを有効または無効にする
 
@@ -86,8 +86,8 @@ Workfront管理者は、組織内のどのユーザーがAI アシスタント�
 
 {{step-1-to-setup}}
 
-1. 左側のナビゲーションで「**アクセスレベル**」を選択します。
-1. 目的のアクセスレベルを選択し、リストの上にある&#x200B;**編集** ![編集アイコン &#x200B;](assets/edit-icon.png) アイコンをクリックします。
+1. 左側のナビゲーションのSelect **アクセスレベル**。
+1. 目的のアクセスレベルをSelectし、リストの上にある&#x200B;**編集** ![編集アイコン ](assets/edit-icon.png) アイコンをクリックします。
 1. 「**アクセスレベルを編集**」ボックスの「**追加の制限を設定…**」領域で、「**Workfront AI アシスタントを無効にする**」チェックボックスのチェックを外します。
 1. 「**保存**」をクリックします。
 1. AI アシスタントを有効にするアクセスレベルごとに、手順3～5を繰り返します。

@@ -25,16 +25,16 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3da69fe6ab5bdb843e17bd5ae2ffa985bf2b5cc4
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '872'
-ht-degree: 93%
+source-wordcount: '694'
+ht-degree: 88%
 ---
 # Workfront の AI アシスタント
 
 >[!IMPORTANT]
 >
->2026年9月から、AI アシスタントは、業務を遂行するための会話型インターフェイスであるCX Enterprise Coworkerに移行中です。 共同作業者について詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)を参照してください。
+>2026年9月から、AI アシスタントは、業務を遂行するための会話型インターフェイスであるCX Enterprise Coworkerに移行中です。 AI アシスタントは、2027年4月15日以降ご利用いただけなくなります。 共同作業者について詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)を参照してください。
 
 Workfront の AI アシスタントは、アプリ内の情報やおすすめを自然言語で提供し、作業の遂行を支援します。 AI アシスタントを使用すると、次の操作をよりスムーズに行うことができます。
 
@@ -72,7 +72,7 @@ Workfront の AI アシスタントは、アプリ内の情報やおすすめを
 * 組織が Select、Prime、または Ultimate の Workfront プランを導入している必要があります。
 * アドビが署名済みの Adobe 生成 AI 契約を保存している必要があります。
 
-  契約の署名について詳しくは、この記事の [Adobe 生成 AI 契約への署名](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement)を参照してください。
+  契約書への署名について詳しくは、[Adobe Gen AI契約書への署名](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)を参照してください。
 
 ## AI アシスタントに関する考慮事項
 
@@ -144,24 +144,7 @@ Workfront の AI アシスタントは、アプリ内の情報やおすすめを
 
 組織が Adobe 生成 AI 契約に署名していない場合、組織に対して AI アシスタントを有効にすることはできません。
 
-Adobe 生成 AI 契約が署名されていない場合、ユーザーが AI アシスタントを使用しようとすると、次のメッセージが表示されます。
-
-* ユーザー：ユーザーは、AI アシスタントが組織で有効になっていないこと、および Workfront 管理者に連絡し、AI アシスタントをリクエストできることが通知されます。
-* 管理者：Adobe 生成 AI 契約に署名していないこと、および署名する契約書のコピーを送信するようリクエストできることが通知されます。
-
-Adobe 生成 AI 契約をリクエストするには：
-
-1. Workfront 管理者は、AI アシスタントアイコン ![AI アシスタントアイコン](/help/quicksilver/workfront-basics/ai-assistant/assets/ai-assistant-icon.png) をクリックします。
-1. AI アシスタントパネルで入力を開始します。
-1. Adobe 生成 AI 契約メッセージが表示されたら、「**契約をレビュー**」をクリックします。
-1. Adobe 生成 AI 契約に署名する組織の担当者の名前とメールアドレスを入力します。
-
-   署名する契約書が担当者に送信されます。 署名済み契約書を返送後、アドビが内容を確認すると、組織に対して AI アシスタントが有効になります。
-
-   >[!NOTE]
-   >
-   >* 署名済み契約書を返送後、アドビが内容を確認し、AI アシスタントを有効にするまで 1～3 営業日かかります。
-   >* 有効にした後、組織のインスタンスで利用可能なAI アシスタントのオプションが表示されない場合は、Workfront カスタマーサポートにお問い合わせください。
+ユーザーと管理者が表示するメッセージと、契約書をリクエストする方法について詳しくは、[Adobe Gen AI契約書に署名する](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)を参照してください。
 
 ## AI アシスタントでプロンプトを作成する際のヒント
 

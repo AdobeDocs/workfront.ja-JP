@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3da69fe6ab5bdb843e17bd5ae2ffa985bf2b5cc4
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '1764'
+source-wordcount: '1758'
 ht-degree: 8%
 ---
 # AI を活用したフォーム入力で、プロンプトやドキュメントを使用してリクエストを入力
@@ -87,7 +87,7 @@ AIを活用したフォーム入力を使用して、プロンプトまたはド
 * 組織には、Select、Prime、Ultimate WorkfrontまたはWorkflow パッケージが必要です
 * アドビが署名済みの Adobe 生成 AI 契約を保存している必要があります。
 
-  契約書への署名について詳しくは、「AI アシスタントの概要」の「[Adobe Gen AI契約書に署名する](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement)」を参照してください。
+  契約書への署名について詳しくは、[Adobe Gen AI契約書への署名](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)を参照してください。
 * 組織のシステム設定で、AI アシスタントを有効にする必要があります。 これは、Workfront管理者が管理します。
 
   システム設定でAI アシスタントを有効にする方法について詳しくは、[AI アシスタントを有効または無効にする](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md)を参照してください。
@@ -111,7 +111,7 @@ AIを活用したフォーム入力を使用する場合は、次の点を考慮
 >
 >AIによるフォーム入力は組織レベルで有効になっており、特定のユーザーまたはアクセスレベルに対して有効または無効にすることはできません。
 
-詳しくは、[&#x200B; システム環境設定の設定](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md)を参照してください。
+詳しくは、[ システム環境設定の設定](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md)を参照してください。
 
 <!--
 
@@ -139,13 +139,13 @@ Workfrontでは、フォームに入力する際に、同様のコンテキス�
 
 1. リクエストの作成を開始します。
 
-   手順については、[&#x200B; リクエストの作成と送信](/help/quicksilver/manage-work/requests/create-requests/create-submit-requests.md)を参照してください。
+   手順については、[ リクエストの作成と送信](/help/quicksilver/manage-work/requests/create-requests/create-submit-requests.md)を参照してください。
 
-1. テキストプロンプトをフォーム全体に適用するには、フォーム名の下にあるAI アイコン ![AI アイコン &#x200B;](assets/request-prompt-icon.png)をクリックします。
+1. テキストプロンプトをフォーム全体に適用するには、フォーム名の下にあるAI アイコン ![AI アイコン ](assets/request-prompt-icon.png)をクリックします。
 
    または
 
-   1つのセクションにテキストプロンプトを適用するには、セクション名の横にあるAI アイコン ![AI アイコン &#x200B;](assets/request-prompt-icon.png)をクリックします。
+   1つのセクションにテキストプロンプトを適用するには、セクション名の横にあるAI アイコン ![AI アイコン ](assets/request-prompt-icon.png)をクリックします。
 
 1. プロンプトボックスにテキストをペーストします。
 1. 「**フォームに入力**」をクリックします。
@@ -157,7 +157,7 @@ Workfrontでは、フォームに入力する際に、同様のコンテキス�
 
    または
 
-   ページの上部にある「**すべてを受け入れる**」または「**すべてを却下する**」を選択して、すべての提案を受け入れるか却下します。
+   Select **すべての提案を受け入れる**&#x200B;または&#x200B;**すべての提案を受け入れる**&#x200B;または拒否する。
 
    >[!NOTE]
    >
@@ -295,7 +295,7 @@ Workfrontのフィールドタイプは、特定のフィールドを自動入�
 <li>日付フィールド</li>
 <li>チェックボックス</li>
 <li>ラジオボタン</li>
-<li>シングルセレクトとマルチセレクトのドロップダウン</li>
+<li>シングルおよびマルチSelectのドロップダウン</li>
 <li>外部ルックアップ</li>
 <li>内部ルックアップ</li>
 <li>リファレンス</li>
@@ -323,13 +323,13 @@ AI フォーム入力にドキュメントをアップロードする際には�
 
 1. リクエストの作成を開始します。
 
-   手順については、[&#x200B; リクエストの作成と送信](/help/quicksilver/manage-work/requests/create-requests/create-submit-requests.md)を参照してください。
+   手順については、[ リクエストの作成と送信](/help/quicksilver/manage-work/requests/create-requests/create-submit-requests.md)を参照してください。
 
-1. ドキュメントをフォーム全体に適用するには、フォーム名の下にあるAI アイコン ![AI アイコン &#x200B;](assets/request-prompt-icon.png)をクリックします。
+1. ドキュメントをフォーム全体に適用するには、フォーム名の下にあるAI アイコン ![AI アイコン ](assets/request-prompt-icon.png)をクリックします。
 
    または
 
-   1つのセクションのドキュメントを適用するには、セクション名の横にあるAI アイコン ![AI アイコン &#x200B;](assets/request-prompt-icon.png)をクリックします。
+   1つのセクションのドキュメントを適用するには、セクション名の横にあるAI アイコン ![AI アイコン ](assets/request-prompt-icon.png)をクリックします。
 
 1. 「**ファイルをアップロード**」をクリックし、ファイルマネージャーからファイルを選択します。
 
@@ -345,7 +345,7 @@ AI フォーム入力にドキュメントをアップロードする際には�
 
    または
 
-   ページの上部にある「**すべてを受け入れる**」または「**すべてを却下する**」を選択して、すべての提案を受け入れるか却下します。
+   Select **すべての提案を受け入れる**&#x200B;または&#x200B;**すべての提案を受け入れる**&#x200B;または拒否する。
 
    >[!NOTE]
    >
@@ -362,13 +362,13 @@ AI フォーム入力にドキュメントをアップロードする際には�
 
 1. リクエストの作成を開始します。
 
-   手順については、[&#x200B; リクエストの作成と送信](/help/quicksilver/manage-work/requests/create-requests/create-submit-requests.md)を参照してください。
+   手順については、[ リクエストの作成と送信](/help/quicksilver/manage-work/requests/create-requests/create-submit-requests.md)を参照してください。
 
-1. リンクされたオブジェクトの情報をフォーム全体に適用するには、フォーム名の下にある&#x200B;**AI アイコン** ![AI アイコン &#x200B;](assets/request-prompt-icon.png)をクリックします。
+1. リンクされたオブジェクトの情報をフォーム全体に適用するには、フォーム名の下にある&#x200B;**AI アイコン** ![AI アイコン ](assets/request-prompt-icon.png)をクリックします。
 
    または
 
-   1つのセクションに対してリンクされたオブジェクトから情報を適用するには、セクション名の横にある&#x200B;**AI アイコン** ![AI アイコン &#x200B;](assets/request-prompt-icon.png)をクリックします。
+   1つのセクションに対してリンクされたオブジェクトから情報を適用するには、セクション名の横にある&#x200B;**AI アイコン** ![AI アイコン ](assets/request-prompt-icon.png)をクリックします。
 
 1. プロンプトを追加し、プロジェクト、タスク、またはイシューからコピーしたリンクをプロンプトウィンドウに貼り付けます。
 1. （条件付き）「**フォームに適用**」または「**セクションに適用**」をクリックします。
@@ -381,7 +381,7 @@ AI フォーム入力にドキュメントをアップロードする際には�
 
    または
 
-   ページの上部にある「**すべてを受け入れる**」または「**すべてを却下する**」を選択して、すべての提案を受け入れるか却下します。
+   Select **すべての提案を受け入れる**&#x200B;または&#x200B;**すべての提案を受け入れる**&#x200B;または拒否する。
 
    >[!NOTE]
    >
@@ -393,7 +393,7 @@ AI フォーム入力にドキュメントをアップロードする際には�
 予想される提案が得られない場合は、次のいずれかの原因が考えられます。
 
 * 以前のリクエストのフィールド値を提案する前に、システムに少なくとも1か月のリクエストデータが必要です。
-* ドキュメントをアップロードする際に、ドキュメントのアップロードガードレールに従っていない可能性があります。 詳しくは、この記事の「[&#x200B; ドキュメントのアップロードガードレール &#x200B;](#document-upload-guardrails)」を参照してください。
+* ドキュメントをアップロードする際に、ドキュメントのアップロードガードレールに従っていない可能性があります。 詳しくは、この記事の「[ ドキュメントのアップロードガードレール ](#document-upload-guardrails)」を参照してください。
 * AI フォーム入力では、外部参照フィールド値を入力できます。 ただし、外部参照フィールドが数式フィールドに依存している場合、AIはフィールドオプションを正確に取得できず、フィールド値を入力しません。
 
 
