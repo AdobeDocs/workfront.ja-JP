@@ -50,7 +50,7 @@ AI共同作業者が使用するライセンスには請求されません。 �
 
 * プロジェクトコーディネーター：外部エージェントを設定することなく、プロジェクトのステータスを監視し、プロジェクトの更新を送信できる、すぐに使用できる共同作業者です。
 
-  詳細については、[ プロジェクト コーディネーターの共同作業者を使用](/help/quicksilver/manage-work/projects/manage-projects/use-project-coordinator.md)を参照してください。
+  詳細については、[&#x200B; プロジェクト コーディネーターの共同作業者を使用](/help/quicksilver/manage-work/projects/manage-projects/use-project-coordinator.md)を参照してください。
 
 <!--
 becky check me: Added the next section to describe the new Add Collaborator page, based on screenshots. Please check:
@@ -162,7 +162,7 @@ AI レビュー担当者は、Workfrontブランド、つまりAdobe Brand Intel
 
 作業担当者が使用するライセンスには料金は請求されません。 組織に200 Workfront ライセンスがあり、Work Agentを作成している場合、201 ライセンスが使用されますが、請求されるのは200のみです。
 
-作業エージェントとして機能するエージェントを作成する際のベストプラクティスの一覧については、[作業エージェントのエージェント作成に関するベストプラクティス ](#best-practices-for-creating-an-agent-for-a-work-agent)を参照してください。
+作業エージェントとして機能するエージェントを作成する際のベストプラクティスの一覧については、[作業エージェントのエージェント作成に関するベストプラクティス &#x200B;](#best-practices-for-creating-an-agent-for-a-work-agent)を参照してください。
 
 * [実稼動環境での作業エージェントの設定](#configure-a-work-agent-in-workfront)
 * [プレビュー環境での共同作業者の設定](#configure-a-collaborator-in-the-preview-environment)
@@ -251,7 +251,7 @@ AI レビュー担当者は、Workfrontブランド、つまりAdobe Brand Intel
    | OpenAI エージェント | API キー<br> エージェント ID |
    | ライタープレイブック | API キー</br>Playbook ID |
 
-1. （条件付き）サードパーティのエージェントを接続&#x200B;**またはカスタムエージェントを接続**&#x200B;を選択した場合は、**接続をテスト**&#x200B;をクリックします。 ****&#x200B;これにより、接続が正しくセットアップされたかどうかを確認できます。
+1. （条件付き）サードパーティのエージェントを接続&#x200B;**またはカスタムエージェントを接続**&#x200B;を選択した場合は、**接続をテスト**&#x200B;をクリックします。 **&#x200B;**&#x200B;これにより、接続が正しくセットアップされたかどうかを確認できます。
 1. **トリガー**&#x200B;領域で、共同作業者が割り当てられたタスクまたは問題をいつ開始するかを確認します。 デフォルトでは、共同作業者は割り当てられ、作業を開始する準備ができたときに開始されます。 これを変更するには、**Edit** アイコンをクリックし、トリガーを選択します。 詳細については、**これらのトリガーの仕組み**&#x200B;をクリックしてください。
 1. （条件付き）サードパーティまたはカスタムエージェントを選択した場合、共同作業者が作業を完了した後、**で、共同作業者が実行するアクションを切り替えることができます**&#x200B;領域。
 
@@ -343,9 +343,9 @@ Workfrontで作業エージェントとして使用するエージェントを�
 
 プロジェクトコーディネーターを保存したら、ユーザーが使用するレイアウトテンプレートのプロジェクトヘッダーに「**プロジェクトコーディネーター**」フィールドを追加します。 フィールドがヘッダーで使用可能になるまで、ユーザーはプロジェクトにプロジェクトコーディネーターを割り当てることはできません。
 
-手順については、[ レイアウトテンプレートを使用したオブジェクトヘッダーのカスタマイズ ](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/customize-object-headers.md)を参照してください。
+手順については、[&#x200B; レイアウトテンプレートを使用したオブジェクトヘッダーのカスタマイズ &#x200B;](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/customize-object-headers.md)を参照してください。
 
-プロジェクトに割り当てる方法など、プロジェクトコーディネーターについて詳しくは、[ プロジェクトコーディネーターの共同作業者の使用](/help/quicksilver/manage-work/projects/manage-projects/use-project-coordinator.md)を参照してください。
+プロジェクトに割り当てる方法など、プロジェクトコーディネーターについて詳しくは、[&#x200B; プロジェクトコーディネーターの共同作業者の使用](/help/quicksilver/manage-work/projects/manage-projects/use-project-coordinator.md)を参照してください。
 
 ## AI共同作業者の管理
 
@@ -359,4 +359,4 @@ Workfrontで作業エージェントとして使用するエージェントを�
 
 1. 左側のナビゲーションで、**AI Collaborators**&#x200B;をクリックします。
 1. （条件付き）共同作業者を編集するには、編集する共同作業者の名前をクリックし、「共同作業者を編集」ウィンドウで編集を行い、**保存**&#x200B;をクリックします。
-1. （条件付き）共同作業者を削除するには、削除するAI共同作業者の行にある削除アイコン ![削除アイコン ](assets/delete-collaborator-icon.png)をクリックし、**削除**&#x200B;をクリックします。
+1. （条件付き）共同作業者を削除するには、削除するAI共同作業者の行にある削除アイコン ![削除アイコン &#x200B;](assets/delete-collaborator-icon.png)をクリックし、**削除**&#x200B;をクリックします。
