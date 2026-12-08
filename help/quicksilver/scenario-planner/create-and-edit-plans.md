@@ -26,21 +26,20 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a0ba955b089480c01b187e39ed5a8a8226b23ea7
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: 2462
-ht-degree: 89%
-
+source-wordcount: '2393'
+ht-degree: 90%
 ---
-
 # [!DNL Scenario Planner] での計画の作成と編集
 
-<span class="preview">このページの情報は、まだ一般に提供されていない機能を指します。 すべてのユーザーのプレビュー環境でのみ使用できます。 リリースからプレビューの後、高速リリースを有効にしたお客様は、同じ機能を毎月実稼動環境でも使用できます。</span>
+<!--
+<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">迅速リリースについて詳しくは、[組織での迅速リリースを有効または無効にする](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)を参照してください。</span>
+<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+-->
 
-
-会社の上位レベルの戦略に優先順位を付ける場合、[!DNL Workfront Scenario Planner] の使用の一環として計画を作成できます。 計画に関して詳しくは、[&#x200B; [!DNL Scenario Planner]](../scenario-planner/plans-overview.md) の計画の概要を参照してください。
+会社の上位レベルの戦略に優先順位を付ける場合、[!DNL Workfront Scenario Planner] の使用の一環として計画を作成できます。 計画に関して詳しくは、[ [!DNL Scenario Planner]](../scenario-planner/plans-overview.md) の計画の概要を参照してください。
 
 <!--
 <div data-mc-conditions="QuicksilverOrClassic.Draft mode">
@@ -82,7 +81,7 @@ ht-degree: 89%
  </tbody> 
 </table>
 
-シナリオプランナーへのアクセスについて詳しくは、 [!DNL Scenario Planner]&#x200B;[&#128279;](../scenario-planner/access-needed-to-use-sp.md)を使用するために必要な アクセスを参照してください。
+シナリオプランナーへのアクセスについて詳しくは、 [!DNL Scenario Planner]](../scenario-planner/access-needed-to-use-sp.md)を使用するために必要な[ アクセスを参照してください。
 
 Workfrontのアクセス要件について詳しくは、[Workfront ドキュメントへのアクセス要件](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md)を参照してください。
 
@@ -137,9 +136,9 @@ Old:
 
 この記事では、最初から計画を作成する方法と、既存の計画を編集する方法について説明します。
 
-計画で利用可能な情報を含む計画に関するすべての考慮事項について詳しくは、[&#x200B; [!DNL Scenario Planner]](../scenario-planner/plans-overview.md) の計画の概要を参照してください。
+計画で利用可能な情報を含む計画に関するすべての考慮事項について詳しくは、[ [!DNL Scenario Planner]](../scenario-planner/plans-overview.md) の計画の概要を参照してください。
 
-計画の削除について詳しくは、[&#x200B; [!DNL Scenario Planner]](../scenario-planner/delete-plans.md) での計画の削除を参照してください。
+計画の削除について詳しくは、[ [!DNL Scenario Planner]](../scenario-planner/delete-plans.md) での計画の削除を参照してください。
 
 計画を作成または編集する手順は、以下のとおりです。
 
@@ -147,7 +146,7 @@ Old:
 
 作成した既存の計画のリストが、[!DNL Workfront Scenario Planner] に表示されます。
 
-1. （オプション）リストの上部にある&#x200B;**[!UICONTROL フィルター]** アイコン ![&#x200B; フィルターアイコン &#x200B;](assets/filter-icon-34x37.png)、<span class="preview">または&#x200B;**テーブル** アイコン ![&#x200B; テーブルアイコン &#x200B;](assets/table-icon.png)</span>をクリックし、次から選択します。
+1. （オプション） **表** アイコン ![表アイコン ](assets/table-icon.png) ドロップダウンメニューから、次のオプションを選択します。
 
    | フィルター | 説明 |
    |---|---|
@@ -155,9 +154,9 @@ Old:
    | [!UICONTROL 自分の計画] | 自分で作成したプランを表示します。 |
    | [!UICONTROL 自分と共有] | 自分と共有している計画を表示する。 |
 
-   ![&#x200B; プラン フィルターのドロップダウンオプション &#x200B;](assets/plans-filters-dropdown-options-scenario-planer.png)
+   ![ プラン フィルターのドロップダウンオプション ](assets/plans-filters-dropdown-options-scenario-planer.png)
 
-1. （オプション） **[!UICONTROL 検索]** アイコン ![検索アイコン &#x200B;](assets/search-icon.png)をクリックしてキーワードを入力し、リスト内のプランをすばやく見つけます。
+1. （オプション） **[!UICONTROL 検索]** アイコン ![検索アイコン ](assets/search-icon.png)をクリックしてキーワードを入力し、リスト内のプランをすばやく見つけます。
 
 1. 既存のプランの名前をクリックして編集し、手順7.<!--is the step still accurate)-->に進みます。
 
@@ -167,7 +166,7 @@ Old:
 
    [!UICONTROL **新しいプラン**] ボックスが表示されます。
 
-   ![新しいプラン ボックス &#x200B;](assets/new-plan-ui-adding-a-new-plan-350x306.png)
+   ![新しいプラン ボックス ](assets/new-plan-ui-adding-a-new-plan-350x306.png)
 
 1. （条件付き）プランを作成する場合は、次の情報を指定します。
 
@@ -216,11 +215,11 @@ Old:
 
    計画のタイムラインは&#x200B;**[!UICONTROL 初期シナリオ]**&#x200B;として表示されます。
 
-   追加のシナリオの作成については、[&#x200B; [!DNL Scenario Planner]](../scenario-planner/create-and-compare-scenarios-for-a-plan.md) の計画シナリオの作成と比較を参照してください。
+   追加のシナリオの作成については、[ [!DNL Scenario Planner]](../scenario-planner/create-and-compare-scenarios-for-a-plan.md) の計画シナリオの作成と比較を参照してください。
 
 1. （オプション）タイムラインドロップダウンメニューから、次の表のオプションの 1 つを選択して、計画のタイムラインの表示方法を変更します。
 
-   ![か月ドロップダウン &#x200B;](assets/month-dropdown-with-all-options.png)
+   ![か月ドロップダウン ](assets/month-dropdown-with-all-options.png)
 
    | ドロップダウンメニューオプション | 説明 |
    |---|---|
@@ -241,7 +240,7 @@ Old:
    >
    >[!DNL Workfront] がこの計画に使用する役割割り当て単位（FTE または時間数）が、ボックスのタイトルのかっこ内に表示されます。
 
-   ![&#x200B; プランへのユーザーの追加](assets/adding-people-to-plan-350x206.png)
+   ![ プランへのユーザーの追加](assets/adding-people-to-plan-350x206.png)
 
 1. 「**[!UICONTROL 担当業務の入力を開始]**」フィールドをクリックし、リストから役割を選択するか、アクティブな担当業務の名前の入力を開始します。
 
@@ -288,7 +287,7 @@ Old:
     </tbody> 
    </table>
 
-1. （オプション）担当業務の名前にカーソルを合わせるか、役割情報を更新した後に「**[!UICONTROL ごみ箱アイコン]** ![削除アイコン &#x200B;](assets/delete.png)」をクリックして、プランから削除します。
+1. （オプション）担当業務の名前にカーソルを合わせるか、役割情報を更新した後に「**[!UICONTROL ごみ箱アイコン]** ![削除アイコン ](assets/delete.png)」をクリックして、プランから削除します。
 1. 「**[!UICONTROL 担当業務の分散]**」をクリックします。
 
    担当業務の分散パネルは、シナリオの期間中のすべての月を表示します。
@@ -383,7 +382,7 @@ Old:
 
 1. 「**[!UICONTROL 詳細]**」をクリックして、月ごとの予算配分を確認します。 年間予算と月間予算は常に四捨五入された数値です。 小数点が原因で予算金額を 1 年のすべての月に均等に配分できない場合は、年間予算配分の下に&#x200B;**[!UICONTROL 残り]**&#x200B;インジケーターが表示されます。
 
-   ![詳細リンクと残りのリンク &#x200B;](assets/adanced-and-remaining-links-on-plan-budget-350x507.png)
+   ![詳細リンクと残りのリンク ](assets/adanced-and-remaining-links-on-plan-budget-350x507.png)
 
 1. 毎月の予算を手動で調整して、超過額を排除します。
 
@@ -402,13 +401,13 @@ Old:
    <p data-mc-conditions="QuicksilverOrClassic.Draft mode">(NOTE: Should this include information on how to create scenarios - see also information about scenarios in Manage Plans?)</p>
    -->
 
-   イニシアチブの追加については、[&#x200B; [!DNL Scenario Planner]](../scenario-planner/create-and-edit-initiatives.md) でイニシアチブを作成および編集の記事を参照してください。
+   イニシアチブの追加については、[ [!DNL Scenario Planner]](../scenario-planner/create-and-edit-initiatives.md) でイニシアチブを作成および編集の記事を参照してください。
 
-1. （オプション）既存のシナリオのコピーを作成して、同じプランのシナリオを作成します。 複数のシナリオの作成と操作について詳しくは、[&#x200B; [!DNL Scenario Planner]](../scenario-planner/create-and-compare-scenarios-for-a-plan.md)の計画シナリオの作成と比較を参照してください。
+1. （オプション）既存のシナリオのコピーを作成して、同じプランのシナリオを作成します。 複数のシナリオの作成と操作について詳しくは、[ [!DNL Scenario Planner]](../scenario-planner/create-and-compare-scenarios-for-a-plan.md)の計画シナリオの作成と比較を参照してください。
 1. 「**[!UICONTROL 計画を保存]**」をクリックします。
 
    計画が作成または更新されます。
 
-1. （オプション）プラン名の右側にある&#x200B;**[!UICONTROL お気に入りアイコン]** ![お気に入りアイコン &#x200B;](assets/favorites-icon-small.png)をクリックして、プランをお気に入りのリストに追加します。
+1. （オプション）プラン名の右側にある&#x200B;**[!UICONTROL お気に入りアイコン]** ![お気に入りアイコン ](assets/favorites-icon-small.png)をクリックして、プランをお気に入りのリストに追加します。
 
 1. （オプション）計画の URL をコピーし、計画を確認または更新する必要がある他のユーザーに送信します。 プランを表示するには、少なくとも[!UICONTROL 表示]アクセス権がアクセスレベルに必要です。 編集するには、[!UICONTROL 編集]アクセス権が必要です。 予算、コスト、担当業務の料率など、プランの財務情報をレビューする必要がある場合は、[!UICONTROL 財務データ]へのアクセス権もアクセスレベルに必要です。 [!DNL Scenario Planner]に必要なアクセス権については、[使用するために必要なアクセス権： [!DNL Scenario Planner]](../scenario-planner/access-needed-to-use-sp.md)を参照してください。

@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c001918f8b5d59acee1211a5a655ac8b1a478744
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '559'
-ht-degree: 75%
+source-wordcount: '577'
+ht-degree: 69%
 ---
 # レイアウトテンプレートの作成と管理
 
@@ -100,16 +100,16 @@ Adobe Workfront の管理者またはグループ管理者は、レイアウト�
 
 1. 左側のパネルで、**インターフェイス**／**レイアウトテンプレート**&#x200B;をクリックします。
 
-1. 「**新規レイアウトテンプレート**」をクリックします。
+1. **新しいレイアウトテンプレート**&#x200B;をクリックします。
 
    レイアウトテンプレートを編集するには：
 
    * 変更するレイアウトテンプレートの名前をクリックするか、
-   * <span class="preview"> リストのレイアウトテンプレートの横にあるチェックボックスを選択し、画面下部のアクションバーで&#x200B;**編集**&#x200B;をクリックします。</span>
+   * <span class="preview">Select リストのレイアウトテンプレートの横にあるチェックボックスをオンにし、画面下部のアクションバーで&#x200B;**編集**&#x200B;をクリックします。</span>
 
      アクションバーと強化リストのその他の機能について詳しくは、[強化リストの使用](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md)を参照してください。
 
-1. 新しいレイアウトテンプレートを作成する場合は、**レイアウトテンプレート名**&#x200B;および（オプション）**説明**&#x200B;を入力します。
+1. レイアウトテンプレートを作成する場合は、**レイアウトテンプレート名**&#x200B;と（オプション）それに&#x200B;**説明**&#x200B;を入力します。
 
 1. 次の記事の説明に従って、ユーザーインターフェイスの領域をカスタマイズします。
 
@@ -123,10 +123,14 @@ Adobe Workfront の管理者またはグループ管理者は、レイアウト�
    * [レイアウトテンプレートを使用してランディングページをカスタマイズ](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-landing-page.md)
    * [レイアウトテンプレートを使用したフィルター、表示およびグループ化のカスタマイズ](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-fvg-list-controls-layout-template.md)
    * [レイアウトテンプレートを使用したユーザーインターフェイスの用語のカスタマイズ](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-terminology.md)
+1. （オプション）書き出しをクリックして、レイアウトテンプレートのリストを次の形式のファイルに書き出します。
+
+   * CSV
+   * XLSX
 
 1. 次の記事で説明するように、引き続きレイアウトテンプレートをテストし、ユーザーが使用できるようにします。
 
-   * [新しいレイアウトテンプレートをテスト &#x200B;](../../../administration-and-setup/customize-workfront/use-layout-templates/test-a-layout-template.md)
+   * [新しいレイアウトテンプレートをテスト ](../../../administration-and-setup/customize-workfront/use-layout-templates/test-a-layout-template.md)
    * [レイアウトテンプレートの管理アクセス権を付与](../../../administration-and-setup/customize-workfront/use-layout-templates/grant-admin-access-layout-template.md)
    * [レイアウトテンプレートにユーザーを割り当て](../../../administration-and-setup/customize-workfront/use-layout-templates/assign-users-to-layout-template.md)
 

@@ -28,7 +28,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
 source-wordcount: '884'
 ht-degree: 51%
@@ -98,7 +98,7 @@ ht-degree: 51%
 </tbody> 
 </table>
 
-Workfrontのアクセス要件について詳しくは、[Workfront ドキュメント &#x200B;](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md)のアクセス要件を参照してください。
+Workfrontのアクセス要件について詳しくは、[Workfront ドキュメント ](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md)のアクセス要件を参照してください。
 
 +++  
 
@@ -205,11 +205,11 @@ Old:
 
    レコードの&#x200B;**詳細**&#x200B;ページが開きます。 デフォルトではコメントエリアが右側のパネルに開きます。
 
-1. （条件付き）右側のパネルがデフォルトで開かない場合は、右上隅の「**コメントを表示** ![&#x200B; コメントを表示](assets/show-comments-icon.png)」アイコンをクリックして、「コメント」セクションを開きます。
+1. （条件付き）右側のパネルがデフォルトで開かない場合は、右上隅の「**コメントを表示** ![ コメントを表示](assets/show-comments-icon.png)」アイコンをクリックして、「コメント」セクションを開きます。
 
 1. **新しいコメント**&#x200B;ボックスにコメントを入力します。
 
-   ![&#x200B; レコード &#x200B;](assets/empty-comment-box-on-record.png)の空のコメントボックス
+   ![ レコード ](assets/empty-comment-box-on-record.png)の空のコメントボックス
 
    >[!TIP]
    >
@@ -218,7 +218,7 @@ Old:
 1. （オプション）変更の取り消しまたはやり直しを行うには、以下のショートカットキーを使用します。
    * CTRL + Z （⌘+z for Mac）で変更を元に戻す
    * CTRL + Y （⌘+y for Mac）で変更をやり直す
-1. **@**&#x200B;を追加し、その後にユーザーまたはチームの名前を追加して、更新でタグ付けします。 詳細については、この記事の「[&#x200B; レコードに対するコメントに関する考慮事項](#considerations-about-commenting-on-a-record)」を参照してください。
+1. **@**&#x200B;を追加し、その後にユーザーまたはチームの名前を追加して、更新でタグ付けします。 詳細については、この記事の「[ レコードに対するコメントに関する考慮事項](#considerations-about-commenting-on-a-record)」を参照してください。
 
 1. （オプション）リッチテキストツールバーのオプションを使用して、テキストの書式設定、絵文字の追加、またはアップデートへのリンクを行い、コンテンツを強化します。
 
@@ -236,10 +236,20 @@ Old:
 
    レコードタイプに対する表示権限を持つすべてのユーザーは、コメントを追加したレコードのテーブルビューに&#x200B;**新しいコメント** インジケーターを表示できます。
 
-   ![&#x200B; テーブルビューの新しいコメントアイコン &#x200B;](assets/new-comment-icon-in-table-view-highlighted.png)
+   ![ テーブルビューの新しいコメントアイコン ](assets/new-comment-icon-in-table-view-highlighted.png)
+
+   <!--
+   1. <span class="preview">(Optional) To organize comments, click the **More** icon ![More menu icon](assets/more-menu.png) to the right of the comment, then click one of the following:</span>
+      * <span class="preview">**Pin**: Pinned threads display at the top of the Comments area. Only the original comment in a thread can be pinned.</span>
+      * <span class="preview">**Resolve**: Resolved comments are hidden from the Comments area. You cannot edit, delete, like, or pin comments that are marked as Resolved.</span>
+      * <span class="preview">**Unresolve**: This is available only when you previously resolved a comment.</span>
+      * <span class="preview">**Unpin thread**: This is available only when you previously pinned a thread.</span>
+   1. <span class="preview">(Optional and conditional) If you marked comments as resolved but you consider that there needs to be more interaction on them, click the **Filter** icon in the upper-right corner of the **Comments** area and deselect the **Hide resolved comments** setting.</span>
+      <span class="preview">For more information, see [Update work](/help/quicksilver/workfront-basics/updating-work-items-and-viewing-updates/update-work.md).</span>
+   -->
 
 1. （オプション）コメントの右上隅にある&#x200B;**詳細** アイコン ![詳細メニュー](assets/more-menu.png)をクリックし、**削除**&#x200B;をクリックしてコメントを削除します。
-1. （オプション）「**コメントを非表示**」アイコン「![&#x200B; コメントを非表示にする](assets/hide-comments-icon.png)」をクリックして、右側のパネルを閉じます。
+1. （オプション）「**コメントを非表示**」アイコン「![ コメントを非表示にする](assets/hide-comments-icon.png)」をクリックして、右側のパネルを閉じます。
 
 <!--
       >[!TIP]
