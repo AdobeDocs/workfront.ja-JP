@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 08273a42d24aa68533cc5c2034a09e85e61e5627
+source-git-commit: 09f33910db3807bcee5701199224fcd96be6ed71
 workflow-type: tm+mt
-source-wordcount: '2723'
+source-wordcount: '2796'
 ht-degree: 9%
 ---
 
@@ -705,6 +705,18 @@ Desktop Proofing Viewerがバージョン 2.3.0からバージョン 2.4.0に更
 デスクトップ校正ビューアのダウンロードと更新について詳しくは、[&#x200B; デスクトップ校正ビューアの更新](https://experienceleague.adobe.com/ja/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer)を参照してください。
 
 ## お知らせ
+
+<!--
+becky check me: Draft announcement for the AI Assistant end of availability, based on the banner text in the AI Assistant articles. Confirm the wording and the date (April 15, 2027). Check whether Workfront Planning is affected and update the note as necessary.
+-->
+
+### AI アシスタントは、2027年4月15日以降ご利用いただけなくなります
+
+2026年9月から、AI アシスタントは、業務を遂行するための会話型インターフェイスであるCX Enterprise Coworkerに移行中です。 AI アシスタントは、2027年4月15日以降ご利用いただけなくなります。
+
+現在、AI アシスタントを使用して作業の要約、情報の検索、ヘルプの取得などを行っている場合は、その日付より前に、代わりにCoworkerを使用することを計画してください。
+
+共同作業者について詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)を参照してください。
 
 ### Workfront Planningのアイデア創出スペースがOpen Betaで利用可能に
 

@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3da69fe6ab5bdb843e17bd5ae2ffa985bf2b5cc4
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '1764'
+source-wordcount: '1758'
 ht-degree: 8%
 ---
 # AI を活用したフォーム入力で、プロンプトやドキュメントを使用してリクエストを入力
@@ -87,7 +87,7 @@ AIを活用したフォーム入力を使用して、プロンプトまたはド
 * 組織には、Select、Prime、Ultimate WorkfrontまたはWorkflow パッケージが必要です
 * アドビが署名済みの Adobe 生成 AI 契約を保存している必要があります。
 
-  契約書への署名について詳しくは、「AI アシスタントの概要」の「[Adobe Gen AI契約書に署名する](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement)」を参照してください。
+  契約書への署名について詳しくは、[Adobe Gen AI契約書への署名](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)を参照してください。
 * 組織のシステム設定で、AI アシスタントを有効にする必要があります。 これは、Workfront管理者が管理します。
 
   システム設定でAI アシスタントを有効にする方法について詳しくは、[AI アシスタントを有効または無効にする](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md)を参照してください。
@@ -157,7 +157,7 @@ Workfrontでは、フォームに入力する際に、同様のコンテキス�
 
    または
 
-   ページの上部にある「**すべてを受け入れる**」または「**すべてを却下する**」を選択して、すべての提案を受け入れるか却下します。
+   Select **すべての提案を受け入れる**&#x200B;または&#x200B;**すべての提案を受け入れる**&#x200B;または拒否する。
 
    >[!NOTE]
    >
@@ -295,7 +295,7 @@ Workfrontのフィールドタイプは、特定のフィールドを自動入�
 <li>日付フィールド</li>
 <li>チェックボックス</li>
 <li>ラジオボタン</li>
-<li>シングルセレクトとマルチセレクトのドロップダウン</li>
+<li>シングルおよびマルチSelectのドロップダウン</li>
 <li>外部ルックアップ</li>
 <li>内部ルックアップ</li>
 <li>リファレンス</li>
@@ -345,7 +345,7 @@ AI フォーム入力にドキュメントをアップロードする際には�
 
    または
 
-   ページの上部にある「**すべてを受け入れる**」または「**すべてを却下する**」を選択して、すべての提案を受け入れるか却下します。
+   Select **すべての提案を受け入れる**&#x200B;または&#x200B;**すべての提案を受け入れる**&#x200B;または拒否する。
 
    >[!NOTE]
    >
@@ -381,7 +381,7 @@ AI フォーム入力にドキュメントをアップロードする際には�
 
    または
 
-   ページの上部にある「**すべてを受け入れる**」または「**すべてを却下する**」を選択して、すべての提案を受け入れるか却下します。
+   Select **すべての提案を受け入れる**&#x200B;または&#x200B;**すべての提案を受け入れる**&#x200B;または拒否する。
 
    >[!NOTE]
    >

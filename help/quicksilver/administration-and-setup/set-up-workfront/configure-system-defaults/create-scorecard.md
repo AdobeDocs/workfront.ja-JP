@@ -25,10 +25,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '847'
-ht-degree: 61%
+source-wordcount: '868'
+ht-degree: 59%
 ---
 # スコアカードを作成
 
@@ -145,7 +145,7 @@ ht-degree: 61%
 {{step-1-to-setup}}
 
 1. 左側のパネルで「**[!UICONTROL スコアカード]**」をクリックします。
-1. リストでスコアカードを選択し、スコアカード リスト <span class="preview">の上部にある&#x200B;**コピー**&#x200B;または&#x200B;**コピー** ![&#x200B; スコアカード アイコン &#x200B;](assets/copy-scorecard-icon.png)をリスト </span>の下部でクリックします。
+1. リスト内のスコアカードをSelectし、スコアカード リスト <span class="preview">の上部にある&#x200B;**コピー**&#x200B;または&#x200B;**コピー** ![&#x200B; スコアカード アイコン &#x200B;](assets/copy-scorecard-icon.png)をリスト </span>の下部でクリックします。
 
    **コピー** スコアカード ボックスが開きます。
 
@@ -164,6 +164,7 @@ ht-degree: 61%
 1. 「**保存**」をクリックします。
 
    これにより、元のスコアカードと同じ情報を持つ新しいスコアカードが作成されます。 プロジェクトマネージャーは、プロジェクトのビジネスケースにデータを添付できます。
+1. （オプション）「**書き出し**」をクリックし、**CSV**&#x200B;または&#x200B;**XLSX**&#x200B;を選択して、スコアカードのリストをカンマ区切りまたはExcel ファイルに書き出します。
 
 ## プロジェクトへのスコアカードの適用
 

@@ -30,10 +30,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 00c44bda4c719c94bd974cca133a0d8faf47612a
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '483'
-ht-degree: 80%
+source-wordcount: '514'
+ht-degree: 75%
 ---
 # トピックグループを作成
 
@@ -98,7 +98,9 @@ ht-degree: 80%
    プロジェクトをヘルプリクエストキューとして公開する方法について詳しくは、[リクエストキューの作成](../../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md)を参照してください。
 
 1. 左側のパネルで「**トピックグループ**」をクリックします。
-1. 「**新規トピックグループ**」をクリックします。
+1. **新しいトピックグループ**&#x200B;をクリックします。
+
+   **新しいトピックグループ** ボックスが開きます。
 
    <!--   ![New topic group box](assets/new-topic-group-box-nwe-350x306.png) -->
 
@@ -113,3 +115,8 @@ ht-degree: 80%
    リクエストの送信について詳しくは、[Adobe Workfront リクエストの作成と送信](../../../manage-work/requests/create-requests/create-submit-requests.md)を参照してください。
 
 1. 既存のトピックグループを編集するには、トピックグループリストのトピックグループの横にあるチェックボックスを選択し、画面下部のアクションバーの&#x200B;**編集**&#x200B;をクリックしてから、開くウィンドウで詳細を編集します。 **保存**&#x200B;をクリックして変更を保存します。
+
+1. （オプション）トピックグループリストの右上隅にある「**書き出し**」をクリックして、リストを次の種類のファイルに書き出します。
+
+   * CSV
+   * XLSX

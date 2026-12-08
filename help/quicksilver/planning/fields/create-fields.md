@@ -32,7 +32,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
 source-wordcount: '6327'
 ht-degree: 33%
@@ -305,6 +305,12 @@ Workfrontからフィールドを読み込むと、Workfront計画レコード�
     -->
    <!--
     * [Object](#object-field-type)
+    
+    <div class="preview">
+
+    * [Document](#document)
+
+    </div>
     -->
 
    >[!IMPORTANT]
@@ -494,13 +500,13 @@ Workfrontからフィールドを読み込むと、Workfront計画レコード�
      * **ショート**: 2026年6月9日
      * **Medium**: 2026年6月9日
      * **長い** 2026年6月9日（PT）
-     * **時刻を含める**: タイムスタンプを含める場合は、このオプションをSelectします。 これはデフォルトでは選択されていません。 フィールドを保存した後は、時間を含めることはできません。
+     * **時刻を含める**: タイムスタンプを含める場合は、このオプションを選択します。 これはデフォルトでは選択されていません。 フィールドを保存した後は、時間を含めることはできません。
 
    * 次のオプションから選択します。
 
      * **24hr**：例：18:00
      * **12hr**：例：午後6:00
-     * **すべてのユーザーに同じタイムゾーンを表示**&#x200B;してから、**タイムゾーン**&#x200B;を選択します。ユーザーのタイムゾーンに関係なく、フィールドを表示しているすべてのユーザーに同じタイムスタンプを表示する場合は、これをSelectします。 選択したタイムゾーンがこのフィールドの列ヘッダーに追加されます。
+     * **すべてのユーザーに同じタイムゾーンを表示**&#x200B;してから、**タイムゾーン**&#x200B;を選択します。ユーザーのタイムゾーンに関係なく、フィールドを表示しているすべてのユーザーに同じタイムスタンプを表示する場合は、これを選択します。 選択したタイムゾーンがこのフィールドの列ヘッダーに追加されます。
    * **フィールドアクセス**：他のユーザーがこのフィールドに対して持つ権限を示します。
 
 1. 「**作成**」をクリックします。
@@ -805,7 +811,7 @@ Workfrontからフィールドを読み込むと、Workfront計画レコード�
      * **長い形式**：例：2023年5月16日
      * **ヨーロッパ式**：例：16/05/2023
      * **ISO**：例：2023-05-16
-   * **時刻を含める**: タイムスタンプを含める場合は、このオプションをSelectします。 これはデフォルトでは選択されていません。 フィールドを保存した後は、時間を含めることはできません。
+   * **時刻を含める**: タイムスタンプを含める場合は、このオプションを選択します。 これはデフォルトでは選択されていません。 フィールドを保存した後は、時間を含めることはできません。
 
      次のオプションから選択します。
 
@@ -854,7 +860,7 @@ Workfrontからフィールドを読み込むと、Workfront計画レコード�
      * **長い形式**：例：2023年5月16日
      * **ヨーロッパ式**：例：16/05/2023
      * **ISO**：例：2023-05-16
-   * **時刻を含める**: タイムスタンプを含める場合は、このオプションを選択します。 これはデフォルトでは選択されていません。 フィールドを保存した後は、時間を含めることはできません。
+   * **時刻を含める**: タイムスタンプを含める場合は、このオプションをSelectします。 これはデフォルトでは選択されていません。 フィールドを保存した後は、時間を含めることはできません。
 
      次のオプションから選択します。
 
@@ -949,8 +955,31 @@ You can use the Approved by field type to add the user who last approved the req
 
    新しいレコード ID タイプ フィールドは、レコードタイプに列として追加され、その値には英数字が事前に入力されます。
 
+<!--
+<div class="preview">
 
+## Document
 
+You can use the Document field type to store and attach documents to records. 
+
+(************add something about the limits - how many documents, what kind/ format are allowed*************)
+ 
+1. Start creating a field as described in the section [Create fields from scratch](#create-fields-from-scratch) in this article, then select the **Document** field type.
+ 
+(************add screen shot************ )
+
+1. Add the following information in the **New field** tab:
+
+     * **Name**: The name of the field, as it will appear in a table or the record page. 
+     * **Description**: Additional information about the field. The description of a field displays when you hover over the field's column in a table, or when you click the information icon next to the field name in the record's details page.
+     * **Field access**: Indicate the permissions you want other users to have to this field.
+    
+1. Click **Create**.
+
+    The new Record ID-type field is added as a column to the record type and its values are prefilled with an alpha-numeric value. 
+
+</div>
+-->
 <!--
 
 ## Object field type

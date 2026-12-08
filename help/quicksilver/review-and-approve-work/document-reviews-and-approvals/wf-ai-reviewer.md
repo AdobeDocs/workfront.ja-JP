@@ -30,10 +30,10 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: bc354886dc8c2f1dae24513f1d74e800e19fb3ab
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '958'
-ht-degree: 3%
+source-wordcount: '954'
+ht-degree: 4%
 ---
 # Workfront AI レビュアーを始める
 
@@ -53,7 +53,7 @@ WorkfrontでAI レビューアーを設定するには、システム管理者�
 * 組織にはGenStudio Foundationが必要です。
   * WORKFRONTのAI Reviewerは、GenStudio Foundationでアセットのレビューと承認ワークフローに使用できる機能を提供します。 作業を完了するためにGenStudio Foundationに直接アクセスする必要はありません。 AI ReviewerによるGenStudio Foundation機能へのアクセスは、Workfront契約の条件に該当します。
 * Adobeには、署名済みのAdobe Gen AI契約書がファイルに登録されている必要があります。
-契約書への署名について詳しくは、[Adobe Gen AI契約書への署名](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement)を参照してください。
+契約書への署名について詳しくは、[Adobe Gen AI契約書への署名](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)を参照してください。
 * AI Reviewerはサンドボックス環境では使用できません。
 
 

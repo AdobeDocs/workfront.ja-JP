@@ -17,9 +17,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: bc354886dc8c2f1dae24513f1d74e800e19fb3ab
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '722'
+source-wordcount: '718'
 ht-degree: 9%
 ---
 # ブランド権限へのアクセス権の付与
@@ -64,7 +64,7 @@ ht-degree: 9%
 * 組織にはGenStudio Foundationが必要です。
   * WORKFRONTのAI Reviewerは、GenStudio Foundationでアセットのレビューと承認ワークフローに使用できる機能を提供します。 作業を完了するためにGenStudio Foundationに直接アクセスする必要はありません。 AI ReviewerによるGenStudio Foundation機能へのアクセスは、Workfront契約の条件に該当します。
 * Adobeには、署名済みのAdobe Gen AI契約書がファイルに登録されている必要があります。
-契約書への署名について詳しくは、[Adobe Gen AI契約書への署名](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement)を参照してください。
+契約書への署名について詳しくは、[Adobe Gen AI契約書への署名](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)を参照してください。
 
 ## &#x200B;1. Admin Consoleでのブランド権限の設定
 
@@ -82,7 +82,7 @@ Admin Consoleで新しいユーザーグループを作成し、ブランドの�
 1. 「**割り当て済み製品プロファイル**」タブをクリックします。
 1. 「**プロファイルを割り当て**」をクリックします。
 1. ポップアップで、商品リストから&#x200B;**Adobe GenStudio**&#x200B;を選択し、**適用**&#x200B;をクリックします。
-1. **Adobe GenStudio Foundation エディター** プロファイルを選択します。
+1. **Adobe GenStudio Foundation エディター** プロファイルをSelectします。
 1. 「**適用**」をクリックします。
 1. **保存**&#x200B;をクリックします。
 
@@ -97,9 +97,9 @@ Admin Consoleで新しいユーザーグループを作成し、ブランドの�
 ユーザーを追加するには：
 
 1. **Admin Console** > **ユーザー** > **ユーザーグループ**&#x200B;に移動します。
-1. ユーザーグループを選択します。
+1. ユーザーグループをSelectします。
 1. ユーザー名またはメールアドレスでユーザーを追加します。
-1. 既存のユーザーに対して提案された一致から選択します。
+1. 既存のユーザーに対する一致を提案から取得したSelect。
 
 ### ステップ 4：ブランドプロジェクトの作成
 
@@ -123,7 +123,7 @@ Admin Consoleで新しいユーザーグループを作成し、ブランドの�
 Brands プロジェクトにユーザーグループを追加し、アセットにアクセスして管理できるようにします。
 
 1. **プロジェクトに招待** ポップアップで、作成したユーザーグループを追加します。
-1. 「**権限を編集できます**」を選択します。
+1. Select **権限**&#x200B;を編集できます。
 1. **招待**&#x200B;をクリックします。
 
 ### 結果

@@ -30,7 +30,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: cda89e85b94d1669e33aa572dfd21cd9e594def9
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
 source-wordcount: '553'
 ht-degree: 76%
@@ -81,7 +81,7 @@ ht-degree: 76%
 
 1. リクエストのルーティングルールを追加するプロジェクトに移動します。
 1. 左側のパネルで「**ルーティングルール**」をクリックします。
-1. 「**新しいルーティングルール**」をクリックして、新しいルールを追加します。 「**新しいルーティングルール**」ボックスが開きます。
+1. **新しいルーティングルール**&#x200B;をクリックして、新しいルールを追加します。 「**新しいルーティングルール**」ボックスが開きます。
 
    ![新規ルーティングルールボックス](assets/new-routing-rule-box.png)
 

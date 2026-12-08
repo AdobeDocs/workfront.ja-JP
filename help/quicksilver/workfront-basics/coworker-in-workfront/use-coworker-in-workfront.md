@@ -10,16 +10,12 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 4ce90527f9255cab318f64d6a489d0e81822bf4b
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '552'
+source-wordcount: '518'
 ht-degree: 8%
 ---
 # WorkfrontでのCX Enterprise Coworkerの使用
-
->[!IMPORTANT]
->
->CX Enterprise Coworkerは現在、ヘルスケアや金融などの機密性の高いデータを扱う企業では利用できません。 AI アシスタントは、これらの組織で利用できます。 詳しくは、[AI アシスタントの概要](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)を参照してください。
 
 Workfront内からCX Enterprise Coworkerにアクセスできます。
 
@@ -80,7 +76,7 @@ Workfront以外でのCoworkerとその機能について詳しくは、[Adobe CX
      * オブジェクトの参照
    * **プランモード**：共同作業者チャットにステップバイステップのプランを提案するよう依頼し、承認のために一時停止してから実行します。 これをオフにすると、同僚チャットが直接動作します。
    * **文字起こしビュー**:Coworker Chatの内部アクティビティ（標準、フォーカス、詳細）の表示量を制御します。
-   * **マイク**：音声入力でメッセージを指示します。 録音を停止するには、もう一度選択します。
+   * **マイク**：音声入力でメッセージを指示します。 Selectが再びレコーディングを停止。
    * **送信**: メッセージを送信します。 同僚のチャットが応答している間、これは割り込みに使用できる停止制御になります。
 
    これらのアクションについて詳しくは、[Adobe CX Enterprise Coworker ドキュメントのチャット入力ボックス &#x200B;](https://experienceleague.adobe.com/ja/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#the-chat-input-box)を参照してください。

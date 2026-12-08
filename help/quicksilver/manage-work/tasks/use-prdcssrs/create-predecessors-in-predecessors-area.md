@@ -26,7 +26,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 00c44bda4c719c94bd974cca133a0d8faf47612a
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
 source-wordcount: '428'
 ht-degree: 43%
@@ -114,7 +114,7 @@ ht-degree: 43%
 
    ![先行タスクを追加ダイアログボックス &#x200B;](assets/add-predecessor-dialog-box.png)
 
-1. 2つのタスク間の先行タスク関係を適用する場合は、**強制** チェックボックスを選択します。
+1. 2つのタスク間の先行タスク関係を適用する場合は、**強制** チェックボックスをSelectします。
 
    詳しくは、[先行タスクの適用](../../../manage-work/tasks/use-prdcssrs/enforced-predecessors.md)を参照してください。
 

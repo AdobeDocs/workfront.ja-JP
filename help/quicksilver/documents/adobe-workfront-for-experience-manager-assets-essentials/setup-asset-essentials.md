@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '683'
-ht-degree: 86%
+source-wordcount: '689'
+ht-degree: 85%
 ---
 # Experience Manager Assets Essentials 統合の設定
 
@@ -97,8 +97,11 @@ Experience Manager Assets Essentials で作業とコンテンツを結び付け�
 
 {{step-1-to-setup}}
 
-1. 左側のパネルで「**ドキュメント** ![&#x200B; ドキュメントアイコン &#x200B;](assets/document-icon.png)」を選択し、「**Experience Manager Assets**」を選択します。
-1. 「**Experience Manager の統合を追加**」を選択します。
+1. 左パネルのSelect **ドキュメント** ![&#x200B; ドキュメントアイコン &#x200B;](assets/document-icon.png)をクリックし、**Experience Manager Assets**&#x200B;を選択します。
+1. 「**Experience Manager統合を追加**」をクリックします。
+
+**Experience Manager Assets** ボックスが開きます。
+
 1. 以下を指定します。
 
    <table>

@@ -22,16 +22,16 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3da69fe6ab5bdb843e17bd5ae2ffa985bf2b5cc4
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '2092'
+source-wordcount: '2102'
 ht-degree: 4%
 ---
 # プロジェクトのヘルスの概要
 
 >[!IMPORTANT]
 >
->* 2026年9月から、AI アシスタントは、業務を遂行するための会話型インターフェイスであるCX Enterprise Coworkerに移行中です。 共同作業者について詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)を参照してください。
+>* 2026年9月から、AI アシスタントは、業務を遂行するための会話型インターフェイスであるCX Enterprise Coworkerに移行中です。 AI アシスタントは、2027年4月15日以降ご利用いただけなくなります。 共同作業者について詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)を参照してください。
 >* プロジェクトの正常性機能は現在、ベータ版ステージに参加しているユーザーのみが利用できます。
 
 Adobe Workfrontのプロジェクトヘルス機能は、AI アシスタントの機能を活用して、プロジェクトのパフォーマンス、注意が必要な分野、時間と費用がかかる可能性のある問題を回避する方法などを即座に評価します。
@@ -56,7 +56,7 @@ AI アシスタントについて詳しくは、[AI アシスタントの概要]
    <td role="rowheader"><p>Adobe Workfront パッケージ</p></td> 
    <td> 
 <p>Select以上 </p> 
-<p>ワークフロー選択以上</p>
+<p>Workflow Select以上</p>
    </td> 
 <tr> 
  <tr> 
@@ -93,7 +93,7 @@ AI アシスタントについて詳しくは、[AI アシスタントの概要]
 
 組織でAI アシスタントとプロジェクトの正常性を有効にするには、次のすべてを適用する必要があります。
 
-* 組織には、WorkfrontまたはWorkflow Select、Prime、またはUltimate パッケージが必要です。
+* 組織には、Workfront パッケージまたはWorkflow Select、Prime パッケージ、またはUltimate パッケージが必要です。
 * Adobe Unified Experienceを有効にする必要があります。
 * Adobeには、署名済みのAdobe Gen AI契約書がファイルに登録されている必要があります。
 * Workfront管理者は、組織内のユーザーに対してAI アシスタントを有効にする必要があります。 AI アシスタントはアクセスレベルで有効になります。

@@ -35,10 +35,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 00c44bda4c719c94bd974cca133a0d8faf47612a
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '991'
-ht-degree: 72%
+source-wordcount: '1012'
+ht-degree: 71%
 ---
 # キュートピックを作成
 
@@ -135,7 +135,7 @@ drafted - replace table with P&P:
    トピックグループの作成について詳しくは、[トピックグループの作成](../../../manage-work/requests/create-and-manage-request-queues/create-topic-groups.md)を参照してください。
 
 1. 左側のパネルで「**トピックをキュー**」をクリックします。
-1. 「**新規キュートピック**」をクリックします。
+1. **新しいキューのトピック**&#x200B;をクリックします。
 1. **新規キュートピック**&#x200B;フォームで、次を入力します。
 
    <table style="table-layout:auto"> 
@@ -197,6 +197,10 @@ drafted - replace table with P&P:
 
 1. 「**保存**」をクリックします。\
    「リクエストキュー」と「トピックグループ」が選択されたので、「キュートピック」が使用可能になり、Workfront の「要求」エリアに表示されます。
+1. （オプション）キューのトピックのリストで「**書き出し**」をクリックして、リストを次のいずれかのファイルに書き出します。
+
+   * CSV
+   * XLSX
 
 ## キューのトピックの編集
 
@@ -204,7 +208,7 @@ drafted - replace table with P&P:
 
 1. 編集するキュートピックを含むプロジェクトまたはテンプレートに移動します。
 1. 左側のパネルで「**トピックをキュー**」をクリックします。
-1. 編集するキュートピックの横にあるチェックボックスを選択し、画面下部の青いアクションバーの&#x200B;**編集**&#x200B;をクリックします。
+1. 編集するキュートピックの横にあるチェックボックスをSelectし、画面下部の青いアクションバーの&#x200B;**編集**&#x200B;をクリックします。
 
 使用可能な編集オプションについて詳しくは、この記事の「[&#x200B; キューのトピックを作成](#create-a-queue-topic)」を参照してください。
 

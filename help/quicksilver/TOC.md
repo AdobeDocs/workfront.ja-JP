@@ -3,9 +3,9 @@ user-guide-title: Workfront ガイド
 user-guide-description: 組織で Adobe Workfront を実装し、効果的に使用する方法を学ぶには、本ドキュメント、チュートリアル、その他のリソースを使用します。
 role: User
 feature-set: Workfront
-source-git-commit: cdcd1ea61a6af7982ffd5ce990fcda488fba242d
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '14801'
+source-wordcount: '14807'
 ht-degree: 90%
 ---
 # Workfront ガイド {#using}
@@ -976,6 +976,7 @@ ht-degree: 90%
     * [AI アシスタントを使用した計算フィールド数式の修正](/help/quicksilver/workfront-basics/ai-assistant/use-ai-assistant-to-check-formulas.md)
     * [AI アシスタントを使用した、プロジェクト、タスクおよびイシューの作業](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md)
     * [AI アシスタントの有効化と無効化](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md)
+    * [Adobe 生成 AI 契約への署名](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)
     * [AI を使用したリクエストの自動入力](/help/quicksilver/workfront-basics/ai-assistant/autofill-request-with-ai.md)
     * [プロジェクトのヘルスの概要](/help/quicksilver/workfront-basics/ai-assistant/project-health-overview.md)
   * Workfront MCP サーバー {#workfront-mcp-server}

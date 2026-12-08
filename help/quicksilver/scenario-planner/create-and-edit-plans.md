@@ -26,19 +26,18 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a0ba955b089480c01b187e39ed5a8a8226b23ea7
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: 2462
-ht-degree: 89%
-
+source-wordcount: '2393'
+ht-degree: 90%
 ---
-
 # [!DNL Scenario Planner] での計画の作成と編集
 
-<span class="preview">このページの情報は、まだ一般に提供されていない機能を指します。 すべてのユーザーのプレビュー環境でのみ使用できます。 リリースからプレビューの後、高速リリースを有効にしたお客様は、同じ機能を毎月実稼動環境でも使用できます。</span>
+<!--
+<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">迅速リリースについて詳しくは、[組織での迅速リリースを有効または無効にする](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)を参照してください。</span>
-
+<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+-->
 
 会社の上位レベルの戦略に優先順位を付ける場合、[!DNL Workfront Scenario Planner] の使用の一環として計画を作成できます。 計画に関して詳しくは、[&#x200B; [!DNL Scenario Planner]](../scenario-planner/plans-overview.md) の計画の概要を参照してください。
 
@@ -147,7 +146,7 @@ Old:
 
 作成した既存の計画のリストが、[!DNL Workfront Scenario Planner] に表示されます。
 
-1. （オプション）リストの上部にある&#x200B;**[!UICONTROL フィルター]** アイコン ![&#x200B; フィルターアイコン &#x200B;](assets/filter-icon-34x37.png)、<span class="preview">または&#x200B;**テーブル** アイコン ![&#x200B; テーブルアイコン &#x200B;](assets/table-icon.png)</span>をクリックし、次から選択します。
+1. （オプション） **表** アイコン ![表アイコン &#x200B;](assets/table-icon.png) ドロップダウンメニューから、次のオプションを選択します。
 
    | フィルター | 説明 |
    |---|---|

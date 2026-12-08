@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '645'
+source-wordcount: '558'
 ht-degree: 36%
 ---
 # リスクタイプを編集および作成
@@ -40,9 +40,11 @@ ht-degree: 36%
 
 <!--remove preview and production references-->
 
-<span class="preview">このページの情報は、まだ一般に提供されていない機能を指します。 すべてのユーザーのプレビュー環境でのみ使用できます。 リリースからプレビューの後、高速リリースを有効にしたお客様は、同じ機能を毎月実稼動環境でも使用できます。</span>
+<!--
+<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">迅速リリースについて詳しくは、[組織での迅速リリースを有効または無効にする](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)を参照してください。</span>
+<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+-->
 
 Adobe Workfrontには、計画段階でプロジェクトに関連付けて、作業が承認される前に潜在的な障害を特定できる、デフォルトのリスクタイプがいくつかあります。
 
@@ -106,7 +108,7 @@ Workfront インスタンスのリスクタイプの数を増やすには、次�
 
 1. 「**[!UICONTROL リスクタイプ]**」をクリックします。
 1. 編集するリスクタイプを選択します。
-1. **[!UICONTROL 編集]**&#x200B;アイコンをクリックします。
+1. リストの下部にある青いバーの&#x200B;**[!UICONTROL 編集]** アイコンをクリックします。
 
    「[!UICONTROL **リスクタイプを編集**]」ボックスが開きます。
 
@@ -124,32 +126,37 @@ Workfront インスタンスのリスクタイプの数を増やすには、次�
 
 1. （オプション）リスクタイプを削除するには、リストでリスクタイプを選択し、[!UICONTROL **削除**] アイコンをクリックしてから、[!UICONTROL **はい、削除**]&#x200B;をクリックします。 リスクの種類は削除され、復元できません。
 
-1. （オプション）リスクタイプのリストを書き出すには、[!UICONTROL **書き出し**] アイコンをクリックします。 次のファイルタイプに書き出すことができます。
+1. （オプション）リスクタイプのリストを書き出すには、[!UICONTROL **書き出し**]&#x200B;をクリックします。 次のファイルタイプに書き出すことができます。
 
-   <!--* In the Production environment:-->
+* Excel（xlsx）
+* CSV
 
-   * PDF
-   * Excel
-   * Excel（xlsx）
-   * タブ区切り
-   * CSV
-
-   <!--
-    PM confirmed that these lists should be the same: https://workfront.slack.com/archives/C05DPT67BD3/p1788465805975249?thread_ts=1788436678.273019&cid=C05DPT67BD3 
-    <div class="preview">
-
-    * In the Preview environment: 
-
-      * CSV
-      * XLSX 
-    </div>
+  <!--
+      * PDF
+      * Excel
+      * Tab Delimited
     -->
 
-   >[!TIP]
-   >
-   >   実稼動環境では、最初に限られた数のリスクタイプを選択し、それをより小さいリスト用に書き出すことができます。
-   >
-   > <span class="preview">この機能はプレビュー環境から削除されました。</span> <!--not sure if this should be logged as a bug because it's not working with the new Gtable list in Preview??-->
+
+  <!--
+    PM confirmed that these lists should be the same: https://workfront.slack.com/archives/C05DPT67BD3/p1788465805975249?thread_ts=1788436678.273019&cid=C05DPT67BD3 
+      <div class="preview">
+      * In the Preview environment: 
+        * CSV
+        * XLSX 
+      </div>
+    -->
+
+<!--
+  >[!TIP]
+  >
+  >In the Production environment, you can first select a limited number of risk types, and then export them for a smaller list.
+  ><span class="preview">This capability has been removed from the Preview environment.</span> 
+-->
+
+<!--
+not sure if this should be logged as a bug because it's not working with the new Gtable list in Preview??
+-->
 
 ### リスクタイプの作成 {#create-risk-types}
 
@@ -163,13 +170,11 @@ Workfront インスタンスのリスクタイプの数を増やすには、次�
 
    または
 
-   リスクタイプリストの左下隅にある「[!UICONTROL **その他のリスクタイプを追加**]」をクリックして、リスクタイプをインラインで追加します。
-
-   「**新しいリスクの種類**」ボックスが開きます。
+   リスク タイプ リストの下部にある&#x200B;[!UICONTROL **新しい行**]&#x200B;をクリックして、リスク タイプをインラインで追加します。
 
    ![新しいリスク タイプ ボックス &#x200B;](assets/new-risk-type-box.png)
 
-1. リスクの種類に「**[!UICONTROL 名前]**」（必須）と「**[!UICONTROL 説明]**」（オプション）を追加します。
+1. （条件付き）新しいリスク タイプ **ボックスを開いた場合は、リスク タイプに**&#x200B;[!UICONTROL &#x200B;名前&#x200B;]&#x200B;**（必須）と**&#x200B;[!UICONTROL &#x200B;説明&#x200B;]&#x200B;**（オプション）を追加します。**
 
    **[!UICONTROL 名前]**&#x200B;フィールドと&#x200B;**[!UICONTROL 説明]**&#x200B;フィールドには 50 文字の文字数制限があります。
 
