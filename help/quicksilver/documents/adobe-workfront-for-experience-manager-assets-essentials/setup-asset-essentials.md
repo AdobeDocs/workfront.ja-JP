@@ -97,7 +97,7 @@ Experience Manager Assets Essentials で作業とコンテンツを結び付け�
 
 {{step-1-to-setup}}
 
-1. 左パネルのSelect **ドキュメント** ![ ドキュメントアイコン ](assets/document-icon.png)をクリックし、**Experience Manager Assets**&#x200B;を選択します。
+1. 左パネルのSelect **ドキュメント** ![&#x200B; ドキュメントアイコン &#x200B;](assets/document-icon.png)をクリックし、**Experience Manager Assets**&#x200B;を選択します。
 1. 「**Experience Manager統合を追加**」をクリックします。
 
 **Experience Manager Assets** ボックスが開きます。
@@ -140,7 +140,7 @@ Workfront オブジェクトデータをExperience Manager Assetsのアセット
 開始する前に、
 
 * [Adobe Workfront と Experience Manager Assets 間のアセットメタデータマッピングの設定](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/integrations/configure-asset-metadata-mapping)の説明に従って、Experience Manager Assets Essentials のメタデータスキーマを設定します。
-* （オプション）Workfront でカスタムフォームフィールドを設定します。 Workfront には、使用できる多くのビルトインのカスタムフィールドがあります。 ただし、独自のカスタムフィールドを作成することもできます。 詳しくは、[ カスタムフォームの作成](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)を参照してください。
+* （オプション）Workfront でカスタムフォームフィールドを設定します。 Workfront には、使用できる多くのビルトインのカスタムフィールドがあります。 ただし、独自のカスタムフィールドを作成することもできます。 詳しくは、[&#x200B; カスタムフォームの作成](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)を参照してください。
 
 ## サポートされている Workfront および Experience Manager Assets のフィールド
 

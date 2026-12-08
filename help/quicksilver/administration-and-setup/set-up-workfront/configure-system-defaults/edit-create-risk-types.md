@@ -86,7 +86,7 @@ Adobe Workfrontには、計画段階でプロジェクトに関連付けて、�
 
 リスクタイプとは、レポート用にリスクを分類するために使用できるラベルです。
 
-[!DNL Workfront]管理者は、[!UICONTROL **セットアップ**]&#x200B;領域で[!UICONTROL  リスクタイプ ]を作成できます。
+[!DNL Workfront]管理者は、[!UICONTROL **セットアップ**]&#x200B;領域で[!UICONTROL &#x200B; リスクタイプ &#x200B;]を作成できます。
 
 リスクタイプを設定した後は、システムに対して共通です。
 
@@ -112,7 +112,7 @@ Workfront インスタンスのリスクタイプの数を増やすには、次�
 
    「[!UICONTROL **リスクタイプを編集**]」ボックスが開きます。
 
-   ![ リスクタイプボックスの編集](assets/edit-risk-type-box.png)
+   ![&#x200B; リスクタイプボックスの編集](assets/edit-risk-type-box.png)
 
    >[!TIP]
    >
@@ -172,9 +172,9 @@ not sure if this should be logged as a bug because it's not working with the new
 
    リスク タイプ リストの下部にある&#x200B;[!UICONTROL **新しい行**]&#x200B;をクリックして、リスク タイプをインラインで追加します。
 
-   ![新しいリスク タイプ ボックス ](assets/new-risk-type-box.png)
+   ![新しいリスク タイプ ボックス &#x200B;](assets/new-risk-type-box.png)
 
-1. （条件付き）新しいリスク タイプ **ボックスを開いた場合は、リスク タイプに**[!UICONTROL &#x200B;名前&#x200B;]**（必須）と**[!UICONTROL &#x200B;説明&#x200B;]**（オプション）を追加します。**
+1. （条件付き）新しいリスク タイプ **ボックスを開いた場合は、リスク タイプに**&#x200B;[!UICONTROL &#x200B;名前&#x200B;]&#x200B;**（必須）と**&#x200B;[!UICONTROL &#x200B;説明&#x200B;]&#x200B;**（オプション）を追加します。**
 
    **[!UICONTROL 名前]**&#x200B;フィールドと&#x200B;**[!UICONTROL 説明]**&#x200B;フィールドには 50 文字の文字数制限があります。
 
