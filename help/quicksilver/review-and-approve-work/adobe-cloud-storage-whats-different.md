@@ -6,10 +6,10 @@ description: 新しいドキュメント領域、Frame.io ビューア、ドキ�
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: cfb774ed82c0d5c0dc8fccd6e64dfd280cf82be3
+source-git-commit: 0b888ca2331d2564924477e02226e08d3ec6ceb0
 workflow-type: tm+mt
-source-wordcount: '1744'
-ht-degree: 0%
+source-wordcount: '1997'
+ht-degree: 2%
 ---
 # Adobe クラウドストレージの違い
 
@@ -40,7 +40,7 @@ Adobeのクラウドストレージがもたらした最大の変化は、新し
 | [&#x200B; オブジェクト権限のマッピング &#x200B;](#object-permissions-mapping) | 権限の管理と貢献は、両方ともFrame.ioの編集と共有にマッピングされます。 マップをコメントのみとして表示します。 | Workfrontで権限を管理します。 ManageとContributeの両方のユーザーが、Frame.ioで外部共有機能を利用できます。 |
 | [&#x200B; レビューと承認ビューアー](#review-and-approval-viewer) | Frame.io ビューアは、Workfront プルーフビューアに代わるものです。 | レビューまたは承認に割り当てられた外部ユーザーを含む、すべてのWorkfront ユーザーに対して含まれます。 マークアップ、タイムスタンプ付きコメント、バージョン履歴、モバイル、40以上の形式、最大500 GBのファイルをサポートしています。 |
 | [&#x200B; オブジェクトの命名ルール &#x200B;](#object-naming-rules) | 厳格な命名ルールが適用されます。ポートフォリオまたはプロジェクト内の一意の名前、特殊文字、末尾のピリオドまたはスペース、255文字の制限はありません。 | Workfrontでは、ポートフォリオおよびプロジェクト名の無効な文字の名前が自動的に変更されます。 プログラム、タスク、イシュー、リクエストのエラーが表示されます。 新しいプロジェクト名と構造を生成するテンプレートを監査します。 |
-| [&#x200B; オブジェクトポータビリティ &#x200B;](#object-portability) | ほとんどのシナリオでは、ストレージモデルなどの間でのみオブジェクトを移動、コピー、変換できます。 | レガシーオブジェクトをAdobe クラウドストレージに変換するには、3つの具体的なケースがあります。 変換中にドキュメントとドキュメントフォルダーが従来のストレージから移動しない。 |
+| [&#x200B; オブジェクトポータビリティ &#x200B;](#object-portability) | 同じストレージモデルを使用するプロジェクト間でオブジェクトを移動またはコピーできます。 また、一部のオブジェクトを従来のWorkfront ストレージからAdobe クラウドストレージに移動またはコピーすることもできます。 | オブジェクトを従来のWorkfront ストレージからAdobe クラウドストレージに移動またはコピーする場合、ドキュメント、ファイルフォルダー、プルーフ、承認ワークフローは、元のプロジェクトまたはテンプレートに残ります。 レガシーオブジェクトをAdobe クラウドストレージに変換するには、3つの具体的なケースがあります。 |
 | [機能は利用できません](#capabilities-not-available-on-adobe-cloud-storage-objects) | WorkfrontのドキュメントビューアであるWorkfront Proofでは、お気に入りのドキュメントやリクエストドキュメントはエクスペリエンスに含まれません。 | レガシーオブジェクトでは、これらの機能が保持されます。 Workfront Proofは新しい投資を受けることはなく、将来のリリースで廃止されます。 |
 | [&#x200B; ストレージ クォータ &#x200B;](#storage-quota) | ストレージは、従来のWorkfront プロジェクトおよびAdobe クラウドストレージプロジェクト用にプールされ、ハードキャップなしでライセンスユーザーごとに60 GBになります。 | システム管理者は、セットアップの顧客情報ページでストレージの使用状況を表示できます。 |
 | [年間動画レビューの上限](#annual-video-review-cap) | ビデオプルーフのリクエストには、有料のWorkfront ユーザーライセンス（StandardおよびLight）の10%の組織レベルの上限があります。 | 上限に達すると、次の年間期間まで新しい動画レビューを作成することはできません。 アプリ内通知は80%と100%の割合で受け取ります。 キャップはFrame.io Enterpriseのお客様には適用されません。 |
@@ -113,13 +113,45 @@ Adobe クラウドストレージプロジェクトには、次のルールが�
 
 ポートフォリオまたはプロジェクト名に無効な文字を入力すると、Workfrontは自動的に名前を変更します。 プログラム、タスク、イシューまたはリクエスト名に無効な文字を入力すると、Workfrontにエラーが表示されます。
 
+タスク、イシュー、またはテンプレートタスクを従来のWorkfront ストレージからAdobe クラウドストレージに移動またはコピーする場合、名前がルールに従っていない場合、Workfrontはオブジェクトとそのサブタスクの名前を自動的に変更します。 例えば、Workfrontでは、禁止されている各文字をハイフン（ – ）に置き換えます。
+
 >[!TIP]
 >
 >テンプレートからAdobe クラウドストレージプロジェクトを作成する場合は、既存のテンプレートを確認して、生成されるプロジェクト名と構造が上記のルールに適合するようにします。
 
 ## オブジェクトの持ち運び性
 
-多くの場合、Workfront オブジェクトは、ストレージモデルと同様にストレージモデル間でのみ移動、コピー、変換できます。 例えば、タスクを1つのAdobe クラウドストレージプロジェクトから別のAdobe クラウドストレージプロジェクトに移動できます。 具体的には、従来のWorkfront ストレージオブジェクトをAdobe クラウドストレージに変換できます。
+次の表は、ストレージモデルに基づいてWorkfront オブジェクトを移動またはコピーできる場所を示しています。
+
+| から | 終了 | タスク、サブタスク、イシュー、テンプレートタスク | プロジェクトとプログラム |
+|---|---|---|---|
+| レガシー Workfront ストレージ | レガシー Workfront ストレージ | はい | はい |
+| Adobe クラウドストレージ | Adobe クラウドストレージ | はい | はい |
+| レガシー Workfront ストレージ | Adobe クラウドストレージ | はい | いいえ |
+| Adobe クラウドストレージ | レガシー Workfront ストレージ | いいえ | いいえ |
+
+### 従来のWorkfront ストレージオブジェクトのAdobe クラウドストレージへの移動とコピー
+
+タスク、イシュー、またはテンプレートタスクを従来のWorkfront ストレージからAdobe クラウドストレージに移動する場合：
+
+* サブタスクと、コメント、カスタムフィールド、割り当てなどの他の子オブジェクトは、オブジェクトとともに移動します。
+* ドキュメント、ファイルフォルダー、プルーフ、承認のワークフローは、元のプロジェクトまたはテンプレートに残ります。
+* 作業の承認、オブジェクトの解決リンク、コメントのドキュメント添付ファイルが削除されます。
+
+従来のWorkfront ストレージからAdobe クラウドストレージにタスク、イシュー、またはテンプレートタスクをコピーする場合：
+
+* サブタスクはコピーに含まれます。
+* コメントのドキュメント、ファイルフォルダー、プルーフ、作業の承認、ドキュメントの添付ファイルはコピーされません。
+
+### 従来のWorkfront ストレージオブジェクトをAdobe クラウドストレージに変換する
+
+具体的には、従来のWorkfront ストレージオブジェクトをAdobe クラウドストレージに変換できます。
+
+* 従来のWorkfront ストレージタスクをAdobe クラウドストレージプロジェクトに変換します。
+* 従来のWorkfront ストレージポートフォリオをAdobe クラウドストレージポートフォリオに変換します。
+* 従来のAdobe ストレージテンプレートからWorkfront クラウドストレージプロジェクトを作成します。
+
+詳しくは、[従来のオブジェクトをAdobe クラウドストレージに変換](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md)を参照してください。
 
 <!--
 During a group-scoped rollout, only members of the group that has Adobe cloud storage can convert an Adobe cloud storage object, such as a request, into a project. Users outside the group, including Workfront administrators, see the error "User is not eligible for this operation."
@@ -127,7 +159,6 @@ During a group-scoped rollout, only members of the group that has Adobe cloud st
 For more information, see [Plan your Adobe cloud storage rollout](/help/quicksilver/review-and-approve-work/plan-adobe-cloud-storage-rollout.md).
 -->
 
-詳しくは、[従来のオブジェクトをAdobe クラウドストレージに変換](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md)を参照してください。
 
 ## Adobe クラウドストレージオブジェクトでは使用できない機能
 

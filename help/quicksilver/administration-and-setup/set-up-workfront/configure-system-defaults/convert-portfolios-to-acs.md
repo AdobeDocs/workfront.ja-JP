@@ -16,16 +16,16 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 473ca817dc86415a268b95428abe20f34539c8c9
 workflow-type: tm+mt
-source-wordcount: '358'
+source-wordcount: '357'
 ht-degree: 11%
 ---
 # 従来のポートフォリオをAdobe クラウドストレージに変換
 
 Workfront管理者は、既存の従来のWorkfront ストレージポートフォリオを、システム環境設定の「ストレージ環境設定」領域からAdobe クラウドストレージに変換できます。 ポートフォリオを変換すると、他のAdobe クラウドストレージポートフォリオと同じように動作します。
 
-変換されたポートフォリオの動作と子オブジェクトの影響について詳しくは、[Adobe クラウドストレージ上のWorkfrontへの移行](/help/quicksilver/review-and-approve-work/workfront-storage.md)の[&#x200B; オブジェクトポータビリティ &#x200B;](/help/quicksilver/review-and-approve-work/workfront-storage.md#object-portability)を参照してください。
+変換されたポートフォリオの動作と子オブジェクトの影響について詳しくは、[Adobe クラウドストレージの違い](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[&#x200B; オブジェクトポータビリティ &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)を参照してください。
 
 ## アクセス要件
 
@@ -72,11 +72,11 @@ Workfront管理者は、既存の従来のWorkfront ストレージポートフ�
 
 {{step-1-to-setup}}
 
-1. 左側のナビゲーションで「**システム**」を選択し、「**環境設定**」を選択します。
+1. 左側のナビゲーションでSelect **System**&#x200B;を選択し、**環境設定**&#x200B;を選択します。
 
 1. 「**ストレージ環境設定**」セクションまでスクロールします。
 
-1. 「**Adobe クラウドストレージに変換するポートフォリオを選択**」フィールドで、1つ以上のレガシーWorkfront ストレージポートフォリオを選択します。
+1. 「**Select ポートフォリオからAdobe クラウドストレージに変換する**」フィールドで、1つ以上のレガシーWorkfront ストレージポートフォリオを選択します。
 
 1. 「**保存**」をクリックします。
 

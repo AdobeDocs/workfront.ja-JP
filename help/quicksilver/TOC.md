@@ -3,9 +3,9 @@ user-guide-title: Workfront ガイド
 user-guide-description: 組織で Adobe Workfront を実装し、効果的に使用する方法を学ぶには、本ドキュメント、チュートリアル、その他のリソースを使用します。
 role: User
 feature-set: Workfront
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
 workflow-type: tm+mt
-source-wordcount: '14807'
+source-wordcount: '14809'
 ht-degree: 90%
 ---
 # Workfront ガイド {#using}
@@ -2270,7 +2270,7 @@ ht-degree: 90%
     * [ワークスペーステンプレートのリスト](planning/architecture/workspace-templates.md)
   * Adobe Workfront プランニングのフィールド {#adobe-workfront-planning-fields}
     * [フィールド：記事インデックス](planning/fields/fields-information.md)
-    * [フィールドの概要](planning/fields/fields-overview.md)
+    * [Workfront計画フィールドの概要](planning/fields/fields-overview.md)
     * [フィールドの作成](planning/fields/create-fields.md)
     * [フィールド設定の編集](planning/fields/edit-fields.md)
     * [フィールドの削除](planning/fields/delete-fields.md)

@@ -62,9 +62,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
 workflow-type: tm+mt
-source-wordcount: '22039'
+source-wordcount: '22041'
 ht-degree: 97%
 ---
 # [!DNL Adobe Workfront] の用語集
@@ -985,7 +985,7 @@ ht-degree: 97%
    <p> テキストモードのレポート、表示、フィルター、グループ化を記述するとき、または計算フィールドを作成するときは、データベースに表示されるフィールドを使用することが重要です。</p>
    <p>詳しくは、<a href="../../../wf-api/general/api-explorer.md">API エクスプローラー</a>および<a href="../../../reports-and-dashboards/reports/text-mode/understand-text-mode.md">テキストモードの概要</a>を参照してください。</p>  
    <p>デフォルトでは、Workfront には、オブジェクトとその情報の両方を定義する一連のフィールドが用意されています。 カスタムフィールドを作成してオブジェクトを定義することもできますが、カスタムオブジェクトを作成することはできません。</p> 
-   <p>Workfront プランニングで、すべてのレコードタイプのカスタムフィールドを作成できます。 Workfront レコードタイプには、限られた数のフィールドが用意されています。 すべてのフィールドを最初から作成し、レコードタイプに関連付ける必要があります。 詳しくは、<a href="/help/quicksilver/planning/fields/fields-overview.md">フィールドの概要</a>を参照してください。 </p> <p>Workfront Planning には追加のライセンスが必要です。 </p>   
+   <p>Workfront プランニングで、すべてのレコードタイプのカスタムフィールドを作成できます。 Workfront レコードタイプには、限られた数のフィールドが用意されています。 すべてのフィールドを最初から作成し、レコードタイプに関連付ける必要があります。 詳しくは、<a href="/help/quicksilver/planning/fields/fields-overview.md">Workfront計画フィールドの概要</a>を参照してください。 </p> <p>Workfront プランニングには追加のライセンスが必要です。 </p>   
   </tr>
   <tr data-mc-conditions="SnippetConitions_MaturityModel.Ad hoc"> 
    <td>[!UICONTROL Filter]</td> 

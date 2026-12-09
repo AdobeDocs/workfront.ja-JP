@@ -29,10 +29,10 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: f23589e5184ea27347a18084984c6c31939e4090
+source-git-commit: 0b888ca2331d2564924477e02226e08d3ec6ceb0
 workflow-type: tm+mt
-source-wordcount: '1147'
-ht-degree: 1%
+source-wordcount: '1236'
+ht-degree: 3%
 ---
 # Adobe クラウドストレージの概要
 
@@ -111,7 +111,24 @@ Workfront オブジェクトには、ポートフォリオ、プログラム、�
 
 ### オブジェクトの移動、コピー、変換
 
-ほとんどの場合、Workfront オブジェクトをストレージモデルと同様に移動、コピー、変換できます。 例えば、タスクを1つのAdobe クラウドストレージプロジェクトから別のAdobe クラウドストレージプロジェクトに移動できます。
+Adobe クラウドストレージと従来のWorkfront ストレージの間で、オブジェクトの移動、コピー、変換を行うことができます。ただし、いくつかの制限があります。
+
+### オブジェクトの移動とコピー
+
+次の表は、ストレージモデルに基づいて、Workfront オブジェクトを移動またはコピーできる場所を示しています。
+
+| から | 終了 | タスク、サブタスク、イシュー、テンプレートタスク | プロジェクトとプログラム |
+|---|---|---|---|
+| レガシー Workfront ストレージ | レガシー Workfront ストレージ | はい | はい |
+| Adobe クラウドストレージ | Adobe クラウドストレージ | はい | はい |
+| レガシー Workfront ストレージ | Adobe クラウドストレージ | はい | いいえ |
+| Adobe クラウドストレージ | レガシー Workfront ストレージ | いいえ | いいえ |
+
+>[!NOTE]
+>
+>従来のWorkfront ストレージオブジェクトをAdobe クラウドストレージに移動またはコピーすると、そのドキュメント、ファイルフォルダー、プルーフ、承認ワークフローは、元のプロジェクトまたはテンプレートに残ります。 詳しくは、[Adobe クラウドストレージ &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[&#x200B; オブジェクトポータビリティ &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)を参照してください。
+
+### オブジェクトを変換
 
 具体的には、従来のWorkfront ストレージオブジェクトをAdobe クラウドストレージに変換できます。
 
@@ -121,7 +138,8 @@ Workfront オブジェクトには、ポートフォリオ、プログラム、�
 
 これらの変換中に、ドキュメントとドキュメントフォルダーが従来のWorkfront ストレージからAdobe クラウドストレージに移動することはありません。
 
-詳しくは、[Adobe クラウドストレージでのWorkfrontへの移行](/help/quicksilver/review-and-approve-work/workfront-storage.md)の[&#x200B; オブジェクトポータビリティ &#x200B;](/help/quicksilver/review-and-approve-work/workfront-storage.md#object-portability)を参照してください。
+詳しくは、[従来のオブジェクトをAdobe クラウドストレージに変換](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md)を参照してください。
+
 
 ## Adobe クラウドストレージを有効にする
 

@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 37be1f25fa54f3efd4113478496e95db3c8bce1c
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: '1417'
-ht-degree: 46%
+source-wordcount: '1589'
+ht-degree: 41%
 ---
 # タスクの移動
 
@@ -143,9 +143,20 @@ Old:
 
   * マイルストーン
 
-* 従来のWorkfrontとAdobe クラウドストレージの両方を使用している場合、異なるストレージタイプを使用するプロジェクト間でタスクを移動することはできません。
+* 従来のWorkfront ストレージとAdobe クラウドストレージの両方を使用している場合は、同じストレージモデルを使用するプロジェクト間でタスクを移動できます。 また、従来のWorkfront ストレージプロジェクトからAdobe クラウドストレージプロジェクトにタスクを移動することもできます。 タスクをAdobe クラウドストレージプロジェクトから従来のWorkfront ストレージプロジェクトに移動することはできません。
 
-  詳しくは、[&#x200B; プロジェクトおよび関連オブジェクトのドキュメント管理の概要](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md)を参照してください。
+  詳しくは、[Adobe クラウドストレージ &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[&#x200B; オブジェクトポータビリティ &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)を参照してください。
+
+* タスクを従来のWorkfront ストレージプロジェクトからAdobe クラウドストレージプロジェクトに移動する場合：
+
+  * サブタスクとイシューは、タスクとともに移動します。
+  * ドキュメント、ファイルフォルダー、プルーフ、承認のワークフローは、元のプロジェクトに残ります。
+  * 作業の承認と解決オブジェクトリンクが削除されます。
+  * コメントのドキュメントの添付ファイルは削除されます。
+
+  名前がWorkfront クラウドストレージの命名規則に従っていない場合、Adobeはタスクとそのサブタスクの名前を自動的に変更します。
+
+  詳しくは、[Adobe クラウドストレージ &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[&#x200B; オブジェクト命名ルール &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules)を参照してください。
 
 ## リスト内のタスクを移動
 
@@ -246,7 +257,8 @@ Old:
      </tr> 
      <tr> 
       <td role="rowheader">承認プロセス</td> 
-      <td>すべての承認プロセスがタスクから削除されます。</td> 
+      <td><p>すべての承認プロセスがタスクから削除されます。</p>
+      <p>タスクを従来のWorkfront ストレージプロジェクトからAdobe クラウドストレージプロジェクトに移動すると、このオプションは選択解除され、使用できなくなります。</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">進捗状況</td> 
@@ -266,6 +278,8 @@ Old:
       <p>注：タスクと一緒にドキュメントを移動しないことを選択した場合、ドキュメントは削除され、30日間ごみ箱に入れられます。 管理者はそれらのドキュメントを復元でき、移動先のタスクで復元されます。 </p>
 
    <p>タスクを移動した後に削除すると、復元されたドキュメントは、ドキュメントを復元した管理者のユーザーページのドキュメントエリアに配置されます。</p>
+
+   <p>タスクを従来のWorkfront ストレージプロジェクトからAdobe クラウドストレージプロジェクトに移動すると、このオプションは選択解除され、使用できなくなります。 ドキュメントは元のプロジェクトに残ります。</p>
 
    </td> 
      </tr> 

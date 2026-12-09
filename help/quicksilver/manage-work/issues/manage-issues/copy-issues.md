@@ -30,13 +30,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: 1061
-ht-degree: 85%
-
+source-wordcount: '1175'
+ht-degree: 77%
 ---
-
 # イシューのコピー
 
 <!--Audited: 08/2025-->
@@ -141,9 +139,17 @@ Old:
 * **イシューがリクエストキューに関連付けられている場合：**&#x200B;イシューを別のオブジェクトにコピーし、そのイシューをリクエストキューに関連付けると、コピーされたイシューは、最初のイシューが発生した元のキューには関連付けられなくなります。
 * **ドキュメントがイシューに添付されている場合：**&#x200B;イシューを別のオブジェクトにコピーし、そのイシューにドキュメントが添付されている場合、ドキュメントとそのバージョンも新しいイシューに移動します。 ドキュメントに関連付けられているプルーフや承認は移動しません。
 * **イシューがドキュメントまたはフォルダーにリンクされている場合：** Google ドライブなどのサードパーティのサービスにリンクされたドキュメントまたはフォルダーを含むイシューをコピーすると、ドキュメントへのリンクがコピーされたイシューに転送されます。
-* **異なるストレージタイプを持つプロジェクト間でイシューをコピーする場合**：従来のWorkfront ストレージプロジェクトからAdobe クラウドストレージプロジェクトにイシューをコピーすることはできません。 その逆も同じです。 Workfront インスタンスには、両方の種類のドキュメントストレージがない可能性があります。
+* **異なるストレージタイプを持つプロジェクト間でイシューをコピーする場合**：イシューを従来のWorkfront ストレージプロジェクトからAdobe クラウドストレージプロジェクトにコピーできます。 Adobe クラウドストレージプロジェクトから従来のWorkfront ストレージプロジェクトにイシューをコピーすることはできません。 Workfront インスタンスには、両方の種類のドキュメントストレージがない可能性があります。
 
-  詳しくは、[&#x200B; プロジェクトおよび関連オブジェクトのドキュメント管理の概要](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md)を参照してください。
+  詳しくは、[Adobe クラウドストレージ &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[&#x200B; オブジェクトポータビリティ &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)を参照してください。
+
+* **従来のWorkfront ストレージプロジェクトからAdobe クラウドストレージプロジェクトに問題をコピーする場合**:
+
+  * カスタムフィールドと割り当てがコピーされます。
+  * 「更新」オプションを選択すると、コメントがコピーされます。 コメントのドキュメントの添付ファイルはコピーされません。
+  * ドキュメント、ファイルフォルダー、プルーフ、作業の承認はコピーされません。
+
+  名前がAdobe クラウドストレージの命名規則に従っていない場合、Workfrontはコピーされたイシューの名前を自動的に変更します。 詳しくは、[Adobe クラウドストレージ &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[&#x200B; オブジェクト命名ルール &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules)を参照してください。
 
 ## リスト内のイシューのコピー
 
@@ -215,7 +221,8 @@ Old:
      </tr> 
      <tr> 
       <td role="rowheader">ドキュメント</td> 
-      <td><span style="line-height: 1.5;"> ドキュメントのバージョン、リンクされたドキュメント、フォルダーなど、「ドキュメント」タブのすべての項目を削除します。</span> <br>既定では、ドキュメントのプルーフと承認を別の問題にコピーすることはできません。</td> 
+      <td><span style="line-height: 1.5;"> ドキュメントのバージョン、リンクされたドキュメント、フォルダーなど、「ドキュメント」タブのすべての項目を削除します。</span> <br>既定では、ドキュメントのプルーフと承認を別の問題にコピーすることはできません。
+      <p>従来のWorkfront ストレージプロジェクトからAdobe クラウドストレージプロジェクトにイシューをコピーする場合、このオプションは選択解除され、使用できません。</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">権限</td> 

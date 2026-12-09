@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: '1781'
-ht-degree: 86%
+source-wordcount: '1937'
+ht-degree: 79%
 ---
 # タスクのコピーと複製
 
@@ -127,9 +127,19 @@ Old:
 
 * リスト内のタスクを編集する場合は、一度に 1 つのタスクをコピーすることも、一度に複数のタスクをコピーすることもできます。
 
-* 従来のWorkfrontとAdobe クラウドストレージの両方を使用している場合、異なるストレージタイプを使用するプロジェクト間でタスクをコピーすることはできません。
+* 従来のWorkfront ストレージとAdobe クラウドストレージの両方を使用している場合は、同じストレージモデルを使用するプロジェクト間でタスクをコピーできます。 また、従来のWorkfront ストレージプロジェクトからAdobe クラウドストレージプロジェクトにタスクをコピーすることもできます。 Adobe クラウドストレージプロジェクトから従来のWorkfront ストレージプロジェクトにタスクをコピーすることはできません。
 
-  詳しくは、[&#x200B; プロジェクトおよび関連オブジェクトのドキュメント管理の概要](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md)を参照してください。
+  詳しくは、[Adobe クラウドストレージ &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[&#x200B; オブジェクトポータビリティ &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)を参照してください。
+
+* 従来のWorkfront ストレージプロジェクトからAdobe クラウドストレージプロジェクトにタスクをコピーする場合：
+
+  * サブタスクはコピーに含まれます。
+  * ドキュメント、ファイルフォルダー、プルーフ、作業の承認はコピーされません。
+  * コメントおよびコメントのドキュメント添付ファイルはコピーされません。
+
+  名前がWorkfront クラウドストレージの命名規則に従っていない場合、Adobeは、コピーされたタスクとそのサブタスクの名前を自動的に変更します。
+
+  詳しくは、[Adobe クラウドストレージ &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[&#x200B; オブジェクト命名ルール &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules)を参照してください。
 
 ## リスト内のタスクをコピー {#copy-tasks-in-a-list}
 
@@ -223,7 +233,8 @@ Old:
      </tr> 
      <tr> 
       <td role="rowheader">承認プロセス</td> 
-      <td>すべての承認プロセスがタスクから削除されます。</td> 
+      <td><p>すべての承認プロセスがタスクから削除されます。</p>
+      <p>従来のWorkfront ストレージプロジェクトからAdobe クラウドストレージプロジェクトにタスクをコピーする場合、このオプションは選択解除され、使用できなくなります。</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">進捗状況</td> 
@@ -239,7 +250,8 @@ Old:
      </tr> 
      <tr> 
       <td role="rowheader">ドキュメント</td> 
-      <td> <p>タスクに添付されたドキュメントは、コピーされたタスクには転送されません。 これには、バージョン、プルーフ、およびリンクされたドキュメントが含まれます。</p> <p>これにはドキュメントの承認は含まれません。 タスクをコピーする際にドキュメントの承認をコピーすることはできません。</p> </td> 
+      <td> <p>タスクに添付されたドキュメントは、コピーされたタスクには転送されません。 これには、バージョン、プルーフ、およびリンクされたドキュメントが含まれます。</p> <p>これにはドキュメントの承認は含まれません。 タスクをコピーする際にドキュメントの承認をコピーすることはできません。</p>
+      <p>従来のWorkfront ストレージプロジェクトからAdobe クラウドストレージプロジェクトにタスクをコピーする場合、このオプションは選択解除され、使用できなくなります。</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">リマインダー通知</td> 

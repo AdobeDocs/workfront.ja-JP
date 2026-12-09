@@ -6,7 +6,16 @@ author: Alina
 feature: Product Announcements
 role: User, Admin
 recommendations: noDisplay, noCatalog
-source-git-commit: 8f8f4e7962bfde525470842caecd49f03b758b29
+feature_v2:
+  - id: a0dacc9f-0e23-495b-8e9f-a77c2e60b40c
+    internal-label: Work management
+subfeature_v2:
+  - id: c10f2e93-7a58-4212-aa24-684c265ebe76
+    internal-label: Requests
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+source-git-commit: ea962a3458b52b2bd7f18f5922930b4929dd9440
 workflow-type: tm+mt
 source-wordcount: '2241'
 ht-degree: 1%
@@ -158,7 +167,7 @@ ht-degree: 1%
 1. 「**接続を作成**」をクリックします。
 
    新しい接続が、ステータスが&#x200B;**保留中**&#x200B;の接続のリストに表示されます。
-1. 新しい接続を選択して、その詳細を確認します。
+1. Selectを新しい接続に設定し、詳細を確認します。
 
    >[!TIP]
    >
@@ -244,8 +253,8 @@ ht-degree: 1%
 1. リクエスト情報とフォームの回答を確認します。
 1. リクエスト名の右側にある&#x200B;**詳細** メニューをクリックし、**オブジェクトを作成**&#x200B;します。
 1. **オブジェクトを作成** ダイアログで、次のフィールドを更新します。
-   * **アクション**: メニューからアクションを選択します。 例：**単一のプロジェクトを作成**
-   * **プロジェクトテンプレート**：使用可能なテンプレートを選択します。
+   * **アクション**: メニューからアクションをSelectします。 例：**単一のプロジェクトを作成**
+   * **プロジェクトテンプレート**: Selectは使用可能なテンプレートです。
    * **プロジェクト所有者**: プロジェクト所有者を追加します。
    * **モジュール**: オブジェクトが表示される製品を選択します。 **ワークフロー**&#x200B;を選択すると、プロジェクトはプロバイダーのWorkfront インスタンスで作成されます。
    * **カスタムフォーム**：必要に応じてカスタムフォームを添付します。

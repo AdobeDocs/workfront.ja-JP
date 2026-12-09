@@ -1,5 +1,5 @@
 ---
-title: フィールドの概要
+title: Workfront計画フィールドの概要
 description: 組織のライフサイクルを反映する新しいフィールドを Adobe Workfront プランニングに追加できます。 フィールドは、レコードタイプの属性です。
 author: Alina
 feature: Workfront Planning
@@ -23,12 +23,12 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
 workflow-type: tm+mt
-source-wordcount: '481'
-ht-degree: 72%
+source-wordcount: '485'
+ht-degree: 71%
 ---
-# フィールドの概要
+# Workfront計画フィールドの概要
 
 <!--
 <span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   

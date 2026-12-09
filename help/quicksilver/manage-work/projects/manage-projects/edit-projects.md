@@ -35,9 +35,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4b5e1563a302c9b7f75e5df085d5c6c4c947db8e
+source-git-commit: 473ca817dc86415a268b95428abe20f34539c8c9
 workflow-type: tm+mt
-source-wordcount: '8244'
+source-wordcount: '8298'
 ht-degree: 86%
 ---
 # プロジェクトの編集
@@ -312,7 +312,7 @@ Old:
       <p><b>メモ</b></p>
       <ul>
       <li>プロジェクトにポートフォリオを追加または削除するには、ポートフォリオの管理権限が必要です。</li>
-      <li>従来のWorkfrontとAdobe クラウドストレージの両方を使用している場合、異なるストレージタイプを使用するプロジェクト間でタスクをコピーすることはできません。 </li>
+      <li>従来のWorkfront ストレージとAdobe クラウドストレージの両方を使用している場合は、同じストレージモデルを使用するプロジェクト間でタスクを移動またはコピーできます。 また、従来のWorkfront ストレージプロジェクトからAdobe クラウドストレージプロジェクトにタスクを移動またはコピーすることもできます。 Adobe クラウドストレージプロジェクトから従来のWorkfront ストレージプロジェクトにタスクを移動またはコピーすることはできません。 詳しくは、<a href="/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md">Adobe クラウドストレージ </a>の<a href="/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability"> オブジェクトポータビリティ </a>を参照してください。</li>
       <li>レガシーストレージプロジェクトをAdobe クラウドストレージポートフォリオまたはプログラムに移行したり、Adobe クラウドストレージプロジェクトをレガシーポートフォリオまたはプログラムに移行したりすることはできません。</li>
       </ul> <p>Workfront インスタンスには、両方の種類のドキュメントストレージがない可能性があります。</p>
       詳しくは、<a href="/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md"> プロジェクトおよび関連オブジェクトのドキュメント管理の概要</a>を参照してください。 
@@ -454,7 +454,7 @@ Old:
     <tbody> 
      <tr>
       <td><strong>システムの日付の実効為替レートを使用</strong></td>
-      <td><p>このオプションを選択すると、常にシステムレベルの日付有効な為替レートが使用され、プロジェクトで為替レートが上書きされるのを防ぐことができます。</p><p>為替レートについて詳しくは、<a href="../../../administration-and-setup/manage-workfront/exchange-rates/set-up-exchange-rates.md" class="MCXref xref">為替レートの設定</a>を参照してください。 </p></td> 
+      <td><p>Selectこのオプションを使用すると、常にシステムレベルの日付有効な為替レートを使用し、プロジェクトでの為替レートの上書きを防ぐことができます。</p><p>為替レートについて詳しくは、<a href="../../../administration-and-setup/manage-workfront/exchange-rates/set-up-exchange-rates.md" class="MCXref xref">為替レートの設定</a>を参照してください。 </p></td> 
      </tr>
      <tr><td><strong>為替レートの日付</strong></td>
      <td><p>システムから日付有効な為替レートを使用するオプションを選択する場合は、日付も選択する必要があります。 この日付は、予定コストと収益の為替レートを定義するために使用されます。</p><p>例えば、為替レート日付が2月12日の場合、Workfrontは、他の日付で予定作業が発生した場合でも、2月12日のシステムレベルの為替レートを予定原価および収益通貨コンバージョンに使用します。</p><p>実際のコストと収益の場合、時間が記録された日付の為替レートが使用されます。</p></td>
