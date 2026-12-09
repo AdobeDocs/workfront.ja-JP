@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 37be1f25fa54f3efd4113478496e95db3c8bce1c
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: '1417'
-ht-degree: 46%
+source-wordcount: '1589'
+ht-degree: 41%
 ---
 # タスクの移動
 
@@ -143,9 +143,20 @@ Old:
 
   * マイルストーン
 
-* 従来のWorkfrontとAdobe クラウドストレージの両方を使用している場合、異なるストレージタイプを使用するプロジェクト間でタスクを移動することはできません。
+* 従来のWorkfront ストレージとAdobe クラウドストレージの両方を使用している場合は、同じストレージモデルを使用するプロジェクト間でタスクを移動できます。 また、従来のWorkfront ストレージプロジェクトからAdobe クラウドストレージプロジェクトにタスクを移動することもできます。 タスクをAdobe クラウドストレージプロジェクトから従来のWorkfront ストレージプロジェクトに移動することはできません。
 
-  詳しくは、[&#x200B; プロジェクトおよび関連オブジェクトのドキュメント管理の概要](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md)を参照してください。
+  詳しくは、[Adobe クラウドストレージ ](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[ オブジェクトポータビリティ ](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)を参照してください。
+
+* タスクを従来のWorkfront ストレージプロジェクトからAdobe クラウドストレージプロジェクトに移動する場合：
+
+  * サブタスクとイシューは、タスクとともに移動します。
+  * ドキュメント、ファイルフォルダー、プルーフ、承認のワークフローは、元のプロジェクトに残ります。
+  * 作業の承認と解決オブジェクトリンクが削除されます。
+  * コメントのドキュメントの添付ファイルは削除されます。
+
+  名前がWorkfront クラウドストレージの命名規則に従っていない場合、Adobeはタスクとそのサブタスクの名前を自動的に変更します。
+
+  詳しくは、[Adobe クラウドストレージ ](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[ オブジェクト命名ルール ](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules)を参照してください。
 
 ## リスト内のタスクを移動
 
@@ -153,9 +164,9 @@ Old:
 
 1. **プロジェクト** ページで、移動するタスクまたはタスクを含むプロジェクトを選択します。
 1. 左パネルの「**タスク**」をクリックしてタスクリストを表示します。
-1. **プランモード** アイコン ![&#x200B; プランモードアイコン &#x200B;](assets/plan-mode.png)をクリックし、**自動保存** トグルが有効になっていることを確認してから、移動するタスクを選択します。
+1. **プランモード** アイコン ![ プランモードアイコン ](assets/plan-mode.png)をクリックし、**自動保存** トグルが有効になっていることを確認してから、移動するタスクを選択します。
 
-   ![自動保存オプション &#x200B;](assets/autosave-icon.png)
+   ![自動保存オプション ](assets/autosave-icon.png)
 
    >[!IMPORTANT]
    >
@@ -165,13 +176,13 @@ Old:
 
 1. （条件付き）移動する 1 つ以上のタスクを選択し、次のいずれかの操作を行います。
 
-   * タスクリストの上部にある&#x200B;**詳細** メニュー![詳細アイコン &#x200B;](assets/main-more-icon.png)をクリックし、**移動先**&#x200B;をクリックします。
+   * タスクリストの上部にある&#x200B;**詳細** メニュー![詳細アイコン ](assets/main-more-icon.png)をクリックし、**移動先**&#x200B;をクリックします。
    * 選択したタスクを右クリックし、**移動先**&#x200B;をクリックします。
-   * 1つのタスクを選択する際に、リスト内のタスク名の横にあるタスクリスト ![&#128279;](assets/more-icon-task-list.png)の&#x200B;**詳細** メニュー詳細アイコンをクリックし、**移動先**&#x200B;をクリックします。
+   * 1つのタスクを選択する際に、リスト内のタスク名の横にあるタスクリスト ](assets/more-icon-task-list.png)の&#x200B;**詳細** メニュー![詳細アイコンをクリックし、**移動先**&#x200B;をクリックします。
 
    「**タスクを移動**」ボックスが表示されます。
 
-1. この記事の「[&#x200B; タスクレベルでのタスクの移動](#move-a-task-at-the-task-level)」の節で説明しているように、タスクの移動を続行します。
+1. この記事の「[ タスクレベルでのタスクの移動](#move-a-task-at-the-task-level)」の節で説明しているように、タスクの移動を続行します。
 
    <!--
    is this still accurate?!
@@ -183,7 +194,7 @@ Old:
 
 1. Workfront システム内のタスクを検索して見つけます。
 1. タスクの名前をクリックして開きます。
-1. タスク名の横にある&#x200B;**詳細** ドロップダウンメニュー![詳細アイコン &#x200B;](assets/main-more-icon.png)をクリックし、**移動先**&#x200B;をクリックします。 **タスクの移動** サイドパネルが表示されます。
+1. タスク名の横にある&#x200B;**詳細** ドロップダウンメニュー![詳細アイコン ](assets/main-more-icon.png)をクリックし、**移動先**&#x200B;をクリックします。 **タスクの移動** サイドパネルが表示されます。
 
 1. （オプション）**タスク名**&#x200B;を更新します。 タスクは、新しい場所の新しい名前で移動します。
 
@@ -192,7 +203,7 @@ Old:
    >リスト内の複数のタスクを移動する場合、**タスク名** フィールドはグレー表示になり、編集できません。 **タスク名** フィールドにカーソルを合わせると、選択したすべてのタスクのリストが表示されます。
    >
    >
-   >![&#x200B; タスク名を表示](assets/move-task-multiple-tasks-box-with-list-of-task-names-nwe-350x142.png)
+   >![ タスク名を表示](assets/move-task-multiple-tasks-box-with-list-of-task-names-nwe-350x142.png)
 
 1. 「**Select Destination Project**」フィールドに、タスクの移動先となるプロジェクトの名前を入力します。 同じプロジェクト内でタスクを移動する場合は、現在のプロジェクトの名前を入力します。
 
@@ -205,7 +216,7 @@ Old:
 1. （条件付き）プロジェクトにアクセスできない場合は、**アクセスをリクエスト**&#x200B;をクリックします。
 1. （条件付き）宛先プロジェクトのいずれかのタスクにタスクを追加するアクセス権がある場合は、アクセス権を要求せずにタスクを宛先プロジェクトに引き続き移動します。
 
-   ![&#x200B; アクセスを要求せずにタスクを移動する](assets/move-task-request-access-from-project-nwe-350x120.png)
+   ![ アクセスを要求せずにタスクを移動する](assets/move-task-request-access-from-project-nwe-350x120.png)
 
    >[!TIP]
    >
@@ -246,7 +257,8 @@ Old:
      </tr> 
      <tr> 
       <td role="rowheader">承認プロセス</td> 
-      <td>すべての承認プロセスがタスクから削除されます。</td> 
+      <td><p>すべての承認プロセスがタスクから削除されます。</p>
+      <p>タスクを従来のWorkfront ストレージプロジェクトからAdobe クラウドストレージプロジェクトに移動すると、このオプションは選択解除され、使用できなくなります。</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">進捗状況</td> 
@@ -266,6 +278,8 @@ Old:
       <p>注：タスクと一緒にドキュメントを移動しないことを選択した場合、ドキュメントは削除され、30日間ごみ箱に入れられます。 管理者はそれらのドキュメントを復元でき、移動先のタスクで復元されます。 </p>
 
    <p>タスクを移動した後に削除すると、復元されたドキュメントは、ドキュメントを復元した管理者のユーザーページのドキュメントエリアに配置されます。</p>
+
+   <p>タスクを従来のWorkfront ストレージプロジェクトからAdobe クラウドストレージプロジェクトに移動すると、このオプションは選択解除され、使用できなくなります。 ドキュメントは元のプロジェクトに残ります。</p>
 
    </td> 
      </tr> 

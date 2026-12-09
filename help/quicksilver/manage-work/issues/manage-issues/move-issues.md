@@ -30,13 +30,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 37be1f25fa54f3efd4113478496e95db3c8bce1c
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: 929
-ht-degree: 82%
-
+source-wordcount: '1054'
+ht-degree: 71%
 ---
-
 # イシューを移動
 
 <!--Audited: 12/2024-->
@@ -87,7 +85,7 @@ ht-degree: 82%
  </tbody> 
 </table>
 
-* 詳しくは、[Workfront ドキュメント &#x200B;](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md)のアクセス要件を参照してください。
+* 詳しくは、[Workfront ドキュメント ](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md)のアクセス要件を参照してください。
 
 +++
 
@@ -134,9 +132,20 @@ Old:
 * **イシューがリクエストキューに関連付けられている場合：**&#x200B;イシューを別のオブジェクトに移動し、そのイシューをリクエストキューに関連付けると、移動したイシューは最初のイシューの元になったキューに関連付けられなくなります。
 * **イシューにドキュメントが添付されている場合：**&#x200B;イシューを別のオブジェクトに移動し、イシューにドキュメントが添付されている場合、そのドキュメント、バージョンおよびプルーフも新しいイシューに移動します。 ドキュメントに関連付けられている承認は移動されません。
 * **イシューがドキュメントまたはフォルダーにリンクされている場合：** Google Drive などのサードパーティのサービスにリンクされたドキュメントまたはフォルダーを含むイシューを移動すると、そのイシューと共にドキュメントへのリンクが移動します。
-* **異なるストレージタイプを持つプロジェクト間でイシューを移動する場合**：イシューを従来のWorkfront ストレージプロジェクトからAdobe クラウドストレージプロジェクトにコピーすることはできません。 その逆も同じです。 Workfront インスタンスには、両方の種類のドキュメントストレージがない可能性があります。
+* **異なるストレージタイプを持つプロジェクト間でイシューを移動する場合**：イシューを従来のWorkfront ストレージプロジェクトからAdobe クラウドストレージプロジェクトに移動できます。 問題をAdobe クラウドストレージプロジェクトから従来のWorkfront ストレージプロジェクトに移行することはできません。 Workfront インスタンスには、両方の種類のドキュメントストレージがない可能性があります。
 
-  詳しくは、[&#x200B; プロジェクトおよび関連オブジェクトのドキュメント管理の概要](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md)を参照してください。
+  詳しくは、[Adobe クラウドストレージ ](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[ オブジェクトポータビリティ ](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)を参照してください。
+
+* **問題を従来のWorkfront ストレージプロジェクトからAdobe クラウドストレージプロジェクトに移行する場合**:
+
+  * コメント、カスタムフィールド、割り当てが問題とともに移動します。
+  * ドキュメント、ファイルフォルダー、プルーフ、承認のワークフローは、元のプロジェクトに残ります。
+  * 作業の承認と解決オブジェクトリンクが削除されます。
+  * コメントのドキュメントの添付ファイルは削除されます。
+
+  名前がAdobe クラウドストレージの命名規則に従っていない場合、Workfrontは問題の名前を自動的に変更します。
+
+  詳しくは、[Adobe クラウドストレージ ](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[ オブジェクト命名ルール ](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules)を参照してください。
 
 ## リスト内のイシューを移動
 
@@ -151,7 +160,7 @@ Old:
 1. プロジェクトに移動した場合は、左側のパネルで「**イシュー**」をクリックします。
 1. 移動する 1 つまたは複数のイシューを選択し、イシューリストの上部にある&#x200B;**「その他」メニュー**&#x200B;をクリックし、「**指定の場所に移動**」をクリックします。
 
-   ![&#x200B; コピーしてリンクに移動](assets/copy-and-move-to-links-for-issue-in-a-list-nwe-350x119.png)
+   ![ コピーしてリンクに移動](assets/copy-and-move-to-links-for-issue-in-a-list-nwe-350x119.png)
 
 1. 「[手順2から1つの問題を移動](#move-a-single-issue)」の節で説明しているように、問題の移動を続行します。
 
@@ -215,8 +224,9 @@ Old:
    イシューでドキュメントを移動しないように選択した場合、ドキュメントは削除され、30 日間ごみ箱に入れられます。 管理者はそれらのドキュメントを復元でき、移動したイシューで復元されます。
 
    イシューを移動した後に削除すると、復元されたドキュメントは、ドキュメントを復元した管理者のユーザーページのドキュメントエリアに配置されます。
-   <br> </p> </td>
-   </tr> 
+   <br> </p>
+   <p>従来のWorkfront ストレージプロジェクトからAdobe クラウドストレージプロジェクトに問題を移動する場合、このオプションは選択解除され、使用できなくなります。 ドキュメントは元のプロジェクトに残ります。</p> </td> 
+     </tr> 
      <tr> 
       <td role="rowheader">権限</td> 
       <td>イシューの共有先エンティティを削除します。 </td> 
