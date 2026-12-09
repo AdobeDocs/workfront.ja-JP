@@ -64,7 +64,7 @@ WorkfrontのAI アシスタントを使用して、24時間、3日、7日間と�
 
 1. ページの上部にある「**自動検出**」ボタンをクリックします。
 
-   ![ キャッチアップボタン ](assets/catch-me-up-button.png)
+   ![&#x200B; キャッチアップボタン &#x200B;](assets/catch-me-up-button.png)
 
 1. Selectの必要な期間：
    * **過去24時間の概要**
