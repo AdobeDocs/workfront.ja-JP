@@ -134,7 +134,7 @@ Old:
 
 * 同じストレージモデルを使用するテンプレート間で、テンプレートタスクをコピーまたは移動できます。 また、従来のWorkfront ストレージテンプレートからAdobe クラウドストレージテンプレートにテンプレートタスクをコピーまたは移動することもできます。 Adobe クラウドストレージテンプレートから従来のWorkfront ストレージテンプレートにテンプレートタスクをコピーまたは移動することはできません。 Workfront インスタンスには、両方の種類のドキュメントストレージがない可能性があります。
 
-  詳しくは、[Adobe クラウドストレージ ](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[ オブジェクトポータビリティ ](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)を参照してください。
+  詳しくは、[Adobe クラウドストレージ &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[&#x200B; オブジェクトポータビリティ &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)を参照してください。
 
 * 従来のWorkfront ストレージテンプレートからAdobe クラウドストレージテンプレートにテンプレートタスクをコピーする場合：
 
@@ -149,7 +149,7 @@ Old:
   * 作業の承認と解決オブジェクトリンクが削除されます。
   * コメントのドキュメントの添付ファイルは削除されます。
 
-* 従来のWorkfront ストレージテンプレートからAdobe クラウドストレージテンプレートにテンプレートタスクをコピーまたは移動する場合、Workfrontは、名前がAdobe クラウドストレージの命名規則に従っていない場合に、テンプレートタスクとそのサブタスクの名前を自動的に変更します。 詳しくは、[Adobe クラウドストレージ ](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[ オブジェクト命名ルール ](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules)を参照してください。
+* 従来のWorkfront ストレージテンプレートからAdobe クラウドストレージテンプレートにテンプレートタスクをコピーまたは移動する場合、Workfrontは、名前がAdobe クラウドストレージの命名規則に従っていない場合に、テンプレートタスクとそのサブタスクの名前を自動的に変更します。 詳しくは、[Adobe クラウドストレージ &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[&#x200B; オブジェクト命名ルール &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules)を参照してください。
 
 ## テンプレートタスクのコピー
 
@@ -160,9 +160,9 @@ Old:
 1. 次のいずれかの操作を行います。
    * テンプレートタスクの名前をクリックして開きます。
    * リストから 1 つまたは複数のテンプレートタスクを選択します。
-1. （条件付き）テンプレートタスクリストの上部またはテンプレートタスク名の右側にある&#x200B;**詳細** メニュー![詳細アイコン ](assets/more-icon.png)をクリックし、コピーオプションにアクセスしている場所に応じて、**コピー先**&#x200B;または&#x200B;**コピー**をクリックします。
+1. （条件付き）テンプレートタスクリストの上部またはテンプレートタスク名の右側にある&#x200B;**詳細** メニュー![詳細アイコン &#x200B;](assets/more-icon.png)をクリックし、コピーオプションにアクセスしている場所に応じて、**コピー先**&#x200B;または&#x200B;**コピー**&#x200B;をクリックします。
 「テンプレートのコピー」タスクボックスが開きます。
-   ![ テンプレート タスク ボックスをコピー](assets/copy-template-task-box-unshimmed.png)
+   ![&#x200B; テンプレート タスク ボックスをコピー](assets/copy-template-task-box-unshimmed.png)
 1. （オプション）「**テンプレートタスク名**」フィールドでテンプレートタスクの名前を変更します。
 
    >[!TIP]
@@ -181,7 +181,7 @@ Old:
    >
    >テンプレートタスクは、同じストレージモデルを持つテンプレートにコピーすることも、従来のWorkfront ストレージテンプレートからAdobe クラウドストレージテンプレートにコピーすることもできます。 Adobe クラウドストレージテンプレートから従来のWorkfront ストレージテンプレートにテンプレートタスクをコピーすることはできません。 Workfront インスタンスには、両方の種類のドキュメントストレージがない可能性があります。
    >
-   >詳しくは、[Adobe クラウドストレージ ](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[ オブジェクトポータビリティ ](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)を参照してください。
+   >詳しくは、[Adobe クラウドストレージ &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[&#x200B; オブジェクトポータビリティ &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)を参照してください。
 
 
 1. （条件付き）選択したテンプレートへのアクセス権がない場合は、「**アクセスをリクエスト**」をクリックして、宛先テンプレートへのアクセスを要求します。
@@ -292,9 +292,9 @@ Old:
 1. 次のいずれかの操作を行います。
    * テンプレートタスクの名前をクリックして開きます。
    * リストから 1 つまたは複数のテンプレートタスクを選択します。
-1. （条件付き）テンプレートタスクリストの上部またはテンプレートタスク名の右側にある&#x200B;**詳細** メニュー![詳細アイコン ](assets/more-icon.png)をクリックし、**移動先**&#x200B;または&#x200B;**移動先**をクリックします。
+1. （条件付き）テンプレートタスクリストの上部またはテンプレートタスク名の右側にある&#x200B;**詳細** メニュー![詳細アイコン &#x200B;](assets/more-icon.png)をクリックし、**移動先**&#x200B;または&#x200B;**移動先**&#x200B;をクリックします。
 「テンプレートを移動」タスクボックスが開きます。
-   ![ テンプレート タスク ボックスを移動](assets/move-template-task-box-unshimmed.png)
+   ![&#x200B; テンプレート タスク ボックスを移動](assets/move-template-task-box-unshimmed.png)
 
 1. （オプション）「**テンプレートタスク名**」フィールドでテンプレートタスクの名前を変更します。
 
@@ -310,7 +310,7 @@ Old:
    >
    >* テンプレートタスクは、同じストレージモデルを持つテンプレートに移動することも、従来のWorkfront ストレージテンプレートからAdobe ストレージテンプレートに移動することもできます。 Adobe クラウドストレージテンプレートから従来のWorkfront ストレージテンプレートにテンプレートタスクを移動することはできません。 Workfront インスタンスには、両方の種類のドキュメントストレージがない可能性があります。
    >
-   >詳しくは、[Adobe クラウドストレージ ](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[ オブジェクトポータビリティ ](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)を参照してください。
+   >詳しくは、[Adobe クラウドストレージ &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[&#x200B; オブジェクトポータビリティ &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)を参照してください。
 
 1. （条件付き）宛先テンプレートへのアクセス権がない場合は、「**アクセスをリクエスト**」をクリックして、テンプレートへのアクセスをリクエストします。
 1. （条件付き）テンプレートタスクを宛先テンプレートのテンプレートタスクの 1 つに追加するアクセス権がある場合は、アクセスをリクエストせずに、テンプレートタスクを選択した宛先テンプレートに引き続き移動します。

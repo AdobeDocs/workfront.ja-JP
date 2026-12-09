@@ -77,7 +77,7 @@ WorkfrontとFrame.ioの連携について詳しくは、[統一されたレビ�
 
 新しいドキュメント領域は、Adobe クラウドストレージ用に再設計された統合ドキュメント領域です。
 
-更新されたインターフェイスにより、ナビゲーションが簡素化され、わかりやすくなり、チームは単一の統合環境でレビューと承認を容易に管理できるようになります。 詳しくは、[ ドキュメント エリアの概要](/help/quicksilver/documents/managing-documents/documents-area.md)を参照してください。
+更新されたインターフェイスにより、ナビゲーションが簡素化され、わかりやすくなり、チームは単一の統合環境でレビューと承認を容易に管理できるようになります。 詳しくは、[&#x200B; ドキュメント エリアの概要](/help/quicksilver/documents/managing-documents/documents-area.md)を参照してください。
 
 #### 新しいドキュメント権限モデル
 
@@ -93,7 +93,7 @@ WorkfrontとFrame.ioの連携について詳しくは、[統一されたレビ�
 
 プロジェクトレベルでは、システム生成フォルダーにリンクされたオブジェクトが表示されます。 フォルダーには、属するタスクまたはイシューと自動的に同じ名前が付けられます。 リンクされたフォルダーは、フォルダーを表示するタスクまたはイシューをシステムが把握する仕組みです。
 
-詳しくは、[ ドキュメント権限の仕組み](/help/quicksilver/review-and-approve-work/esm-access-permissions.md#how-document-permissions-work)を参照してください。
+詳しくは、[&#x200B; ドキュメント権限の仕組み](/help/quicksilver/review-and-approve-work/esm-access-permissions.md#how-document-permissions-work)を参照してください。
 
 #### Adobe Cloud Drive
 
@@ -126,7 +126,7 @@ Adobe クラウドストレージと従来のWorkfront ストレージの間で�
 
 >[!NOTE]
 >
->従来のWorkfront ストレージオブジェクトをAdobe クラウドストレージに移動またはコピーすると、そのドキュメント、ファイルフォルダー、プルーフ、承認ワークフローは、元のプロジェクトまたはテンプレートに残ります。 詳しくは、[Adobe クラウドストレージ ](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[ オブジェクトポータビリティ ](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)を参照してください。
+>従来のWorkfront ストレージオブジェクトをAdobe クラウドストレージに移動またはコピーすると、そのドキュメント、ファイルフォルダー、プルーフ、承認ワークフローは、元のプロジェクトまたはテンプレートに残ります。 詳しくは、[Adobe クラウドストレージ &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[&#x200B; オブジェクトポータビリティ &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)を参照してください。
 
 ### オブジェクトを変換
 
@@ -163,7 +163,7 @@ Adobe クラウドストレージは[!DNL Workfront] サンドボックス環境
 >
 >サンドボックスでAdobe クラウドストレージをテストするには、新しいAdobe クラウドストレージプロジェクトを作成し、その環境に直接ドキュメントをアップロードします。
 
-カスタムリフレッシュサンドボックスがある場合は、サンドボックス内のAdobe クラウドストレージ機能にアクセスするために、Adobe クラウドストレージをサポートするWorkfrontのバージョンにアップグレードした後でリフレッシュする必要があります。 詳しくは、[ カスタムリフレッシュサンドボックス環境 [!DNL Adobe Workfront] を参照してください。](/help/quicksilver/administration-and-setup/set-up-workfront/workfront-testing-environments/wf-custom-refresh-sandbox-environment.md)
+カスタムリフレッシュサンドボックスがある場合は、サンドボックス内のAdobe クラウドストレージ機能にアクセスするために、Adobe クラウドストレージをサポートするWorkfrontのバージョンにアップグレードした後でリフレッシュする必要があります。 詳しくは、[&#x200B; カスタムリフレッシュサンドボックス環境 [!DNL Adobe Workfront] を参照してください。](/help/quicksilver/administration-and-setup/set-up-workfront/workfront-testing-environments/wf-custom-refresh-sandbox-environment.md)
 
 ## 考慮事項
 

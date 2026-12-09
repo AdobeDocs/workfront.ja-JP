@@ -114,4 +114,4 @@ ht-degree: 90%
 
 * 組織で従来のWorkfront ストレージとAdobe クラウドストレージの両方を使用している場合は、従来のWorkfront ストレージプロジェクトからAdobe クラウドストレージプロジェクトにタスクを移動またはコピーできます。 Adobe クラウドストレージプロジェクトから従来のWorkfront ストレージプロジェクトにタスクを移動またはコピーすることはできません。
 
-  詳しくは、[Adobe クラウドストレージ ](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[ オブジェクトポータビリティ ](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)を参照してください。
+  詳しくは、[Adobe クラウドストレージ &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[&#x200B; オブジェクトポータビリティ &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)を参照してください。

@@ -141,7 +141,7 @@ Old:
 * **イシューがドキュメントまたはフォルダーにリンクされている場合：** Google ドライブなどのサードパーティのサービスにリンクされたドキュメントまたはフォルダーを含むイシューをコピーすると、ドキュメントへのリンクがコピーされたイシューに転送されます。
 * **異なるストレージタイプを持つプロジェクト間でイシューをコピーする場合**：イシューを従来のWorkfront ストレージプロジェクトからAdobe クラウドストレージプロジェクトにコピーできます。 Adobe クラウドストレージプロジェクトから従来のWorkfront ストレージプロジェクトにイシューをコピーすることはできません。 Workfront インスタンスには、両方の種類のドキュメントストレージがない可能性があります。
 
-  詳しくは、[Adobe クラウドストレージ ](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[ オブジェクトポータビリティ ](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)を参照してください。
+  詳しくは、[Adobe クラウドストレージ &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[&#x200B; オブジェクトポータビリティ &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)を参照してください。
 
 * **従来のWorkfront ストレージプロジェクトからAdobe クラウドストレージプロジェクトに問題をコピーする場合**:
 
@@ -149,7 +149,7 @@ Old:
   * 「更新」オプションを選択すると、コメントがコピーされます。 コメントのドキュメントの添付ファイルはコピーされません。
   * ドキュメント、ファイルフォルダー、プルーフ、作業の承認はコピーされません。
 
-  名前がAdobe クラウドストレージの命名規則に従っていない場合、Workfrontはコピーされたイシューの名前を自動的に変更します。 詳しくは、[Adobe クラウドストレージ ](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[ オブジェクト命名ルール ](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules)を参照してください。
+  名前がAdobe クラウドストレージの命名規則に従っていない場合、Workfrontはコピーされたイシューの名前を自動的に変更します。 詳しくは、[Adobe クラウドストレージ &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)の[&#x200B; オブジェクト命名ルール &#x200B;](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules)を参照してください。
 
 ## リスト内のイシューのコピー
 
@@ -164,7 +164,7 @@ Old:
 1. プロジェクトに移動した場合は、左側のパネルで「**イシュー**」をクリックします。
 1. コピーする 1 つまたは複数のイシューを選択し、イシューリストの上部にある&#x200B;**その他のメニュー**&#x200B;をクリックし、「**指定の場所にコピー**」をクリックします。
 
-   リスト ](assets/copy-issue-in-list-nwe-350x169.png)の問題を![ コピー
+   リスト ![&#128279;](assets/copy-issue-in-list-nwe-350x169.png)の問題を コピー
 
 1. [1 つのイシューをコピー](#copy-a-single-issue)の節の説明に従って、手順 2 からイシューのコピーを続行します。
 
