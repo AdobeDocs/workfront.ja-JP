@@ -30,9 +30,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '954'
+source-wordcount: '955'
 ht-degree: 4%
 ---
 # Workfront AI レビュアーを始める
@@ -53,7 +53,7 @@ WorkfrontでAI レビューアーを設定するには、システム管理者�
 * 組織にはGenStudio Foundationが必要です。
   * WORKFRONTのAI Reviewerは、GenStudio Foundationでアセットのレビューと承認ワークフローに使用できる機能を提供します。 作業を完了するためにGenStudio Foundationに直接アクセスする必要はありません。 AI ReviewerによるGenStudio Foundation機能へのアクセスは、Workfront契約の条件に該当します。
 * Adobeには、署名済みのAdobe Gen AI契約書がファイルに登録されている必要があります。
-契約書への署名について詳しくは、[Adobe Gen AI契約書への署名](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)を参照してください。
+契約書への署名について詳しくは、[Adobe Gen AI契約書への署名](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)を参照してください。
 * AI Reviewerはサンドボックス環境では使用できません。
 
 
@@ -96,7 +96,7 @@ Workfront AI Reviewerは、コンテンツをレビューする際にブラン�
 
 AI レビュー担当者は、承認テンプレートや個々のレビューおよび承認リクエストに割り当てることができます。
 
-詳しくは、[AI コラボレーターの設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md)を参照してください。
+詳しくは、[AI コラボレーターの設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)を参照してください。
 
 ## AI レビュアーによる評価 {#what-ai-reviewer-evaluates}
 
@@ -144,15 +144,15 @@ AI レビュアーが評価する内容に沿ったブランドガイドライ�
 
 作成した承認テンプレートは、プロジェクト、タスク、イシューの「ドキュメント」エリアのアセットに適用できます。
 
-詳しくは、[&#x200B; ドキュメントの承認ワークフローテンプレートの作成](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-approval-template.md)を参照してください。
+詳しくは、[ ドキュメントの承認ワークフローテンプレートの作成](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-approval-template.md)を参照してください。
 
-AI レビューアーを表示する![&#x200B; テンプレートリスト &#x200B;](assets/ai-review-templates.png)
+AI レビューアーを表示する![ テンプレートリスト ](assets/ai-review-templates.png)
 
 ### 個人のレビューと承認のリクエスト
 
 ユーザーが個別のレビューと承認のリクエストを作成する場合、AI レビュアーを他の参加者と追加したり、AI レビュアーのみで1つのリクエストを作成してブランドコンプライアンスをチェックしたりできます。
 
-詳しくは、[&#x200B; ドキュメント承認ワークフローの作成](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-a-document-approval.md)を参照してください。
+詳しくは、[ ドキュメント承認ワークフローの作成](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-a-document-approval.md)を参照してください。
 
 
 ![AI レビュアーが個別の承認リクエストに追加されました](assets/new-stage.png)

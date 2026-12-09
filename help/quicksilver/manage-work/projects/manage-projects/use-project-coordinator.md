@@ -4,7 +4,7 @@ content-type: reference
 description: すぐに利用できるAI コラボレーターであるプロジェクトコーディネーターを活用して、プロジェクトのステータスを監視し、期限切れのタスクをフォローアップする方法を説明します。
 author: Becky
 feature: Work Management, Projects
-source-git-commit: ee344fe88ba7e4fb78a6d80ccbfe5cfa1ecbec47
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '513'
 ht-degree: 8%
@@ -16,9 +16,9 @@ ht-degree: 8%
 
 プロジェクトコーディネーターを使用する場合、Workfront以外で担当者を設定する必要はありません。
 
-プロジェクトコーディネーターの設定の手順については、「AI コラボレーターの設定」の「[&#x200B; プロジェクトコーディネーターの設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-project-coordinator)」を参照してください。
+プロジェクトコーディネーターの設定の手順については、「AI コラボレーターの設定」の「[ プロジェクトコーディネーターの設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-project-coordinator)」を参照してください。
 
-AI共同作業者の一般的な詳細については、[AI共同作業者の設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md)を参照してください。
+AI共同作業者の一般的な詳細については、[AI共同作業者の設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)を参照してください。
 
 ## アクセス要件
 
@@ -30,7 +30,7 @@ AI共同作業者の一般的な詳細については、[AI共同作業者の設
  <tbody> 
   <tr> 
    <td>[!DNL Adobe Workfront] パッケージ</td> 
-   <td><p>Select、Prime、またはUltimate</p></td> 
+   <td><p>Select、Prime、Ultimate</p></td> 
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] ライセンス</td> 
@@ -76,7 +76,7 @@ AI共同作業者の一般的な詳細については、[AI共同作業者の設
 
 1. プロジェクトコーディネーターを割り当てるプロジェクトに移動します。
 1. プロジェクトヘッダーで、「**プロジェクトコーディネーター**」フィールドをクリックします。
-1. 割り当てるプロジェクトコーディネーターを選択します。
+1. 割り当てるプロジェクトコーディネーターをSelectします。
 
    ウィンドウには、選択したプロジェクトコーディネーターの説明と、プロジェクトコーディネーターが実行するアクションが表示されます。
 1. 「**適用**」をクリックします。
@@ -100,4 +100,4 @@ AI共同作業者の一般的な詳細については、[AI共同作業者の設
 
 ## プロジェクトコーディネーターの設定
 
-プロジェクトコーディネーターの設定の手順については、「AI コラボレーターの設定」の「[&#x200B; プロジェクトコーディネーターの設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-project-coordinator)」を参照してください。
+プロジェクトコーディネーターの設定の手順については、「AI コラボレーターの設定」の「[ プロジェクトコーディネーターの設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-project-coordinator)」を参照してください。

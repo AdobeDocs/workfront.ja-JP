@@ -4,13 +4,11 @@ description: Claude Codeの一連のスキルを使用して、セットアッ�
 author: Becky
 feature: Digital Content and Documents
 hide: true
-source-git-commit: 366cc4ffea48295b00389b5ee36f2df42b2c8a07
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '566'
 ht-degree: 4%
-
 ---
-
 
 # Claude Code スキルを使用したApp Builder アプリケーションの構築
 
@@ -30,7 +28,7 @@ UI拡張性スキルを使用すると、AI コーディングハーネスを使
 
 * **Claude Skills**&#x200B;をサポートする[!DNL Claude Code]などのAI コーディング ハーネス。
 
-  Claude Skillsについて詳しくは、[&#x200B; スキルとは何ですか？](https://support.claude.com/en/articles/12512176-what-are-skills)を参照してください 詳しくは、Claudeのドキュメントを参照してください。
+  Claude Skillsについて詳しくは、[ スキルとは何ですか？](https://support.claude.com/en/articles/12512176-what-are-skills)を参照してください 詳しくは、Claudeのドキュメントを参照してください。
 
 * **スキルへのアクセス**。
 
@@ -47,7 +45,7 @@ UI拡張性スキルを使用すると、AI コーディングハーネスを使
     /plugin install app-builder@adobe-skills
     ```
 
-* 開発者の役割&#x200B;**を持つ**&#x200B;[!DNL Adobe App Builder] アクセス。 Adobeの組織にはApp Builder ライセンスが必要です。そのライセンスには開発者として追加する必要があります。 これは、[!DNL Claude]がAdobe Developer Consoleを開いてプロジェクトを作成できるようにするものです。
+* 開発者の役割&#x200B;**を持つ**[!DNL Adobe App Builder] アクセス。 Adobeの組織にはApp Builder ライセンスが必要です。そのライセンスには開発者として追加する必要があります。 これは、[!DNL Claude]がAdobe Developer Consoleを開いてプロジェクトを作成できるようにするものです。
 
   この前提条件が満たされているかどうかを確認するには：
 
@@ -62,4 +60,4 @@ UI拡張性スキルを使用すると、AI コーディングハーネスを使
 
   Workfront MCP サーバーが既に接続されているかどうかを確認するには、[!DNL Claude]に問い合わせます。*「Workfront MCP リソースを表示できますか？」*
 
-  詳しくは、「[WorkfrontをClaudeに接続](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md#connect-workfront-to-claude)する」を参照してください。Adobe Workfront MCP サーバーの構成に関する記事を参照してください。
+  詳しくは、「[WorkfrontをClaudeに接続](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md#connect-workfront-to-claude)する」を参照してください。Adobe Workfront MCP サーバーの構成に関する記事を参照してください。

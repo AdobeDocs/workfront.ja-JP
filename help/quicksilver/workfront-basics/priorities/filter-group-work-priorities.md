@@ -24,7 +24,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '663'
 ht-degree: 14%
@@ -152,7 +152,7 @@ ht-degree: 14%
 
 >[!NOTE]
 >
->この機能は、AI アシスタントを使用して統合Adobe エクスペリエンスを利用しているお客様のみが利用できます。 AI アシスタントについて詳しくは、[AI アシスタントの概要](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)を参照してください。
+>この機能は、AI アシスタントを使用して統合Adobe エクスペリエンスを利用しているお客様のみが利用できます。 AI アシスタントについて詳しくは、[AI アシスタントの概要](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)を参照してください。
 
 {{step1-to-priorities}}
 
@@ -171,7 +171,7 @@ ht-degree: 14%
 {{step1-to-priorities}}
 
 1. ワークリストの左上にある「**グループ化**」をクリックします。
-1. グループ化を選択して、ワークリストを整理します。
+1. Select a グループ化によるワークリストの整理。
 
 ![グループ](assets/groupings-060226.png)
 
@@ -192,7 +192,7 @@ ht-degree: 14%
 
 1. **ステータス**&#x200B;または&#x200B;**自分のフォーカス**&#x200B;で作業をグループ化します。
 2. 作業項目にカーソルを合わせて&#x200B;**ドラッグ** アイコンをクリックし、目的のカテゴリに移動します。
-   ![&#x200B; ドラッグ アイコン &#x200B;](assets/drag-and-drop.png)
+   ![ ドラッグ アイコン ](assets/drag-and-drop.png)
 
 ## 作品の並べ替え
 
@@ -200,7 +200,7 @@ ht-degree: 14%
 
 グループ内で作業を並べ替えるには、**グループ化**&#x200B;を開き、昇順または降順で並べ替えるかどうかを選択します。
 
-![&#x200B; グループで並べ替え](assets/sort-in-groups.png)
+![ グループで並べ替え](assets/sort-in-groups.png)
 
 ### 列を並べ替え
 
@@ -212,4 +212,4 @@ ht-degree: 14%
 
 すべてのグループセクションを展開または折りたたむには、**グループ**&#x200B;を開き、グループ化が折りたたまれている場合は「**すべて展開**」、グループ化が展開されている場合は「**すべて折りたたむ**」をクリックします。
 
-![&#x200B; グループを展開または折りたたむ](assets/expand-collapse-groups.png)
+![ グループを展開または折りたたむ](assets/expand-collapse-groups.png)

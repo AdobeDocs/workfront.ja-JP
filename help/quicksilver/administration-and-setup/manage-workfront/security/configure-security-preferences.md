@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 79d16240fafd23700fc6dcfb297aad66747ad7cc
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1642'
 ht-degree: 30%
@@ -186,7 +186,7 @@ Workfront の実装中にシステム環境設定を指定し、後で再度ア�
      </tr>
      <tr> 
       <td role="rowheader">AI を有効化 </td> 
-      <td>AI環境設定エリアの設定をオンにすると、AI アシスタントを含むAIを有効にできます。 <p><b> メモ </b>: AIを有効にするには、組織が特定の要件を満たしている必要があります。 要件を含むAIの詳細については、<a href="/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md">AI アシスタントの概要</a>を参照してください。</p></td> 
+      <td>AI環境設定エリアの設定をオンにすると、AI アシスタントを含むAIを有効にできます。 <p><b> メモ </b>: AIを有効にするには、組織が特定の要件を満たしている必要があります。 要件を含むAIの詳細については、<a href="/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md">AI アシスタントの概要</a>を参照してください。</p></td> 
      </tr>
     <tr> 
       <td role="rowheader">AI フォームの入力 </td> 
@@ -205,11 +205,11 @@ Workfront の実装中にシステム環境設定を指定し、後で再度ア�
      </tr>
      <tr> 
       <td role="rowheader">読み取り専用 MCP ツール</td> 
-      <td>Workfront MCP サーバーは、Workfront データに対して、プロジェクト、タスク、その他の項目の検索や一覧表示などの読み取りアクションを実行できます。 このオプションは、デフォルトで有効になっています。<p>Workfront MCP サーバーについて詳しくは、<a href="/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md">Adobe Workfront MCP サーバーの設定</a>を参照してください。</p></td> 
+      <td>Workfront MCP サーバーは、Workfront データに対して、プロジェクト、タスク、その他の項目の検索や一覧表示などの読み取りアクションを実行できます。 このオプションは、デフォルトで有効になっています。<p>Workfront MCP サーバーについて詳しくは、<a href="/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md">Adobe Workfront MCP サーバーの設定</a>を参照してください。</p></td> 
      </tr>
      <tr> 
       <td role="rowheader">MCP ツールを書き込む</td> 
-      <td>Workfront MCP サーバーがWorkfront データに対して作成、更新、および削除アクションを実行できるようにします。 このオプションはデフォルトでは無効になっています。<p>Workfront MCP サーバーについて詳しくは、<a href="/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md">Adobe Workfront MCP サーバーの設定</a>を参照してください。</p></td> 
+      <td>Workfront MCP サーバーがWorkfront データに対して作成、更新、および削除アクションを実行できるようにします。 このオプションはデフォルトでは無効になっています。<p>Workfront MCP サーバーについて詳しくは、<a href="/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md">Adobe Workfront MCP サーバーの設定</a>を参照してください。</p></td> 
      </tr>
      <tr> 
       <td role="rowheader">認証済みのリダイレクト URL</td> 
@@ -229,7 +229,7 @@ Workfront の実装中にシステム環境設定を指定し、後で再度ア�
 
 許可されたリダイレクト URLを使用すると、OAuth コールバック URLが組織に固有のカスタム AI エージェント型プラットフォーム（接続またはテナント IDを含むURLなど）を接続できます。
 
-許可されたリダイレクト URLが必要になる可能性があるタイミングについて詳しくは、[Adobe Workfront MCP サーバーの設定](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md)の「[OAuthとの接続](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md#connect-with-oauth)」を参照してください。
+許可されたリダイレクト URLが必要になる可能性があるタイミングについて詳しくは、[Adobe Workfront MCP サーバーの設定](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md)の「[OAuthとの接続](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md#connect-with-oauth)」を参照してください。
 
 +++ MCP用に許可されたリダイレクト URLを管理するための手順ごとの手順を表示するには、を展開します。
 

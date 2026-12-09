@@ -19,7 +19,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8a97de33f637a5367cfdfbe5eb1cbd5512021856
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '268'
 ht-degree: 7%
@@ -40,7 +40,7 @@ ht-degree: 7%
 
 * プロジェクトのヘルス
 
-  詳しくは、[&#x200B; プロジェクトの正常性の概要](/help/quicksilver/workfront-basics/ai-assistant/project-health-overview.md)を参照してください。
+  詳しくは、[ プロジェクトの正常性の概要](/help/quicksilver/ai-in-workfront/ai-assistant/project-health-overview.md)を参照してください。
 
 * Workfront Content Reviewer
 
