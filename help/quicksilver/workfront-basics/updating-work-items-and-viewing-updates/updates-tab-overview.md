@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 27060a08f07aea5fb0d5ac18b8f903ad407510e6
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1464'
 ht-degree: 55%
@@ -168,7 +168,7 @@ Depending on what objects you access the commenting experience for, you might fi
   >
   >「**コメントを要約**」タブを使用するには、AI アシスタント契約書に署名するか、設定エリアで同僚とMCPの環境設定を有効にする必要があります。 企業には、AI アシスタントやCX Enterprise Coworker for Workfrontがあります。
   >
-  >詳しくは、[WorkfrontのAI アシスタント &#x200B;](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)および[WorkfrontのCX Enterprise Coworkerの概要](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-in-workfront.md)を参照してください。
+  >詳しくは、[WorkfrontのAI アシスタント &#x200B;](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)および[WorkfrontのCX Enterprise Coworkerの概要](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-in-workfront.md)を参照してください。
 
 
 ### 異なるオブジェクトの更新領域の類似点と相違点

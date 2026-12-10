@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '2102'
 ht-degree: 4%
@@ -31,7 +31,7 @@ ht-degree: 4%
 
 >[!IMPORTANT]
 >
->* 2026年9月から、AI アシスタントは、業務を遂行するための会話型インターフェイスであるCX Enterprise Coworkerに移行中です。 AI アシスタントは、2027年4月15日以降ご利用いただけなくなります。 共同作業者について詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)を参照してください。
+>* 2026年9月から、AI アシスタントは、業務を遂行するための会話型インターフェイスであるCX Enterprise Coworkerに移行中です。 AI アシスタントは、2027年4月15日以降ご利用いただけなくなります。 共同作業者について詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)を参照してください。
 >* プロジェクトの正常性機能は現在、ベータ版ステージに参加しているユーザーのみが利用できます。
 
 Adobe Workfrontのプロジェクトヘルス機能は、AI アシスタントの機能を活用して、プロジェクトのパフォーマンス、注意が必要な分野、時間と費用がかかる可能性のある問題を回避する方法などを即座に評価します。
@@ -42,7 +42,7 @@ AI アシスタントは、次のオブジェクトに対してプロジェク�
 * 単一のプログラム
 * 複数のプロジェクト
 
-AI アシスタントについて詳しくは、[AI アシスタントの概要](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)を参照してください。
+AI アシスタントについて詳しくは、[AI アシスタントの概要](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)を参照してください。
 
 +++ 展開すると、この記事の機能のアクセス要件が表示されます。
 
@@ -101,7 +101,7 @@ AI アシスタントについて詳しくは、[AI アシスタントの概要]
 
   ![AI環境設定セクション &#x200B;](assets/ai-preferences.png)
 
-詳しくは、[AI アシスタントの概要](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)および[&#x200B; システム環境設定](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md)を参照してください。
+詳しくは、[AI アシスタントの概要](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)および[&#x200B; システム環境設定](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md)を参照してください。
 
 ## プロジェクトの健全性の計算方法
 

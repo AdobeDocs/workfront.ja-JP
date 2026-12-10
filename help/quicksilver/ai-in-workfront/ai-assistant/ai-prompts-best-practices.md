@@ -15,7 +15,7 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '785'
 ht-degree: 5%
@@ -24,13 +24,13 @@ ht-degree: 5%
 
 >[!IMPORTANT]
 >
->2026年9月から、AI アシスタントは、業務を遂行するための会話型インターフェイスであるCX Enterprise Coworkerに移行中です。 AI アシスタントは、2027年4月15日以降ご利用いただけなくなります。 共同作業者について詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)を参照してください。
+>2026年9月から、AI アシスタントは、業務を遂行するための会話型インターフェイスであるCX Enterprise Coworkerに移行中です。 AI アシスタントは、2027年4月15日以降ご利用いただけなくなります。 共同作業者について詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)を参照してください。
 
 WorkfrontのAI アシスタントは、アカウントデータや特定のオブジェクトタイプに関する有益な情報を提供することで、より効果的に業務を遂行するのに役立つ強力なツールです。
 
 この記事では、明確なプロンプトの作成方法、情報を求められるオブジェクトタイプ、必要に応じて情報を検証するための追加リソースへのアクセス方法など、AI アシスタントの現在のベストプラクティスについて解説します。
 
-AI アシスタントについて詳しくは、[AI アシスタントの概要](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)を参照してください。
+AI アシスタントについて詳しくは、[AI アシスタントの概要](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)を参照してください。
 
 >[!NOTE]
 >

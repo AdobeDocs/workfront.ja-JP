@@ -17,7 +17,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '2674'
 ht-degree: 2%
@@ -44,7 +44,7 @@ AI協力者とは、AI エージェントをプロジェクト、タスク、イ
 
   詳しくは、[作業担当者の使用](/help/quicksilver/manage-work/tasks/assign-tasks/use-task-collaborators.md)を参照してください。
 
-  Adobe CX Enterprise Coworkerについて詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)を参照してください。
+  Adobe CX Enterprise Coworkerについて詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)を参照してください。
 
 AI共同作業者が使用するライセンスには請求されません。 組織に200 Workfront ライセンスがあり、AI Collaboratorを作成している場合、201 ライセンスが使用されますが、請求されるのは200のみです。
 
@@ -69,7 +69,7 @@ becky check me: Added the next section to describe the new Add Collaborator page
 * **Adobe ネイティブ共同作業者**: Selectは、Adobeが提供する共同作業者の1人です：**担当者のレビュー**、**プロジェクトコーディネーター**、**受注コーディネーター**、または&#x200B;**CX Coworker**。 各カードには、共同作業者が行う作業の種類（レビュー、プロジェクト、タスク/イシューなど）が表示されます。
 * **使用する準備ができました**: Metadata Manager、Production Specialist、Version Comparer、Context Summarizerなどの事前定義済みの共同作業者を切り替えスイッチでオンにします。
 
-事前構築済みの共同作業者について詳しくは、[事前構築済みのAI共同作業者の設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md)を参照してください。
+事前構築済みの共同作業者について詳しくは、[事前構築済みのAI共同作業者の設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)を参照してください。
 
 </div>
 
@@ -84,7 +84,7 @@ becky check me: Added the next section to describe the new Add Collaborator page
  <tbody> 
   <tr> 
    <td>[!DNL Adobe Workfront] パッケージ</td> 
-   <td><p>Select、Prime、Ultimate</p></td> 
+   <td><p>Select、Prime、またはUltimate</p></td> 
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] ライセンス</td> 
@@ -110,7 +110,7 @@ becky check me: Added the next section to describe the new Add Collaborator page
 
 * 署名済みのAdobe Gen AI契約書がファイルに登録されている必要があります。
 
-  詳しくは、[Adobe Gen AI契約書への署名](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)を参照してください。
+  詳しくは、[Adobe Gen AI契約書への署名](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)を参照してください。
 * AI レビュアーに使用するには、Workfrontでブランドを設定しておく必要があります。
 
   手順については、[AI レビュアーのブランドの作成と管理](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/create-a-brand.md)を参照してください。
@@ -185,7 +185,7 @@ AI レビュー担当者は、Workfrontブランド、つまりAdobe Brand Intel
    >グループ管理者の場合、このフィールドには管理者であるグループのみが表示されます。 グループ管理者は、少なくとも1つのグループを選択する必要があります。
 
 1. **エージェントのオリジンを選択**&#x200B;領域で、Adobe Nativeを使用するか、Copilotなどの共通プラットフォームで作成されたエージェントを接続するか、カスタムエージェントを使用するかを選択します。
-1. （条件付き）Adobe Nativeを選択する場合は、使用する共同作業者（CX Enterprise Coworker共同作業者または受注コーディネーターなどの事前構築済みのAI共同作業者）を選択します。 説明を含む事前構築済みの共同作業者について詳しくは、[事前構築済みのAI共同作業者の設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md)を参照してください。
+1. （条件付き）Adobe Nativeを選択する場合は、使用する共同作業者（CX Enterprise Coworker共同作業者または受注コーディネーターなどの事前構築済みのAI共同作業者）を選択します。 説明を含む事前構築済みの共同作業者について詳しくは、[事前構築済みのAI共同作業者の設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)を参照してください。
 
    >[!NOTE]
    >
@@ -235,7 +235,7 @@ AI レビュー担当者は、Workfrontブランド、つまりAdobe Brand Intel
    >
    >グループ管理者の場合、このフィールドには管理者であるグループのみが表示されます。 グループ管理者は、少なくとも1つのグループを選択する必要があります。
 
-1. （条件付き）Adobe Native共同作業者を選択した場合、外部プラットフォームの資格情報を指定する必要はありません。 Adobe ネイティブ共同作業者について詳しくは、[事前構築済みのAI共同作業者の設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md)を参照してください。
+1. （条件付き）Adobe Native共同作業者を選択した場合、外部プラットフォームの資格情報を指定する必要はありません。 Adobe ネイティブ共同作業者について詳しくは、[事前構築済みのAI共同作業者の設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)を参照してください。
 
    >[!NOTE]
    >

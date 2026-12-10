@@ -19,7 +19,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '913'
 ht-degree: 3%
@@ -124,6 +124,6 @@ Workfrontのプロジェクト、タスク、問題に関する質問に対す�
 
 以前は、この情報はAI アシスタントの回答では利用できませんでした。
 
-AI アシスタントを使用してWorkfrontのアイテムについて詳しくは、[AI アシスタントを使用してプロジェクト、タスク、イシューを操作する](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md)を参照してください。
+AI アシスタントを使用してWorkfrontのアイテムについて詳しくは、[AI アシスタントを使用してプロジェクト、タスク、イシューを操作する](/help/quicksilver/ai-in-workfront/ai-assistant/work-with-pti-through-ai-assisant.md)を参照してください。
 
 

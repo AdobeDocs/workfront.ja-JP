@@ -20,7 +20,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '329'
 ht-degree: 18%
@@ -41,9 +41,9 @@ ht-degree: 18%
 
 以前は、ユーザーはAI アシスタントを開き、プロジェクトの概要やアップデートストリームを作成するためのプロンプトを入力しました。
 
-Workfront管理者は、組織のAI アシスタントを有効または無効にできます。 AI アシスタントは、Select プラン、Prime プラン、Ultimate プランのインスタンスで利用できます。
+Workfront管理者は、組織のAI アシスタントを有効または無効にできます。 AI アシスタントは、Select、Prime、およびUltimate プランのインスタンスで利用できます。
 
-詳細については、[AI アシスタントを使用した要約](/help/quicksilver/workfront-basics/ai-assistant/summarize-this.md)を参照してください。
+詳細については、[AI アシスタントを使用した要約](/help/quicksilver/ai-in-workfront/ai-assistant/summarize-this.md)を参照してください。
 
 ## Adobe AIアシスタントは、Workfrontで利用できます
 
@@ -57,6 +57,6 @@ Adobe Workfrontには、作業を容易に達成できるように、AdobeのAI 
 * Experience Leagueのドキュメントからの情報を提供し、Workfrontに手順や参考資料を取り込むと同時に、より詳細なドキュメントにリンクします。
 * 計算されたカスタムフォームフィールドの式の作成と調整、テキストプロンプトからの式の生成、既存の数式内のエラーの検索などをおこないます。
 
-Workfront管理者は、組織のAI アシスタントを有効または無効にできます。 AI アシスタントは、Select プラン、Prime プラン、Ultimate プランのインスタンスで利用できます。
+Workfront管理者は、組織のAI アシスタントを有効または無効にできます。 AI アシスタントは、Select、Prime、およびUltimate プランのインスタンスで利用できます。
 
-WorkfrontのAI アシスタントについて詳しくは、[AI アシスタント：記事インデックス &#x200B;](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant.md)を参照してください。
+WorkfrontのAI アシスタントについて詳しくは、[AI アシスタント：記事インデックス &#x200B;](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant.md)を参照してください。

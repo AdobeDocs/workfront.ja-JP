@@ -27,7 +27,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ccfa144db57972aa6a43f169964ea3c792d782bc
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '665'
 ht-degree: 8%
@@ -50,7 +50,7 @@ ht-degree: 8%
 
 現在、コンテンツレビューは利用可能な唯一のAI共同作業者です。 AI Collaboratorの機能は、今後さらに追加される予定です。
 
-詳しくは、[AI コラボレーターの設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md)を参照してください。
+詳しくは、[AI コラボレーターの設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)を参照してください。
 
 ## 更新されたタイムゾーン名
 

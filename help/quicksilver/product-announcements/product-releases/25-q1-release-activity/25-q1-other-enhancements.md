@@ -23,7 +23,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '416'
 ht-degree: 32%
@@ -64,6 +64,6 @@ Experience Manager AssetsおよびAssets EssentialsとAdobe Workfrontの統合�
 Workfrontで作業項目を簡単に管理できるように、AI アシスタントを更新して、プロジェクト、タスク、イシューを操作できるようにしました。 現在、AI アシスタントは、「今週までに完了するタスクを探す」など、指定した基準に基づいて、プロジェクト、タスク、イシューを見つけることができます。
 以前は、AI アシスタントはプロジェクト、タスク、イシューと直接連携することができませんでした。
 
-Workfront管理者は、組織のAI アシスタントを有効または無効にできます。 AI アシスタントは、Select プラン、Prime プラン、Ultimate プランのインスタンスで利用できます。
+Workfront管理者は、組織のAI アシスタントを有効または無効にできます。 AI アシスタントは、Select、Prime、およびUltimate プランのインスタンスで利用できます。
 
-詳しくは、[AI アシスタントを使用した、プロジェクト、タスクおよびイシューの作業](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md)を参照してください。
+詳しくは、[AI アシスタントを使用した、プロジェクト、タスクおよびイシューの作業](/help/quicksilver/ai-in-workfront/ai-assistant/work-with-pti-through-ai-assisant.md)を参照してください。

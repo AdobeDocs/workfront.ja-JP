@@ -19,7 +19,7 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 215b8f1bf28e8df2b95c4f0519ffebcbcaa8df16
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1097'
 ht-degree: 7%
@@ -43,13 +43,13 @@ Adobe Workfrontは、AI アシスタントのあらゆる機能を保持しな�
 
 組織の既存の製品レベルのアクセス制御内で動作するため、ユーザーはWorkfrontで既に許可されているアクションのみを実行でき、デフォルトでは読み取り専用アクセスが使用され、Workfront管理者は書き込みアクセスを制御できます。
 
-Coworkerは、WorkfrontのMCP サーバー機能を使用して、ユーザーに代わってアクションを実行します。 詳しくは、「[CX Enterprise CoworkerのWorkfront スキル &#x200B;](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md)」を参照してください。
+Coworkerは、WorkfrontのMCP サーバー機能を使用して、ユーザーに代わってアクションを実行します。 詳しくは、「[CX Enterprise CoworkerのWorkfront スキル &#x200B;](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md)」を参照してください。
 
 >[!IMPORTANT]
 >
 >Coworkerは現在、ヘルスケア、金融、その他の機密データを扱う業界の組織には利用できません。 AI アシスタントは、これらの組織で利用できます。
 >
->詳しくは、[AI アシスタントの概要](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)を参照してください。
+>詳しくは、[AI アシスタントの概要](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)を参照してください。
 
 
 ## アクセス要件
@@ -110,7 +110,7 @@ Workfrontのアクセス要件について詳しくは、[Workfront ドキュメ
 
 * 会社のユーザーが利用できるようにするには、組織で共同作業者を有効にする必要があります。
 
-  詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)を参照してください。
+  詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)を参照してください。
 
 * WorkfrontでWorkfront インスタンスのエージェントを有効にすると、メインのWorkfront管理者がエージェントを有効にでき、組織に対してエージェントを有効にすることができます。 詳しくは、[&#x200B; システム環境設定の設定](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md)を参照してください。
 
@@ -131,7 +131,7 @@ Workfrontのアクセス要件について詳しくは、[Workfront ドキュメ
 
 ## 現在、Workfront Planningの共同作業者で使用できる機能
 
-現在、CoworkerはWorkfrontのプランニング エリアで利用でき、プランニング オブジェクトの情報にアクセスして操作するための一連のスキルを使用します。 詳しくは、「[CX Enterprise CoworkerのWorkfront スキル &#x200B;](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md)」を参照してください。
+現在、CoworkerはWorkfrontのプランニング エリアで利用でき、プランニング オブジェクトの情報にアクセスして操作するための一連のスキルを使用します。 詳しくは、「[CX Enterprise CoworkerのWorkfront スキル &#x200B;](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md)」を参照してください。
 
 Coworkerを使用して、次のアクションを実行できます。
 

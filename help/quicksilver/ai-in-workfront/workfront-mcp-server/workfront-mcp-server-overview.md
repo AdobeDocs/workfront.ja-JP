@@ -11,7 +11,7 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '311'
 ht-degree: 0%
@@ -42,10 +42,10 @@ Workfront MCP サーバーは、[!DNL Claude]や[!DNL ChatGPT]など、MCPと互
 * Workfront管理者は、Workfront インスタンスでMCP サーバーアクセスを有効にする必要があります。
 * お客様（または管理者）は、AI エージェントプラットフォームをWorkfrontに接続する必要があります。
 
-詳しくは、[Adobe Workfront MCP サーバーの設定](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md)を参照してください。
+詳しくは、[Adobe Workfront MCP サーバーの設定](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md)を参照してください。
 
 ## Workfront MCP サーバーの使用を開始する
 
 Workfrontを設定したら、AI エージェントに自然言語でアセットの検索、作成、更新、管理を依頼できます。
 
-リクエストの例、念頭に置くべきこと、データとセキュリティに関する詳細については、[Adobe Workfront MCP サーバーの使用](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md)を参照してください。
+リクエストの例、念頭に置くべきこと、データとセキュリティに関する詳細については、[Adobe Workfront MCP サーバーの使用](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md)を参照してください。

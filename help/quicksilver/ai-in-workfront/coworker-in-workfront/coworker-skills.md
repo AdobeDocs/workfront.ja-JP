@@ -10,7 +10,7 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '462'
 ht-degree: 4%
@@ -25,7 +25,7 @@ ht-degree: 4%
 
 これらのスキルでカバーされている能力は、Coworkerで会話型インターフェイスを通じて利用でき、これらのスキルを直接呼び出す必要はありません。 ただし、スキルを直接呼び出す場合は、共同作業者パネルでスラッシュ `/`を入力し、スキルの名前を入力します。
 
-プロンプトの例については、[Adobe Workfront MCP サーバーの使用](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md)の記事のプロンプトを参照してください。
+プロンプトの例については、[Adobe Workfront MCP サーバーの使用](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md)の記事のプロンプトを参照してください。
 
 ## Workfront計画に必要なスキル
 
@@ -71,7 +71,7 @@ ht-degree: 4%
 
 共同作業者は、Workfront計画アイデア立案スペースで作業するための様々なスキルを持っています。 例えば、次のようなアクションを実行できます。
 
-<!--list duplicated in: help/quicksilver/workfront-basics/coworker-in-workfront/coworker-prompts-and-best-practices.md-->
+<!--list duplicated in: help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-prompts-and-best-practices.md-->
 
 * キャンペーンのアイデア創出：添付のソースドキュメントやその他のソースを使用して、キャンペーンやその他のトピックのアイデアをカンバス上でブレインストーミングし、生成できます。 これがアイデア出しの主な出発点となります。
 * キャンペーンに関する会話 – アイデア創出スペースアプリ内で、キャンペーンのアイデアを対話的に操作できます。

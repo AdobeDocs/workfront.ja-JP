@@ -21,7 +21,7 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 27%
@@ -43,7 +43,7 @@ ht-degree: 27%
 
 AI アシスタントは、1つのプロジェクト、1つのプログラム、複数のプロジェクトのプロジェクト正常性評価を生成できます。
 
-詳しくは、[&#x200B; プロジェクトの正常性の概要](/help/quicksilver/workfront-basics/ai-assistant/project-health-overview.md)を参照してください。
+詳しくは、[&#x200B; プロジェクトの正常性の概要](/help/quicksilver/ai-in-workfront/ai-assistant/project-health-overview.md)を参照してください。
 
 この機能は現在ベータ版です。
 

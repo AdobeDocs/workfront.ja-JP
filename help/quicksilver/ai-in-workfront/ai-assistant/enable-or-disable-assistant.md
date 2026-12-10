@@ -22,16 +22,16 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '356'
+source-wordcount: '357'
 ht-degree: 12%
 ---
 # AI アシスタントの有効化と無効化
 
 >[!IMPORTANT]
 >
->2026年9月から、AI アシスタントは、業務を遂行するための会話型インターフェイスであるCX Enterprise Coworkerに移行中です。 AI アシスタントは、2027年4月15日以降ご利用いただけなくなります。 共同作業者について詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)を参照してください。
+>2026年9月から、AI アシスタントは、業務を遂行するための会話型インターフェイスであるCX Enterprise Coworkerに移行中です。 AI アシスタントは、2027年4月15日以降ご利用いただけなくなります。 共同作業者について詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)を参照してください。
 
 Workfront管理者は、組織内のどのユーザーがAI アシスタントを有効にするかを制御できます。 これはアクセスレベルで管理されます。
 
@@ -78,7 +78,7 @@ Workfront管理者は、組織内のどのユーザーがAI アシスタント�
 >[!IMPORTANT]
 >
 >AI アシスタントを使用するには、Adobeで署名済みの生成AI契約書をファイルに含める必要があります。
->生成AI契約書について詳しくは、[Adobe生成AI契約書に署名](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)を参照してください。
+>生成AI契約書について詳しくは、[Adobe生成AI契約書に署名](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)を参照してください。
 
 ## アクセスレベルのAI アシスタントを有効または無効にする
 

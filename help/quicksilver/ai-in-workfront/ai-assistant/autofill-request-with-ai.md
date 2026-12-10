@@ -15,7 +15,7 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '183'
 ht-degree: 6%
@@ -24,7 +24,7 @@ ht-degree: 6%
 
 >[!IMPORTANT]
 >
->2026年9月から、AI アシスタントは、業務を遂行するための会話型インターフェイスであるCX Enterprise Coworkerに移行中です。 AI アシスタントは、2027年4月15日以降ご利用いただけなくなります。 共同作業者について詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)を参照してください。
+>2026年9月から、AI アシスタントは、業務を遂行するための会話型インターフェイスであるCX Enterprise Coworkerに移行中です。 AI アシスタントは、2027年4月15日以降ご利用いただけなくなります。 共同作業者について詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)を参照してください。
 
 AIはリクエストフィールドの自動入力を支援します。 以前のリクエストに基づいてフィールド値を提案したり、メールやアップロードされたドキュメントなどのテキストからフィールド値を解析したりできます。
 
@@ -39,6 +39,6 @@ AIはリクエストフィールドの自動入力を支援します。 以前�
 * [以前のリクエストのデータを使用して、リクエストを自動補完します](/help/quicksilver/manage-work/requests/create-requests/autofill-suggestions-from-previous.md)
 * [プロンプトやドキュメントを使用して、リクエストに入力するためにAI フォーム入力を使用する](/help/quicksilver/manage-work/requests/create-requests/autofill-from-prompt-document.md)
 
-  プロンプトやドキュメントからの自動入力を使用するには、WorkfrontのAI アシスタントを使用するための要件を満たしている必要があります。 詳しくは、[AI アシスタントの前提条件](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant)を参照してください。
+  プロンプトやドキュメントからの自動入力を使用するには、WorkfrontのAI アシスタントを使用するための要件を満たしている必要があります。 詳しくは、[AI アシスタントの前提条件](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant)を参照してください。
 
 

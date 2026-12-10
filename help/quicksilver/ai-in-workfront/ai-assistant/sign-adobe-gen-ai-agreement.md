@@ -17,7 +17,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '360'
 ht-degree: 69%
@@ -71,7 +71,7 @@ Adobe 生成 AI 契約が署名されていない場合、ユーザーが AI ア
 
 ## Adobe Gen AI契約のリクエスト
 
-1. Workfront 管理者は、AI アシスタントアイコン ![AI アシスタントアイコン](/help/quicksilver/workfront-basics/ai-assistant/assets/ai-assistant-icon.png) をクリックします。
+1. Workfront 管理者は、AI アシスタントアイコン ![AI アシスタントアイコン](/help/quicksilver/ai-in-workfront/ai-assistant/assets/ai-assistant-icon.png) をクリックします。
 1. AI アシスタントパネルで入力を開始します。
 1. Adobe 生成 AI 契約メッセージが表示されたら、「**契約をレビュー**」をクリックします。
 1. Adobe 生成 AI 契約に署名する組織の担当者の名前とメールアドレスを入力します。

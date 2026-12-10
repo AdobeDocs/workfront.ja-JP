@@ -10,7 +10,7 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '2332'
 ht-degree: 2%
@@ -37,7 +37,7 @@ Agent Orchestratorについて詳しくは、[Adobe Experience Platform Agent Or
  <tbody> 
   <tr> 
    <td role="rowheader">Adobe Workfront パッケージ</td> 
-   <td> <p>Select、Prime、Ultimate </p> </td> 
+   <td> <p>Select、Prime、またはUltimate </p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">Adobe Workfront プラン</td> 
@@ -62,10 +62,10 @@ Agent Orchestratorについて詳しくは、[Adobe Experience Platform Agent Or
 
 * Workfrontの管理者が、組織のAI アシスタントを有効にしている必要があります。
 
-  詳しくは、「AI アシスタントの概要」の「[AI アシスタントの前提条件](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant)」を参照してください。
+  詳しくは、「AI アシスタントの概要」の「[AI アシスタントの前提条件](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant)」を参照してください。
 * Workfront管理者が、アクセスレベルに対してAI アシスタントを有効にしている必要があります。
 
-  詳しくは、[AI アシスタントの有効化または無効化](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md)を参照してください。
+  詳しくは、[AI アシスタントの有効化または無効化](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md)を参照してください。
 
 ## 考慮事項
 
@@ -97,7 +97,7 @@ Coworkerを使用する際には、次の制約を考慮してください。
 >
 >これらの一般的な機能は、署名済みのAdobe AI契約書をファイルに登録しているすべてのユーザーが使用できます。
 
-これらの一般的なスキルのベストプラクティスとプロンプトについては、[AI アシスタント プロンプトとベストプラクティス &#x200B;](/help/quicksilver/workfront-basics/ai-assistant/ai-prompts-best-practices.md)を参照してください。
+これらの一般的なスキルのベストプラクティスとプロンプトについては、[AI アシスタント プロンプトとベストプラクティス &#x200B;](/help/quicksilver/ai-in-workfront/ai-assistant/ai-prompts-best-practices.md)を参照してください。
 
 <!--Follow up with Oznur-->
 
@@ -105,7 +105,7 @@ Coworkerを使用する際には、次の制約を考慮してください。
 
 チームメンバーは、Workfrontのドキュメントから取得した手順や参照情報を提供できます。
 
-Workfront ドキュメントから情報を取得する方法について詳しくは、[AI アシスタントのヘルプを参照してください](/help/quicksilver/workfront-basics/ai-assistant/use-ai-to-retrieve-instructions.md)。
+Workfront ドキュメントから情報を取得する方法について詳しくは、[AI アシスタントのヘルプを参照してください](/help/quicksilver/ai-in-workfront/ai-assistant/use-ai-to-retrieve-instructions.md)。
 
 例：タスク期間タイプを変更するにはどうすればよいですか？
 
@@ -113,7 +113,7 @@ Workfront ドキュメントから情報を取得する方法について詳し�
 
 共同作業者は、Workfrontにアップロードされたプロジェクト、タスク、またはイシュー<!--, or documents-->を要約できます。
 
-プロジェクト、タスク、問題の概要について詳しくは、[AI アシスタントを使用した要約](/help/quicksilver/workfront-basics/ai-assistant/summarize-this.md)を参照してください。
+プロジェクト、タスク、問題の概要について詳しくは、[AI アシスタントを使用した要約](/help/quicksilver/ai-in-workfront/ai-assistant/summarize-this.md)を参照してください。
 
 例：「Fall Campaign 2026」というプロジェクトを要約します。
 
@@ -125,7 +125,7 @@ Coworker can find work items like projects, tasks, and issues
 
 Example: Find all tasks assigned to me that are due this week.
 
-For more information on using AI Assistant to locate project, tasks, and issues, see [se AI Assistant to work with projects, tasks, and issues](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md).
+For more information on using AI Assistant to locate project, tasks, and issues, see [se AI Assistant to work with projects, tasks, and issues](/help/quicksilver/ai-in-workfront/ai-assistant/work-with-pti-through-ai-assisant.md).
 
 -->
 
@@ -385,7 +385,7 @@ Adobe Workfrontで、ドキュメントとアセットの承認を包括的に�
 
 ### Workfrontプランニングのアイデア創出スペースの同僚（ベータ版）
 
-<!--duplicated in help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md-->
+<!--duplicated in help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md-->
 
 * キャンペーンのアイデア創出：添付のソースドキュメントやその他のソースを使用して、キャンペーンやその他のトピックのアイデアをカンバス上でブレインストーミングし、生成できます。 これがアイデア出しの主な出発点となります。
 * キャンペーンに関する会話 – アイデア創出スペースアプリ内で、キャンペーンのアイデアを対話的に操作できます。

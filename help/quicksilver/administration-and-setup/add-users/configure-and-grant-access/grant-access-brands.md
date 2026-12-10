@@ -17,9 +17,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '718'
+source-wordcount: '719'
 ht-degree: 9%
 ---
 # ブランド権限へのアクセス権の付与
@@ -64,7 +64,7 @@ ht-degree: 9%
 * 組織にはGenStudio Foundationが必要です。
   * WORKFRONTのAI Reviewerは、GenStudio Foundationでアセットのレビューと承認ワークフローに使用できる機能を提供します。 作業を完了するためにGenStudio Foundationに直接アクセスする必要はありません。 AI ReviewerによるGenStudio Foundation機能へのアクセスは、Workfront契約の条件に該当します。
 * Adobeには、署名済みのAdobe Gen AI契約書がファイルに登録されている必要があります。
-契約書への署名について詳しくは、[Adobe Gen AI契約書への署名](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)を参照してください。
+契約書への署名について詳しくは、[Adobe Gen AI契約書への署名](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)を参照してください。
 
 ## &#x200B;1. Admin Consoleでのブランド権限の設定
 
@@ -154,4 +154,4 @@ Workfrontのアクセスレベルでブランドにアクセス権を付与す�
    ![&#x200B; ブランド設定へのアクセスを許可](assets/access-for-brands.png)
 1. **保存**&#x200B;をクリックします。
 
-ブランドを設定したら、AI レビュアーを作成して、レビューと承認のワークフローでアセットをブランドガイドラインに照らし合わせてレビューできます。 詳しくは、[AI コラボレーターの設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md)を参照してください。
+ブランドを設定したら、AI レビュアーを作成して、レビューと承認のワークフローでアセットをブランドガイドラインに照らし合わせてレビューできます。 詳しくは、[AI コラボレーターの設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)を参照してください。

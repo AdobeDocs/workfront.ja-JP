@@ -11,7 +11,7 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 20cb536b40af2dc7d3c5ddd1e3c08d6fbccb8466
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '2484'
 ht-degree: 1%
@@ -46,7 +46,7 @@ https://mcp.workfront.adobe.com/mcp/v1/workfront
 >https://mcp.workfront.adobe.com/mcp/v1/workfront?toolsets=core,comment-stream
 >```
 >
->ツールセットについて詳しくは、「Workfront MCP サーバー[&#128279;](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md#toolsets-in-the-workfront-mcp-server)の ツールセット」を参照してください。Adobe Workfront MCP サーバーツール
+>ツールセットについて詳しくは、「Workfront MCP サーバー[&#128279;](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md#toolsets-in-the-workfront-mcp-server)の ツールセット」を参照してください。Adobe Workfront MCP サーバーツール
 
 ## 前提条件
 
@@ -330,11 +330,11 @@ AI エージェント型プラットフォームがWorkfrontに接続されて�
 * *Workfrontでどのようなアクションを実行できますか？*
 * *アクセスできるWorkfront ツールを一覧表示します。*
 
-また、[Adobe Workfront MCP server tools](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md)でツールの完全な一覧を表示することもできます。
+また、[Adobe Workfront MCP server tools](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md)でツールの完全な一覧を表示することもできます。
 
 ## 利用可能なツール
 
-Workfront MCP サーバーは、接続されたAI エージェント型プラットフォームがユーザーに代わって呼び出す一連のツールを公開します。例えば、Workfrontの検索、項目の作成、フィールドの更新、承認の管理を行うツールなどです。 Workfront領域でグループ化された完全な参照リストについては、[Adobe Workfront MCP server tools](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md)を参照してください。
+Workfront MCP サーバーは、接続されたAI エージェント型プラットフォームがユーザーに代わって呼び出す一連のツールを公開します。例えば、Workfrontの検索、項目の作成、フィールドの更新、承認の管理を行うツールなどです。 Workfront領域でグループ化された完全な参照リストについては、[Adobe Workfront MCP server tools](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md)を参照してください。
 
 ## 別のWorkfront インスタンスへの切り替え
 
@@ -410,7 +410,7 @@ What happens next
 | Workfrontに接続できないか、MCP サーバーアクセスが無効になっていることを示すメッセージが表示されます。 | Workfront管理者は、インスタンスのMCP サーバーアクセスをオフにしています。 | Workfront管理者に連絡し、システム環境設定でMCP サーバーアクセスを有効にするように依頼します。 |
 | AI エージェント型プラットフォームは、Workfrontのアイテムを見つけることはできますが、作成、更新、削除することはできません。 | Workfront管理者が、Workfront MCP サーバーの書き込みアクションを無効にしています。 | Workfront管理者に連絡し、システム環境設定で書き込みアクションを有効にするように依頼します。 |
 
-接続後の日々のトラブルシューティング（例：古い結果や予期しない動作）については、[Adobe Workfront MCP サーバーの使用](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md)を参照してください。
+接続後の日々のトラブルシューティング（例：古い結果や予期しない動作）については、[Adobe Workfront MCP サーバーの使用](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md)を参照してください。
 
 
 +++

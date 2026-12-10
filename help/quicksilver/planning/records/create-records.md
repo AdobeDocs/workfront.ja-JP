@@ -30,7 +30,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '3769'
 ht-degree: 14%
@@ -607,7 +607,7 @@ CX Enterprise Coworkerを使用して、AIにレコードの作成を依頼す�
 
 CX Enterprise Coworkerは現在、ヘルスケアや金融などの機密性の高いデータを扱う企業では利用できません。 AI アシスタントは、これらの組織で利用できます。
 
-詳しくは、[WorkfrontでのCX Enterprise Coworkerの使用](/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md)を参照してください。
+詳しくは、[WorkfrontでのCX Enterprise Coworkerの使用](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md)を参照してください。
 
 ## 自動処理を使用したレコードの作成
 

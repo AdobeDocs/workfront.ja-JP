@@ -21,7 +21,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '177'
 ht-degree: 27%
@@ -32,7 +32,7 @@ WorkfrontのAI アシスタントを使用して、24時間、3日、7日間と�
 
 >[!NOTE]
 >
->この機能は、AI アシスタントを使用する統合Adobe エクスペリエンスを使用しているお客様のみが利用できます。 AI アシスタントについて詳しくは、[AI アシスタントの概要](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)を参照してください。
+>この機能は、AI アシスタントを使用する統合Adobe エクスペリエンスを使用しているお客様のみが利用できます。 AI アシスタントについて詳しくは、[AI アシスタントの概要](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)を参照してください。
 
 ## アクセス要件
 
@@ -66,7 +66,7 @@ WorkfrontのAI アシスタントを使用して、24時間、3日、7日間と�
 
    ![&#x200B; キャッチアップボタン &#x200B;](assets/catch-me-up-button.png)
 
-1. 必要な期間を選択します。
+1. Selectの必要な期間：
    * **過去24時間の概要**
    * **過去3日間の概要**
    * **過去7日間の概要**

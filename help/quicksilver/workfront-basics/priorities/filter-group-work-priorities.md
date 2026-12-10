@@ -24,7 +24,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '663'
 ht-degree: 14%
@@ -152,7 +152,7 @@ ht-degree: 14%
 
 >[!NOTE]
 >
->この機能は、AI アシスタントを使用して統合Adobe エクスペリエンスを利用しているお客様のみが利用できます。 AI アシスタントについて詳しくは、[AI アシスタントの概要](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)を参照してください。
+>この機能は、AI アシスタントを使用して統合Adobe エクスペリエンスを利用しているお客様のみが利用できます。 AI アシスタントについて詳しくは、[AI アシスタントの概要](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)を参照してください。
 
 {{step1-to-priorities}}
 
@@ -171,7 +171,7 @@ ht-degree: 14%
 {{step1-to-priorities}}
 
 1. ワークリストの左上にある「**グループ化**」をクリックします。
-1. グループ化を選択して、ワークリストを整理します。
+1. Select a グループ化によるワークリストの整理。
 
 ![グループ](assets/groupings-060226.png)
 

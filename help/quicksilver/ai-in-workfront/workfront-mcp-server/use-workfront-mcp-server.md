@@ -11,7 +11,7 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 64b421c1e1b00d37f55458b49510d9ca496f70e8
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '2383'
 ht-degree: 0%
@@ -23,16 +23,16 @@ ht-degree: 0%
 
 ## 前提条件
 
-* AI エージェント型プラットフォームとWorkfront MCP サーバー間の接続を設定する必要があります。 設定手順については、[Adobe Workfront MCP サーバーの設定](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md)を参照してください。
+* AI エージェント型プラットフォームとWorkfront MCP サーバー間の接続を設定する必要があります。 設定手順については、[Adobe Workfront MCP サーバーの設定](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md)を参照してください。
 * Workfront インスタンスは、Adobe Identity Management システム（IMS）で有効にする必要があります。
 * 操作する項目に必要なアクセス レベルとオブジェクト権限を持つWorkfront アカウントが必要です。
 * MCPをWorkfront Planningで使用するには、Adobe Workfront Planningを含むWorkfront パッケージに属している必要があります。
 
-この記事では、接続を既に設定していることを前提としています。 設定について詳しくは、[Adobe Workfront MCP サーバーの設定](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md)を参照してください。
+この記事では、接続を既に設定していることを前提としています。 設定について詳しくは、[Adobe Workfront MCP サーバーの設定](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md)を参照してください。
 
 ## 利用可能なツール
 
-Workfront MCP サーバーは、AI エージェントプラットフォームがユーザーに代わって呼び出す一連のツールを公開します。 たとえば、Workfrontの検索、項目の作成、フィールドの更新、承認の管理などを行うツールがあります。 完全な参照リストについては、[Adobe Workfront MCP server tools](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md)を参照してください。
+Workfront MCP サーバーは、AI エージェントプラットフォームがユーザーに代わって呼び出す一連のツールを公開します。 たとえば、Workfrontの検索、項目の作成、フィールドの更新、承認の管理などを行うツールがあります。 完全な参照リストについては、[Adobe Workfront MCP server tools](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md)を参照してください。
 
 ツールの可用性は、Workfrontのアクセスレベル、オブジェクト権限、MCP管理者コントロールに加えて、組織の製品使用権限によって異なります。
 
@@ -212,7 +212,7 @@ Workfrontでは、AI エージェンティック プラットフォーム プロ
 | 更新または削除がWorkfrontで有効になりません。 | Workfront管理者がWorkfront MCP サーバーの書き込みアクションを無効にしているか、特定の項目に対してアクションを実行する権限がありません。 | アクションが実行されたAI エージェント型プラットフォームと確認します。 次に、Workfront MCP サーバーに対する書き込みアクションが有効になっており、項目を変更する権限があることを確認します。 |
 | 別のお客様が使用できるツールが表示されません。 | お客様の組織には、その製品領域の使用権限がないか、使用権限の変更が有効になる前に接続を開始しました。 | ライセンスを取得しているWorkfront製品を確認します。 権限が最近変更された場合は、新しいMCP接続を開始し、ツールリストをもう一度確認します。 |
 
-セットアップと認証の問題について詳しくは、[Adobe Workfront MCP サーバーの設定](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md)の「[&#x200B; セットアップと認証のトラブルシューティング &#x200B;](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md#troubleshoot-setup-and-authentication)」を参照してください。
+セットアップと認証の問題について詳しくは、[Adobe Workfront MCP サーバーの設定](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md)の「[&#x200B; セットアップと認証のトラブルシューティング &#x200B;](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md#troubleshoot-setup-and-authentication)」を参照してください。
 
 +++
 

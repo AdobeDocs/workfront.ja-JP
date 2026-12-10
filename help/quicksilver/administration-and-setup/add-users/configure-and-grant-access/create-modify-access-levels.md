@@ -32,7 +32,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 95af5acdd910c0cbafd019dfe9f5397331d7370b
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1673'
 ht-degree: 74%
@@ -85,7 +85,7 @@ Adobe Workfront 管理者は、カスタムアクセスレベルを作成し、�
 {{step-1-to-setup}}
 
 1. 左側のパネルで「**アクセスレベル**」をクリックします。
-1. コピーしてカスタマイズするアクセスレベルを選択し、**コピー** アイコン ![&#x200B; コピーアイコン &#x200B;](assets/copy-icon.png)をクリックします。
+1. コピーしてカスタマイズするアクセスレベルをSelectし、**コピー** アイコン ![&#x200B; コピーアイコン &#x200B;](assets/copy-icon.png)をクリックします。
 
    または
 
@@ -238,9 +238,9 @@ Adobe Workfront 管理者は、カスタムアクセスレベルを作成し、�
    <tr>
       <td role="rowheader">Workfrontの CX Coworker パネルを無効にする</td> 
       <td>
-      <p>この設定を選択すると、ユーザーが共同作業者パネルにアクセスできるようになります。</p> 
+      <p>Selectこの設定を使用すると、ユーザーは共同作業者パネルにアクセスできます。</p> 
       <p>これはデフォルトで選択されています。</p>
-      <p>詳しくは、<a href="/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md" class="MCXref xref">WorkfrontでのCX Enterprise Coworkerの使用</a>を参照してください。</p>
+      <p>詳しくは、<a href="/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md" class="MCXref xref">WorkfrontでのCX Enterprise Coworkerの使用</a>を参照してください。</p>
       <p><b>メモ：</b></p>
       <p>すべての顧客がCoworkerにアクセスできるわけではありません。</p>
       </td> 
@@ -253,7 +253,7 @@ Adobe Workfront 管理者は、カスタムアクセスレベルを作成し、�
         <tr>
       <td role="rowheader">アイディエーションスペースを無効にする</td> 
       <td>
-      <p>ユーザーがアイデア創出スペースにアクセスできるようにするには、この設定を選択します。</p> 
+      <p>Selectこの設定を使用すると、ユーザーはアイデア創出スペースにアクセスできます。</p> 
       <p>これはデフォルトで選択されています。</p>
       <p>詳しくは、「<a href="/help/quicksilver/planning/ideation/get-started-with-planning-ideation.md" class="MCXref xref">Adobe Workfront計画</a>のアイデア創出スペースの基本を学ぶ」を参照してください。</p>
       <p><b>メモ：</b></p>

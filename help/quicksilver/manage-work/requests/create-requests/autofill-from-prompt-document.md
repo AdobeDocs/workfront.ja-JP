@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1758'
 ht-degree: 8%
@@ -35,7 +35,7 @@ ht-degree: 8%
 
 >[!NOTE]
 >
->この機能を使用するには、Workfront AI アシスタントを使用するための要件を満たしている必要があります。 詳しくは、[AI アシスタントの前提条件](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant)を参照してください。
+>この機能を使用するには、Workfront AI アシスタントを使用するための要件を満たしている必要があります。 詳しくは、[AI アシスタントの前提条件](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant)を参照してください。
 
 AIを活用して、入力したプロンプトに基づいてリクエストフィールドを自動入力できます。 また、プロンプトに追加した次の情報に基づいてフィールドを入力することもできます。
 
@@ -87,10 +87,10 @@ AIを活用したフォーム入力を使用して、プロンプトまたはド
 * 組織には、Select、Prime、Ultimate WorkfrontまたはWorkflow パッケージが必要です
 * アドビが署名済みの Adobe 生成 AI 契約を保存している必要があります。
 
-  契約書への署名について詳しくは、[Adobe Gen AI契約書への署名](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)を参照してください。
+  契約書への署名について詳しくは、[Adobe Gen AI契約書への署名](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)を参照してください。
 * 組織のシステム設定で、AI アシスタントを有効にする必要があります。 これは、Workfront管理者が管理します。
 
-  システム設定でAI アシスタントを有効にする方法について詳しくは、[AI アシスタントを有効または無効にする](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md)を参照してください。
+  システム設定でAI アシスタントを有効にする方法について詳しくは、[AI アシスタントを有効または無効にする](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md)を参照してください。
 
 ## AIによるフォーム入力を使用する際の考慮事項
 

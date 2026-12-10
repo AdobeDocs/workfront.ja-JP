@@ -4,13 +4,11 @@ description: Claude Codeの一連のスキルを使用して、セットアッ�
 author: Becky
 feature: Digital Content and Documents
 hide: true
-source-git-commit: 366cc4ffea48295b00389b5ee36f2df42b2c8a07
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '566'
 ht-degree: 4%
-
 ---
-
 
 # Claude Code スキルを使用したApp Builder アプリケーションの構築
 
@@ -62,4 +60,4 @@ UI拡張性スキルを使用すると、AI コーディングハーネスを使
 
   Workfront MCP サーバーが既に接続されているかどうかを確認するには、[!DNL Claude]に問い合わせます。*「Workfront MCP リソースを表示できますか？」*
 
-  詳しくは、「[WorkfrontをClaudeに接続](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md#connect-workfront-to-claude)する」を参照してください。Adobe Workfront MCP サーバーの構成に関する記事を参照してください。
+  詳しくは、「[WorkfrontをClaudeに接続](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md#connect-workfront-to-claude)する」を参照してください。Adobe Workfront MCP サーバーの構成に関する記事を参照してください。

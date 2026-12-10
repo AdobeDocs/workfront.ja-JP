@@ -10,7 +10,7 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '287'
 ht-degree: 0%
@@ -31,11 +31,11 @@ Adobe Workfrontは、Adobeのエコシステムの一部であり、Workfrontの
 
 共同作業者とその機能について詳しくは、[Adobe CX Enterprise Coworker チャットの概要](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/overview)を参照してください。
 
-WorkfrontでのCoworkerの使用について詳しくは、[WorkfrontでのCX Enterprise Coworkerの使用](/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md)を参照してください。
+WorkfrontでのCoworkerの使用について詳しくは、[WorkfrontでのCX Enterprise Coworkerの使用](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md)を参照してください。
 
-WorkfrontのCoworkerで使用できるスキルについては、「[CX Enterprise CoworkerのWorkfront スキル &#x200B;](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md)」を参照してください。
+WorkfrontのCoworkerで使用できるスキルについては、「[CX Enterprise CoworkerのWorkfront スキル &#x200B;](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md)」を参照してください。
 
-例えば、WorkfrontのCoworkerのプロンプトについては、[Adobe Workfront MCP サーバーの使用](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md)の記事のプロンプトを参照してください。
+例えば、WorkfrontのCoworkerのプロンプトについては、[Adobe Workfront MCP サーバーの使用](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md)の記事のプロンプトを参照してください。
 
 WorkfrontのCX Enterprise Coworkerは、次のWorkfront機能にも対応しています。
 

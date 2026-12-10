@@ -16,7 +16,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: ee344fe88ba7e4fb78a6d80ccbfe5cfa1ecbec47
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '153'
 ht-degree: 2%
@@ -27,7 +27,7 @@ AI共同作業者は、個人を割り当てるのと同じようにタスクに
 
 利用できるAI共同作業者の種類には、AI レビュー担当者、作業担当者、プロジェクトコーディネーターなどがあります。
 
-Work Agentsの場合、サポートされている外部プラットフォーム、Intake Coordinatorなどの事前構築済みのAI Collaborator、またはAdobe CX Coworkerが有効になっている場合はCX Enterprise Coworker Collaboratorからエージェントを接続できます。 Adobe Native オプションでは、外部プラットフォームの資格情報は必要ありません。 オプションの一覧については、[事前構築済みのAI コラボレーターの設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md)を参照してください。
+Work Agentsの場合、サポートされている外部プラットフォーム、Intake Coordinatorなどの事前構築済みのAI Collaborator、またはAdobe CX Coworkerが有効になっている場合はCX Enterprise Coworker Collaboratorからエージェントを接続できます。 Adobe Native オプションでは、外部プラットフォームの資格情報は必要ありません。 オプションの一覧については、[事前構築済みのAI コラボレーターの設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)を参照してください。
 
 ## 職場でのAI協力者
 
@@ -35,4 +35,4 @@ WorkfrontでAI共同作業者がタスクをピックアップして完了する
 
 >[!VIDEO](https://video.tv.adobe.com/v/3497105/?quality=12&learn=on)
 
-AI共同作業者について詳しくは、[AI共同作業者の設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md)を参照してください。
+AI共同作業者について詳しくは、[AI共同作業者の設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)を参照してください。

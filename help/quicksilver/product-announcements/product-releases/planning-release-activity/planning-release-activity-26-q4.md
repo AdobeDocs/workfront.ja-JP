@@ -18,7 +18,7 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 311e830b96b3b2529301f1b8350037928512d411
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '3412'
 ht-degree: 2%
@@ -41,7 +41,7 @@ CX Coworkerでは、管理者が各列を手動でマッピングすることな
 
 Coworkerでファイルを添付するための既存の機能を使用して、同じ構造化出力を使用してレコードをプレビューおよび読み込むことができるため、あらゆるサイズのファイルで結果の一貫性を維持できます。
 
-詳しくは、[WorkfrontでのCX Enterprise Coworkerの使用](/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md)を参照してください。
+詳しくは、[WorkfrontでのCX Enterprise Coworkerの使用](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md)を参照してください。
 
 <!--
 
@@ -101,7 +101,7 @@ CoworkerとWorkfront MCP サーバーに、Planning ビジネスルールを管�
 
 CoworkerまたはWorkfront MCPを使用して、レコードタイプのビジネスルールを作成、一覧表示、更新、削除できるようになりました。 新しいスキルは、数式エンジンが受け入れるビジネスルール式を生成するのにも役立ちます。これにより、無効な数式を減らすことができます。
 
-詳しくは、「[&#128279;](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md)CX Enterprise CoworkerのWorkfront スキル」または「[Adobe Workfront MCP サーバーを使用](/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md)」を参照してください。
+詳しくは、「[&#128279;](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md)CX Enterprise CoworkerのWorkfront スキル」または「[Adobe Workfront MCP サーバーを使用](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md)」を参照してください。
 
 <!--
 
@@ -284,7 +284,7 @@ Adobe Workfrontは、作業を完了するためのより強力な方法とし�
 >
 >CX Enterprise Coworkerは現在、ヘルスケアや金融などの機密性の高いデータを扱う企業では利用できません。 AI アシスタントは、引き続きこれらの組織で利用可能です。
 
-詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)を参照してください。
+詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)を参照してください。
 
 ## CX ENTERPRISE COWORKERのローンチに備えて、レコードの詳細プレビューボックスからAI アシスタントアイコンが削除されました
 
@@ -303,7 +303,7 @@ WorkfrontでのAdobe CX Enterprise Coworkerのローンチに備えて、詳細�
 >
 >CX Enterprise Coworkerは現在、ヘルスケアや金融などの機密性の高いデータを扱う企業では利用できません。 AI アシスタントは、引き続きこれらの組織で利用可能です。
 
-詳しくは、[WorkfrontのCX Enterprise Coworker](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-in-workfront.md)を参照してください。
+詳しくは、[WorkfrontのCX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-in-workfront.md)を参照してください。
 
 ## 1対1または1対多の接続タイプでフィールドを接続したレコードを複製する際のエクスペリエンスが向上しました
 
@@ -487,7 +487,7 @@ Planningで接続を追加するときに、フィルター条件を満たす特
 
 このスキルは、最初のセットアップを超えて、継続的なガバナンスをサポートしています。摩擦が生じる前に設定ドリフトを捉え、制限に近づいているときに警告を発することで、ブロッカーになる前に警告を発し、誰が設定したかに関係なく、あらゆるワークスペースに一貫性のある標準を適用し、チーム全員に専門家のサポートを待たずに正確な回答を提供します。 これは、ワークスペースを正しく設定し、使用が増えるにつれてワークスペースを維持するライフサイクル全体をカバーします。
 
-詳しくは、「[直接インストールで使用できるスキル &#x200B;](/help/quicksilver/workfront-basics/workfront-mcp-server/direct-skills.md)」を参照してください。
+詳しくは、「[直接インストールで使用できるスキル &#x200B;](/help/quicksilver/ai-in-workfront/workfront-mcp-server/direct-skills.md)」を参照してください。
 
 ## テーブルビューでの行のドラッグ&amp;ドロップ
 

@@ -2,7 +2,7 @@
 content-type: reference
 navigation-topic: get-started-with-workfront
 title: Adobe Workfront の基本：記事インデックス
-description: これらのエリアを確認して、Adobe Workfront の基本を理解し、ホームエリアや優先度エリアの使用、アカウントプロファイルの管理、AI アシスタントの使用、ブラウザーの要件とサポートされている言語の理解など、基本的な機能を実行する方法を学びます。 Workfront の一般的な用語について詳しくは、Workfront 用語集を参照してください。
+description: これらの領域を確認して、Adobe Workfrontの基本を理解し、「ホーム」領域や「優先度」領域の使用、アカウントプロファイルの管理、ブラウザー要件やサポートされている言語の把握などの基本的な機能を実行する方法について説明します。 Workfront の一般的な用語について詳しくは、Workfront 用語集を参照してください。
 short-description: Adobe Workfront の基本を理解し、基本的な機能を実行する方法を学びます。
 author: Courtney
 feature: Get Started with Workfront
@@ -30,16 +30,16 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 35d1ee552feec33f3f2ae17dff12601ab0d90951
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '217'
-ht-degree: 96%
+source-wordcount: '197'
+ht-degree: 58%
 ---
 # Adobe Workfront の基本：記事インデックス
 
 <!--Audited: 01/2025-->
 
-これらのエリアを確認して、Adobe Workfront の基本を理解し、ホームエリアや優先度エリアの使用、アカウントプロファイルの管理、AI アシスタントの使用、ブラウザーの要件とサポートされている言語の理解など、基本的な機能を実行する方法を学びます。 Workfront の一般的な用語について詳しくは、Workfront 用語集を参照してください。
+これらの領域を確認して、Adobe Workfrontの基本を理解し、「ホーム」領域や「優先度」領域の使用、アカウントプロファイルの管理、ブラウザー要件やサポートされている言語の把握などの基本的な機能を実行する方法について説明します。 Workfront の一般的な用語について詳しくは、Workfront 用語集を参照してください。
 
 このセクションには、次のサブセクションが含まれます。
 
@@ -56,7 +56,4 @@ ht-degree: 96%
 * [オブジェクトに対する権限の付与とリクエスト](../workfront-basics/grant-and-request-access-to-objects/grant-and-request-access-to-objects.md)
 * [アカウントとプロファイルを管理](../workfront-basics/manage-your-account-and-profile/manage-your-account-and-profile.md)
 * [モバイルアプリ](../workfront-basics/mobile-apps/mobile-apps.md)
-* [Workfront の AI アシスタント](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant.md)
-* [Workfront MCP サーバー](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server.md)
-* [WorkfrontのCX Enterprise Coworker](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-in-workfront.md)
 * [Adobe Workfront Basics に関するヒント、テクニックおよびトラブルシューティング](../workfront-basics/tips-tricks-and-troubleshooting/tips-tricks-troubleshooting-basics.md)

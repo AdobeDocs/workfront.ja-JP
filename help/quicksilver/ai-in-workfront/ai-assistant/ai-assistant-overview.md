@@ -25,7 +25,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '694'
 ht-degree: 88%
@@ -34,7 +34,7 @@ ht-degree: 88%
 
 >[!IMPORTANT]
 >
->2026年9月から、AI アシスタントは、業務を遂行するための会話型インターフェイスであるCX Enterprise Coworkerに移行中です。 AI アシスタントは、2027年4月15日以降ご利用いただけなくなります。 共同作業者について詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)を参照してください。
+>2026年9月から、AI アシスタントは、業務を遂行するための会話型インターフェイスであるCX Enterprise Coworkerに移行中です。 AI アシスタントは、2027年4月15日以降ご利用いただけなくなります。 共同作業者について詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)を参照してください。
 
 Workfront の AI アシスタントは、アプリ内の情報やおすすめを自然言語で提供し、作業の遂行を支援します。 AI アシスタントを使用すると、次の操作をよりスムーズに行うことができます。
 
@@ -72,14 +72,14 @@ Workfront の AI アシスタントは、アプリ内の情報やおすすめを
 * 組織が Select、Prime、または Ultimate の Workfront プランを導入している必要があります。
 * アドビが署名済みの Adobe 生成 AI 契約を保存している必要があります。
 
-  契約書への署名について詳しくは、[Adobe Gen AI契約書への署名](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)を参照してください。
+  契約書への署名について詳しくは、[Adobe Gen AI契約書への署名](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)を参照してください。
 
 ## AI アシスタントに関する考慮事項
 
 * AI アシスタントは、開いているページに応じてコンテキストを認識します。 例えば、プロジェクトページで AI アシスタントに「このプロジェクトを要約する」と入力すると、その特定のプロジェクトの概要が返されます。
 * Workfront 管理者は、組織内のユーザーに対して AI アシスタントを有効にする必要があります。 AI アシスタントはアクセスレベルで有効になります。
 
-  詳しくは、[AI アシスタントの有効化または無効化](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md)を参照してください。
+  詳しくは、[AI アシスタントの有効化または無効化](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md)を参照してください。
 
 * Workfront プランニングの AI アシスタントには、Workfront の AI アシスタントとは異なる機能があります。
 
@@ -94,15 +94,15 @@ Workfront の AI アシスタントは、アプリ内の情報やおすすめを
 
 * プロジェクト、タスク、イシューまたはドキュメントを要約する。
 
-  詳細については、[AI アシスタントを使用した要約](/help/quicksilver/workfront-basics/ai-assistant/summarize-this.md)を参照してください。
+  詳細については、[AI アシスタントを使用した要約](/help/quicksilver/ai-in-workfront/ai-assistant/summarize-this.md)を参照してください。
 
 * Adobe Experience League に関する Workfront ドキュメントから取得した手順や参照情報を提供する。
 
-  詳しくは、[AI アシスタントの利用](/help/quicksilver/workfront-basics/ai-assistant/use-ai-to-retrieve-instructions.md)を参照してください。
+  詳しくは、[AI アシスタントの利用](/help/quicksilver/ai-in-workfront/ai-assistant/use-ai-to-retrieve-instructions.md)を参照してください。
 
 * Workfront 内の特定のアイテムを検索する。
 
-  詳しくは、[AI アシスタントを使用した、プロジェクト、タスクおよびイシューの作業](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md)を参照してください。
+  詳しくは、[AI アシスタントを使用した、プロジェクト、タスクおよびイシューの作業](/help/quicksilver/ai-in-workfront/ai-assistant/work-with-pti-through-ai-assisant.md)を参照してください。
 
 * 計算カスタムフィールドの数式を生成または調整する。
 
@@ -110,7 +110,7 @@ Workfront の AI アシスタントは、アプリ内の情報やおすすめを
   >
   >この機能は、Workfront プランの Prime または Ultimate を利用している組織のみが使用できます。
 
-  詳しくは、[AI アシスタントを使用した計算フィールド数式の生成または修正](/help/quicksilver/workfront-basics/ai-assistant/use-ai-assistant-to-check-formulas.md)を参照してください。
+  詳しくは、[AI アシスタントを使用した計算フィールド数式の生成または修正](/help/quicksilver/ai-in-workfront/ai-assistant/use-ai-assistant-to-check-formulas.md)を参照してください。
 
 * プロジェクトに関する更新、アップロードされたドキュメント、その他の注目すべき変更を優先度別に 24 時間、3 日、7 日間の期間でまとめます。
 
@@ -133,7 +133,7 @@ Workfront の AI アシスタントは、アプリ内の情報やおすすめを
 
 ## AI アシスタントへのアクセス
 
-1. Workfront ページの上部で、AI アシスタントアイコン ![AI アシスタントアイコン](/help/quicksilver/workfront-basics/ai-assistant/assets/ai-assistant-icon.png) をクリックします。
+1. Workfront ページの上部で、AI アシスタントアイコン ![AI アシスタントアイコン](/help/quicksilver/ai-in-workfront/ai-assistant/assets/ai-assistant-icon.png) をクリックします。
 1. 質問を入力するか、画面の右側にあるパネルにプロンプトを表示します。
 
    このパネルに入力できない場合は、組織が Adobe 生成 AI 契約に署名していないことを示します。
@@ -144,7 +144,7 @@ Workfront の AI アシスタントは、アプリ内の情報やおすすめを
 
 組織が Adobe 生成 AI 契約に署名していない場合、組織に対して AI アシスタントを有効にすることはできません。
 
-ユーザーと管理者が表示するメッセージと、契約書をリクエストする方法について詳しくは、[Adobe Gen AI契約書に署名する](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)を参照してください。
+ユーザーと管理者が表示するメッセージと、契約書をリクエストする方法について詳しくは、[Adobe Gen AI契約書に署名する](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)を参照してください。
 
 ## AI アシスタントでプロンプトを作成する際のヒント
 

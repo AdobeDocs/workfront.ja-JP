@@ -18,7 +18,7 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 12313b324508721db1516fb49a18c6ffd5b6b311
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '4014'
 ht-degree: 2%
@@ -91,7 +91,7 @@ Adobe Workfront計画でリリースされたすべての機能の一覧につ�
 
 Workfront MCP サーバーのプランニングカレンダーツールを使用して、Workfront プランニングカレンダー、休日、カスタムイベントを作成および管理できるようになりました。 これらのツールは、Claude、Copilot、その他のAI ハーネスなど、MCP互換のあらゆるAI クライアントから機能します。
 
-詳しくは、[Adobe Workfront MCP server tools](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md)を参照してください。
+詳しくは、[Adobe Workfront MCP server tools](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md)を参照してください。
 
 ## カスタムイベントと休日の設定
 

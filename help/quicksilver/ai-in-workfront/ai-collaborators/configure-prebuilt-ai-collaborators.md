@@ -6,10 +6,10 @@ description: Adobe Workfront管理者は、ユーザーがタスクやイシュ�
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 36439072c82a799e02dc30103292c16a65a52a46
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '721'
-ht-degree: 4%
+ht-degree: 5%
 ---
 # 事前定義済みのAI共同作業者の設定
 
@@ -25,7 +25,7 @@ becky check me: Added the Preview notice because this article now has highlighte
 
 作業エージェントを設定する際に、エージェントのソースとして事前定義済みの共同作業者を選択します。 次に、作業エージェントに名前を付け、アクセスレベルを設定し、実行できるアクションを選択します。 ユーザーは、設定された作業エージェントを、他の作業エージェントを割り当てるのと同じ方法で、タスクまたはイシューに割り当てます。 ユーザーは、エージェントが事前に構築された共同作業者であることを知る必要はありません。
 
-Work Agentsおよびその他のAI コラボレーターの種類について詳しくは、[AI コラボレーターの設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md)を参照してください。
+Work Agentsおよびその他のAI コラボレーターの種類について詳しくは、[AI コラボレーターの設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)を参照してください。
 
 ## アクセス要件
 
@@ -37,7 +37,7 @@ Work Agentsおよびその他のAI コラボレーターの種類について詳
  <tbody> 
   <tr> 
    <td>[!DNL Adobe Workfront] パッケージ</td> 
-   <td><p>Select、Prime、Ultimate</p></td> 
+   <td><p>Select、Prime、またはUltimate</p></td> 
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] ライセンス</td> 
@@ -60,7 +60,7 @@ becky check me: Updated the steps below for the new Add Collaborator page. Confi
 
 ## 前提条件
 
-Adobe CX Coworkerを有効にする必要があります。 詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)を参照してください。
+Adobe CX Coworkerを有効にする必要があります。 詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)を参照してください。
 
 ## 事前定義済みAI コラボレーターの設定
 
@@ -68,7 +68,7 @@ Adobe CX Coworkerを有効にする必要があります。 詳しくは、[Work
 
 Work Agentを設定する際に、事前構築済みのAI Collaboratorを設定します。 **エージェントのオリジンを選択**&#x200B;領域で、**Adobe Native**&#x200B;を選択し、次のリストから使用する事前定義済みの共同作業者を選択します。
 
-完全な手順については、[実稼動環境での作業エージェントの設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent-in-workfront)を参照してください。
+完全な手順については、[実稼動環境での作業エージェントの設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-work-agent-in-workfront)を参照してください。
 
 ### プレビュー環境で
 
@@ -76,7 +76,7 @@ Work Agentを設定する際に、事前構築済みのAI Collaboratorを設定�
 
 **コラボレーターを追加** ページから事前構築済みのAI コラボレーターを有効にします。 **Adobe Native Collaborators**&#x200B;で、**受注コーディネーター**&#x200B;または&#x200B;**CX Coworker**&#x200B;など、設定する共同作業者をクリックします。 一部の事前構築済みの共同作業者は、**すぐに使用できる**&#x200B;の下にリストされ、切り替えスイッチを使用してオンにします。
 
-詳細とトリガー領域の手順については、[&#x200B; プレビュー環境での共同作業者の設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)を参照してください。
+詳細とトリガー領域の手順については、[&#x200B; プレビュー環境での共同作業者の設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)を参照してください。
 
 </div>
 
@@ -88,7 +88,7 @@ Work Agentを設定する際に、事前構築済みのAI Collaboratorを設定�
 
 Adobe Agent Orchestratorを活用したCX Enterprise Coworkerエージェント。
 
-詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)を参照してください。
+詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)を参照してください。
 
 ### 受注コーディネーター {#intake-coordinator}
 
@@ -119,7 +119,7 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 要件：Workfront プロジェクトとWorkfront計画プロジェクトは、計画レコードに接続する必要があります。 実行するには、コンテキストサマライザーをトリガーする必要があります。
 
-### プロダクションスペシャリスト {#production-specialist}
+### 制作スペシャリスト {#production-specialist}
 
 プロダクションスペシャリストは、必要なあらゆるサイズの画像を作成するので、デザイナーが手動でサイズを変更する必要はありません。 タスクリストのサイズに合わせてサイズ変更されたバージョンを作成し、アップロードする前に確認します。
 
@@ -131,7 +131,7 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 要件：ドキュメントには複数のバージョンが必要です。
 
-### Metadata Manager {#metadata-manager}
+### メタデータマネージャー {#metadata-manager}
 
 メタデータマネージャーは、マーケティング部門が、プロセスの後半ではなく、作業中にドキュメントを検索、タグ付け、ラベル付けするのに役立ちます。 検索可能な画像メタデータを提案し、適用する前に確認します。
 

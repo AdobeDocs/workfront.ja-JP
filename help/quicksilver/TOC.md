@@ -3,9 +3,9 @@ user-guide-title: Workfront ガイド
 user-guide-description: 組織で Adobe Workfront を実装し、効果的に使用する方法を学ぶには、本ドキュメント、チュートリアル、その他のリソースを使用します。
 role: User
 feature-set: Workfront
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '14809'
+source-wordcount: '14823'
 ht-degree: 90%
 ---
 # Workfront ガイド {#using}
@@ -503,9 +503,6 @@ ht-degree: 90%
       * [従来のポートフォリオをAdobe クラウドストレージに変換](administration-and-setup/set-up-workfront/configure-system-defaults/convert-portfolios-to-acs.md)
       * [ビジネスルールの作成および編集](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/business-rules.md)
       * [カスタムローカライゼーションの設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-custom-localization.md)
-      * [AI共同作業者の設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md)
-      * [事前定義済みのAI共同作業者の設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md)
-      * [AI 共同作業者](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/ai-collaborators-overview.md)
     * スケジュールとタイムシートの環境設定の指定 {#configure-timesheets-schedules}
       * [スケジュールとタイムシートの環境設定の指定](administration-and-setup/set-up-workfront/configure-timesheets-schedules/configure-timesheets-and-schedules.md)
       * [スケジュールの概要](administration-and-setup/set-up-workfront/configure-timesheets-schedules/schedules-overview.md)
@@ -967,30 +964,6 @@ ht-degree: 90%
       * [ホームエリアで項目を完了としてマーク](workfront-basics/using-home/using-the-home-area/mark-item-done-in-home.md)
       * [マイ更新エリアの使用](workfront-basics/using-home/using-the-home-area/my-updates-area.md)
       * [マイリクエストウィジェットの使用](workfront-basics/using-home/using-the-home-area/my-requests-widget.md)
-  * AI アシスタント {#ai-assistant}
-    * [AI アシスタント](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant.md)
-    * [AI アシスタントの概要](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)
-    * [AI アシスタントを使用した要約](/help/quicksilver/workfront-basics/ai-assistant/summarize-this.md)
-    * [AI アシスタントの利用](/help/quicksilver/workfront-basics/ai-assistant/use-ai-to-retrieve-instructions.md)
-    * [AI アシスタントプロンプトのベストプラクティス](/help/quicksilver/workfront-basics/ai-assistant/ai-prompts-best-practices.md)
-    * [AI アシスタントを使用した計算フィールド数式の修正](/help/quicksilver/workfront-basics/ai-assistant/use-ai-assistant-to-check-formulas.md)
-    * [AI アシスタントを使用した、プロジェクト、タスクおよびイシューの作業](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md)
-    * [AI アシスタントの有効化と無効化](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md)
-    * [Adobe 生成 AI 契約への署名](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)
-    * [AI を使用したリクエストの自動入力](/help/quicksilver/workfront-basics/ai-assistant/autofill-request-with-ai.md)
-    * [プロジェクトのヘルスの概要](/help/quicksilver/workfront-basics/ai-assistant/project-health-overview.md)
-  * Workfront MCP サーバー {#workfront-mcp-server}
-    * [Workfront MCP サーバー：記事インデックス](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server.md)
-    * [Adobe Workfront MCP サーバーの概要](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-overview.md)
-    * [Adobe Workfront MCP サーバーの設定](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md)
-    * [Adobe Workfront MCP サーバーの使用](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md)
-    * [Adobe Workfront MCP Server Tools](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md)
-    * [直接インストールに使用できるスキル](/help/quicksilver/workfront-basics/workfront-mcp-server/direct-skills.md)
-  * WorkfrontのCX Enterprise Coworker {#coworker-in-workfront}
-    * [WorkfrontのCX Enterprise Coworker：記事インデックス](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-in-workfront.md)
-    * [WorkfrontにおけるCX Enterprise Coworkerの概要](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)
-    * [CX Enterprise CoworkerでのWorkfrontのスキル](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md)
-    * [WorkfrontでのCX Enterprise Coworkerの使用](/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md)
   * 作業アイテムの更新および更新の表示 {#update-work-items-view-updates}
     * [作業アイテムの更新および更新の表示：記事インデックス](workfront-basics/updating-work-items-and-viewing-updates/update-work-items-and-view-updates.md)
     * [「更新」セクションの概要](workfront-basics/updating-work-items-and-viewing-updates/updates-tab-overview.md)
@@ -1107,6 +1080,37 @@ ht-degree: 90%
     * [複数のブラウザータブが原因で、Workfront からログアウトされる](workfront-basics/tips-tricks-and-troubleshooting/multiple-browser-tabs-cause-logout.md)
     * [通知を生成せずにオブジェクトを共有する方法](workfront-basics/tips-tricks-and-troubleshooting/how-to-share-objects-without-sending-out-notifications.md)
     * [更新されたタイムゾーン名](/help/quicksilver/workfront-basics/tips-tricks-and-troubleshooting/deprecated-time-zone-names.md)
+* WORKFRONTのAI {#ai-in-workfront}
+  * [WORKFRONTのAI：記事インデックス](ai-in-workfront/ai-in-workfront.md)
+  * AI アシスタント {#ai-assistant}
+    * [AI アシスタント](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant.md)
+    * [AI アシスタントの概要](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)
+    * [AI アシスタントを使用した要約](/help/quicksilver/ai-in-workfront/ai-assistant/summarize-this.md)
+    * [AI アシスタントの利用](/help/quicksilver/ai-in-workfront/ai-assistant/use-ai-to-retrieve-instructions.md)
+    * [AI アシスタントプロンプトのベストプラクティス](/help/quicksilver/ai-in-workfront/ai-assistant/ai-prompts-best-practices.md)
+    * [AI アシスタントを使用した計算フィールド数式の修正](/help/quicksilver/ai-in-workfront/ai-assistant/use-ai-assistant-to-check-formulas.md)
+    * [AI アシスタントを使用した、プロジェクト、タスクおよびイシューの作業](/help/quicksilver/ai-in-workfront/ai-assistant/work-with-pti-through-ai-assisant.md)
+    * [AI アシスタントの有効化と無効化](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md)
+    * [Adobe 生成 AI 契約への署名](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)
+    * [AI を使用したリクエストの自動入力](/help/quicksilver/ai-in-workfront/ai-assistant/autofill-request-with-ai.md)
+    * [プロジェクトのヘルスの概要](/help/quicksilver/ai-in-workfront/ai-assistant/project-health-overview.md)
+  * Workfront MCP サーバー {#workfront-mcp-server}
+    * [Workfront MCP サーバー：記事インデックス](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server.md)
+    * [Adobe Workfront MCP サーバーの概要](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-overview.md)
+    * [Adobe Workfront MCP サーバーの設定](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md)
+    * [Adobe Workfront MCP サーバーの使用](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md)
+    * [Adobe Workfront MCP Server Tools](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md)
+    * [直接インストールに使用できるスキル](/help/quicksilver/ai-in-workfront/workfront-mcp-server/direct-skills.md)
+  * WorkfrontのCX Enterprise Coworker {#coworker-in-workfront}
+    * [WorkfrontのCX Enterprise Coworker：記事インデックス](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-in-workfront.md)
+    * [WorkfrontにおけるCX Enterprise Coworkerの概要](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)
+    * [CX Enterprise CoworkerでのWorkfrontのスキル](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md)
+    * [WorkfrontでのCX Enterprise Coworkerの使用](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md)
+  * AI 共同作業者 {#ai-collaborators}
+    * [AI Collaborators：記事インデックス](/help/quicksilver/ai-in-workfront/ai-collaborators/ai-collaborators.md)
+    * [AI 共同作業者](/help/quicksilver/ai-in-workfront/ai-collaborators/ai-collaborators-overview.md)
+    * [AI共同作業者の設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)
+    * [事前定義済みのAI共同作業者の設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)
 * アジャイル {#agile}
   * [アジャイル](agile/agile.md)
   * [ボードの概要](agile/boards-overview.md)

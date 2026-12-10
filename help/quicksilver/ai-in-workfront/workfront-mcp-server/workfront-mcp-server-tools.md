@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '3755'
+source-wordcount: '3756'
 ht-degree: 5%
 ---
 
@@ -23,7 +23,7 @@ ht-degree: 5%
 
 この記事では、[!DNL Adobe Workfront] MCP サーバーが接続されたAI エージェント プラットフォームに公開するツールについて説明します。 Workfrontのアイテムの検索、作成、更新、削除を求めると、これらのツールが代わりに呼び出されます。
 
-AI エージェント プラットフォームを介してこれらのツールを使用する方法について詳しくは、[Adobe Workfront MCP サーバーの使用](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md)を参照してください。 接続の設定方法について詳しくは、[Adobe Workfront MCP サーバーの設定](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md)を参照してください。
+AI エージェント プラットフォームを介してこれらのツールを使用する方法について詳しくは、[Adobe Workfront MCP サーバーの使用](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md)を参照してください。 接続の設定方法について詳しくは、[Adobe Workfront MCP サーバーの設定](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md)を参照してください。
 
 >[!IMPORTANT]
 >
@@ -47,7 +47,7 @@ AI エージェント型プラットフォームに表示されるツールは�
 >[!IMPORTANT]
 >
 >ツールセットは、Workfront MCP サーバーへの接続を設定するときに選択されます。
->詳しくは、[Adobe Workfront MCP サーバーの設定](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md)を参照してください。
+>詳しくは、[Adobe Workfront MCP サーバーの設定](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md)を参照してください。
 
 ツールセットを使用すると、完全なMCP カタログを公開するのではなく、AI クライアントが必要とするWorkfront機能を選択できます。 これは、すべてのツール定義を事前に読み込む、ツール数の制限内に収める、より焦点を絞ったツールリストから利益を得る必要があるクライアントにとって便利です。
 
@@ -96,7 +96,7 @@ Workfront管理者は、AI エージェンティックプラットフォーム�
 * **読み取り専用のMCP ツール** （デフォルトで有効）
 * **MCP ツールの書き込み** （既定では無効）
 
-AI エージェンティックプラットフォームがWorkfront アイテムを見つけることができても、作成、更新、削除できない場合は、Workfront管理者に書き込みアクションを有効にするように依頼します。 詳しくは、*Adobe Workfront MCP サーバー*&#x200B;の設定の[管理者の前提条件](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md#admin-prerequisites)を参照してください。
+AI エージェンティックプラットフォームがWorkfront アイテムを見つけることができても、作成、更新、削除できない場合は、Workfront管理者に書き込みアクションを有効にするように依頼します。 詳しくは、*Adobe Workfront MCP サーバー*&#x200B;の設定の[管理者の前提条件](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md#admin-prerequisites)を参照してください。
 
 ## 承認ツール
 
