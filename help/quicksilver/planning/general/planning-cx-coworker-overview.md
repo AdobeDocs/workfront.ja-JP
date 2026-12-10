@@ -19,9 +19,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1097'
+source-wordcount: '1165'
 ht-degree: 7%
 ---
 
@@ -43,13 +43,18 @@ Adobe Workfrontは、AI アシスタントのあらゆる機能を保持しな�
 
 組織の既存の製品レベルのアクセス制御内で動作するため、ユーザーはWorkfrontで既に許可されているアクションのみを実行でき、デフォルトでは読み取り専用アクセスが使用され、Workfront管理者は書き込みアクセスを制御できます。
 
-Coworkerは、WorkfrontのMCP サーバー機能を使用して、ユーザーに代わってアクションを実行します。 詳しくは、「[CX Enterprise CoworkerのWorkfront スキル &#x200B;](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md)」を参照してください。
+Coworkerは、WorkfrontのMCP サーバー機能を使用して、ユーザーに代わってアクションを実行します。 詳しくは、「[CX Enterprise CoworkerのWorkfront スキル ](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md)」を参照してください。
 
 >[!IMPORTANT]
 >
->Coworkerは現在、ヘルスケア、金融、その他の機密データを扱う業界の組織には利用できません。 AI アシスタントは、これらの組織で利用できます。
+>Coworkerは現在、ヘルスケア、金融、その他の機密データを扱う業界の組織には利用できません。 CX ENTERPRISE COWORKERのローンチ前にAI契約に同意した企業は、AI アシスタントを利用できます。
+> 
+>2026年9月から、AI アシスタントは、業務を遂行するための会話型インターフェイスであるCX Enterprise Coworkerに移行中です。
 >
->詳しくは、[AI アシスタントの概要](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)を参照してください。
+>AI アシスタントは、2027年4月15日以降ご利用いただけなくなります。
+>共同作業者について詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)を参照してください。
+>
+>AI アシスタントについて詳しくは、[AI アシスタントの概要](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)を参照してください。
 
 
 ## アクセス要件
@@ -102,7 +107,7 @@ Coworkerは、WorkfrontのMCP サーバー機能を使用して、ユーザー�
 </tbody> 
 </table>
 
-Workfrontのアクセス要件について詳しくは、[Workfront ドキュメント &#x200B;](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md)のアクセス要件を参照してください。
+Workfrontのアクセス要件について詳しくは、[Workfront ドキュメント ](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md)のアクセス要件を参照してください。
 
 +++
 
@@ -112,9 +117,9 @@ Workfrontのアクセス要件について詳しくは、[Workfront ドキュメ
 
   詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)を参照してください。
 
-* WorkfrontでWorkfront インスタンスのエージェントを有効にすると、メインのWorkfront管理者がエージェントを有効にでき、組織に対してエージェントを有効にすることができます。 詳しくは、[&#x200B; システム環境設定の設定](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md)を参照してください。
+* WorkfrontでWorkfront インスタンスのエージェントを有効にすると、メインのWorkfront管理者がエージェントを有効にでき、組織に対してエージェントを有効にすることができます。 詳しくは、[ システム環境設定の設定](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md)を参照してください。
 
-* Workfront管理者は、アクセスレベルでCoworkerを有効にする必要があります。 詳しくは、[&#x200B; アクセスレベルの作成と変更](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md)を参照してください。
+* Workfront管理者は、アクセスレベルでCoworkerを有効にする必要があります。 詳しくは、[ アクセスレベルの作成と変更](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md)を参照してください。
 
 * 共同作業者は、WorkfrontまたはWorkfront Planningにあり、アクセス権を持つ情報とオブジェクトを操作します。 プランニングの右側パネルで、共同作業者パネルは、開いているワークスペース、レコードタイプ、またはレコードページのコンテキストで動作します。
 
@@ -131,7 +136,7 @@ Workfrontのアクセス要件について詳しくは、[Workfront ドキュメ
 
 ## 現在、Workfront Planningの共同作業者で使用できる機能
 
-現在、CoworkerはWorkfrontのプランニング エリアで利用でき、プランニング オブジェクトの情報にアクセスして操作するための一連のスキルを使用します。 詳しくは、「[CX Enterprise CoworkerのWorkfront スキル &#x200B;](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md)」を参照してください。
+現在、CoworkerはWorkfrontのプランニング エリアで利用でき、プランニング オブジェクトの情報にアクセスして操作するための一連のスキルを使用します。 詳しくは、「[CX Enterprise CoworkerのWorkfront スキル ](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md)」を参照してください。
 
 Coworkerを使用して、次のアクションを実行できます。
 
@@ -161,7 +166,7 @@ Coworkerは、Workfront Planningの次の領域で見つけることができま
 
    計画領域が開きます。
 
-   ページの右上隅にある&#x200B;**Coworker** アイコン ![Coworker アイコン &#x200B;](assets/coworker-icon.png)を見つけるか、以下の手順に進みます。
+   ページの右上隅にある&#x200B;**Coworker** アイコン ![Coworker アイコン ](assets/coworker-icon.png)を見つけるか、以下の手順に進みます。
 
 1. 次のいずれかの操作を行います。
 
@@ -169,11 +174,11 @@ Coworkerは、Workfront Planningの次の領域で見つけることができま
 * **レコードタイプカード**&#x200B;をクリックします。
 * **レコード**&#x200B;をクリックしてレコードの&#x200B;**詳細** ページを開き、**新しいタブで開く** アイコン ![新しいタブで開く](assets/open-workspace-on-new-tab-icon.png)をクリックします。
 
-1. 画面の右上隅にある&#x200B;**同僚アイコン** ![同僚アイコン &#x200B;](assets/coworker-icon.png)をクリックします。
+1. 画面の右上隅にある&#x200B;**同僚アイコン** ![同僚アイコン ](assets/coworker-icon.png)をクリックします。
 
 1. 提供されたスペースで、Coworkerのコマンドを入力し始め、完了したら「Enter」をクリックします。
 
-   空のコマンドボックスを持つ![同僚パネル &#x200B;](assets/cx-coworker-right-rail.png)
+   空のコマンドボックスを持つ![同僚パネル ](assets/cx-coworker-right-rail.png)
 
    例えば、次のいずれかを入力します。
 
@@ -193,6 +198,6 @@ Coworkerは、Workfront Planningの次の領域で見つけることができま
    応答が成功した後、提供されたリンクに従うか、左側の変更に注意してください。
 
 
-1. （オプション）「**フルスクリーンを展開**」アイコン「![&#x200B; フルスクリーンアイコン「](assets/expand-full-screen-icon.png)」をクリックすると、フルブラウザータブで同僚のチャットボックスが開きます。
+1. （オプション）「**フルスクリーンを展開**」アイコン「![ フルスクリーンアイコン「](assets/expand-full-screen-icon.png)」をクリックすると、フルブラウザータブで同僚のチャットボックスが開きます。
 
 

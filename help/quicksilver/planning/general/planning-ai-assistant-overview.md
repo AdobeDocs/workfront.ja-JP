@@ -32,10 +32,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '928'
-ht-degree: 9%
+source-wordcount: '1006'
+ht-degree: 8%
 ---
 # Adobe Workfront Planning の AI アシスタントの概要
 
@@ -53,7 +53,19 @@ AI アシスタントを使用すると、現在のページコンテキスト�
 
 >[!IMPORTANT]
 >
->一部の企業では、AI アシスタントがCX Enterprise Coworkerに置き換わりました。 詳しくは、[Adobe Workfront計画CX Enterprise Coworkerの概要](/help/quicksilver/planning/general/planning-cx-coworker-overview.md)を参照してください。
+>2026年9月から、AI アシスタントは、業務を遂行するための会話型インターフェイスであるCX Enterprise Coworkerに移行中です。
+>
+>AI アシスタントは、2027年4月15日以降ご利用いただけなくなります。
+>
+>Coworkerは現在、ヘルスケア、金融、その他の機密データを扱う業界の組織には利用できません。
+>
+>CX ENTERPRISE COWORKERのローンチ前にAI契約に同意した企業は、AI アシスタントを利用できます。
+>
+>次の記事も参照してください。
+>
+>* Workfrontの共同作業者向け情報：[WorkfrontのCX Enterprise Coworkerの概要](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)
+>
+>* Workfront Planningの共同作業者向けの詳細：[Adobe Workfront Planning CX Enterprise Coworkerの概要](/help/quicksilver/planning/general/planning-cx-coworker-overview.md)
 
 ## アクセス要件
 
@@ -106,7 +118,7 @@ AI アシスタントを使用すると、現在のページコンテキスト�
 </tbody> 
 </table>
 
-Workfrontのアクセス要件について詳しくは、[Workfront ドキュメント &#x200B;](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md)のアクセス要件を参照してください。
+Workfrontのアクセス要件について詳しくは、[Workfront ドキュメント ](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md)のアクセス要件を参照してください。
 
 +++
 
@@ -117,7 +129,7 @@ Workfrontのアクセス要件について詳しくは、[Workfront ドキュメ
 
   詳しくは、[AI アシスタントの概要](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)を参照してください。
 
-* Workfrontが組織のエージェントを有効にした後、メインのWorkfront管理者が使用できるようになります。 詳しくは、[&#x200B; システム環境設定の設定](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md)を参照してください。
+* Workfrontが組織のエージェントを有効にした後、メインのWorkfront管理者が使用できるようになります。 詳しくは、[ システム環境設定の設定](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md)を参照してください。
 
 * Workfront管理者は、他のすべてのユーザーに対してAI アシスタントを有効にする必要があります。 詳しくは、[AI アシスタントの有効化または無効化](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md)を参照してください。
 
@@ -180,11 +192,11 @@ AI アシスタントは、Workfront Planningの次の領域で見つけるこ�
 
 1. グローバルナビゲーションバーの画面の右上隅、またはレコードのプレビューまたはページの右上隅にある&#x200B;**AI アシスタントアイコン**&#x200B;をクリックします。
 
-   ![AI アシスタント アイコン &#x200B;](assets/ai-assistant-icon-highlighted.png)
+   ![AI アシスタント アイコン ](assets/ai-assistant-icon-highlighted.png)
 
 1. 提供されたスペースで、AI アシスタントのコマンドを入力し始め、完了したら「Enter」をクリックします。
 
-   ![空のコマンドボックスを含むAI アシスタントパネル &#x200B;](assets/ai-assistant-panel-with-empty-command-box.png)
+   ![空のコマンドボックスを含むAI アシスタントパネル ](assets/ai-assistant-panel-with-empty-command-box.png)
 
    例えば、次のいずれかを入力します。
 
