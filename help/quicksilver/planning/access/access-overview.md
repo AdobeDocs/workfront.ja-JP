@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1272'
+source-wordcount: '1283'
 ht-degree: 13%
 ---
 # Adobe Workfront Planning へのアクセスの概要
@@ -180,7 +180,7 @@ Workfront Planningにアクセスするには、両方のライセンスタイ�
   >
   >ワークフローとプランニングの間で異なるレベルのアクセス権をユーザーに付与できますが、ワークフローライセンスをプランニングのライセンスより低くすることはできません。
   >
-  >例えば、ユーザーにWorkflow Standard ライセンスとPlanning Contributor ライセンスを付与できますが、Workflow Contributor ライセンスとPlanning Standard ライセンスを付与することはできません。
+  >例えば、組織がPlanningおよびWorkflowのライセンスを不一致数量で購入した場合、ユーザーにWorkflow StandardのライセンスとPlanning Contributorのライセンスを付与できますが、Workflow ContributorのライセンスとPlanning Standardのライセンスを付与することはできません。
   >
   >ユーザーがワークフローまたはプランニングにアクセスする必要がある場合、ワークフローライセンスタイプを空白にすることはできません。
 

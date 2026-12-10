@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '3769'
+source-wordcount: '3784'
 ht-degree: 14%
 ---
 # レコードの作成
@@ -605,7 +605,7 @@ CX Enterprise Coworkerを使用して、AIにレコードの作成を依頼す�
 
 また、Workfront CX Enterprise Coworkerの&#x200B;**ファイル添付**&#x200B;機能を使用して、一度に大量のレコードをアップロードすることもできます。 この方法を使用すると、10,000以上のレコードをインポートできます。
 
-CX Enterprise Coworkerは現在、ヘルスケアや金融などの機密性の高いデータを扱う企業では利用できません。 AI アシスタントは、これらの組織で利用できます。
+CX Enterprise Coworkerは現在、ヘルスケアや金融などの機密性の高いデータを扱う企業では利用できません。 AI アシスタントは、2026年9月にCX Coworkerがリリースされる前に機能をオンにした組織で利用できます。
 
 詳しくは、[WorkfrontでのCX Enterprise Coworkerの使用](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md)を参照してください。
 

@@ -19,7 +19,7 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
 source-wordcount: '1588'
 ht-degree: 2%
@@ -108,7 +108,9 @@ WorkfrontプランニングまたはWorkfrontメインメニューからのみ�
 
     >[!IMPORTANT]
     >
-    >CX Enterprise Coworkerは現在、ヘルスケアや金融などの機密性の高いデータを扱う企業では利用できません。 これらの企業ではAI アシスタントを利用できますが、Coworkerを導入していないWorkfrontのお客様はアイデア創出スペースを利用できません。
+    >CX Enterprise Coworkerは現在、ヘルスケアや金融などの機密性の高いデータを扱う企業では利用できません。
+    >
+    >これらの企業ではAI アシスタントを利用できますが、Coworkerを導入していないWorkfrontのお客様はアイデア創出スペースを利用できません。
 
 * Adobe パッケージ：<!--Et wanted the Coworker added to these-->
 

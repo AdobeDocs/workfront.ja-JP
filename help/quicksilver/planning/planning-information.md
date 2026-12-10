@@ -35,10 +35,10 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '796'
-ht-degree: 66%
+source-wordcount: '869'
+ht-degree: 60%
 ---
 # Adobe Workfront計画の一般的な情報と記事インデックス
 
@@ -122,11 +122,13 @@ Adobe Workfront プランニングの一般情報と用語について詳しく�
 
 * [&#x200B; プランニング オブジェクトにWorkfront MCP サーバーを使用](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md): Adobe Workfront MCP サーバーでは、AI エージェント型プラットフォームに自然言語で質問することで、Workfront アイテムを検索、作成、更新、管理できます。 プラットフォームは、呼び出すWorkfront アクションを決定し、Workfrontとの会話を処理します。
 
+* [Adobe Workfront計画CX Enterprise Coworkerの概要](/help/quicksilver/planning/general/planning-cx-coworker-overview.md)：目標を平易な言葉で説明し、Workfront計画およびその他の接続されたAdobe システム全体で作業を計画、実行、検証してから、承認用に戻す会話型インターフェイス。 CX Enterprise Coworkerは、現在のAI アシスタントの機能をすべて保持しながら、新しいフルスクリーン体験とWorkfrontの右側のパネルの両方に、より強力なエンドツーエンドの機能を追加しています。
+
 * [Adobe Workfront Planning の自動化の設定](/help/quicksilver/planning/records/configure-automations-to-create-records.md)：Adobe Workfront Planning で自動化を設定できます。アクティブ化すると、Planning レコードからトリガーされたときに Workfront にオブジェクトが作成されるか、Workfront Planning にレコードが作成されます。
 
 * [Adobe Workfront計画とAdobe GenStudio for Performance Marketingの統合：記事インデックス &#x200B;](/help/quicksilver/planning/planning-and-genstudio-integration/planning-and-genstudio-integration-article-index.md): GenStudio for Performance Marketingのレコードは、Workfront計画のGenStudio Workspaceで管理できます。
 
-* **Workfront計画レポート機能**: Workfront Canvas ダッシュボードを使用してレポート内のWorkfront計画情報を表示したり、Snowflake テクノロジを使用するWorkfront Data Connectでレポート内の情報を表示したりできます。 詳しくは、[Adobe Workfront計画レポート：記事インデックス &#x200B;](/help/quicksilver/planning/reporting/reporting-in-planning-article-index.md)を参照してください。
+* **Workfront計画レポート機能**:Workfront Canvas ダッシュボード（Beta）を使用してレポート内のWorkfront計画データを表示したり、Snowflake テクノロジを使用するWorkfront Data Connectで表示したりできます。 詳しくは、[Adobe Workfront計画レポート：記事インデックス &#x200B;](/help/quicksilver/planning/reporting/reporting-in-planning-article-index.md)を参照してください。
 
 * [Adobe Workfront計画のベストプラクティス：記事インデックス &#x200B;](/help/quicksilver/planning/best-practices.md/best-practices-article-index.md)：安全性を優先し、混乱を最小限に抑え、迅速に成果を上げる戦略を使用して、組織でAdobe Workfront計画を展開する方法に関するヒントを説明します。
 

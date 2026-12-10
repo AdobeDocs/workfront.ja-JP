@@ -26,16 +26,26 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1758'
-ht-degree: 8%
+source-wordcount: '1875'
+ht-degree: 7%
 ---
 # AI を活用したフォーム入力で、プロンプトやドキュメントを使用してリクエストを入力
 
->[!NOTE]
+>[!IMPORTANT]
 >
 >この機能を使用するには、Workfront AI アシスタントを使用するための要件を満たしている必要があります。 詳しくは、[AI アシスタントの前提条件](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant)を参照してください。
+>
+>2026年9月から、AI アシスタントは、業務を遂行するための会話型インターフェイスであるCX Enterprise Coworkerに移行中です。
+>
+>Coworkerは現在、ヘルスケア、金融、その他の機密データを扱う業界の組織には利用できません。
+>
+>CX ENTERPRISE COWORKERのローンチ前にAI契約に同意した企業は、AI アシスタントを利用できます。
+>
+>AI アシスタントは、2027年4月15日以降ご利用いただけなくなります。
+>
+>共同作業者について詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)を参照してください。
 
 AIを活用して、入力したプロンプトに基づいてリクエストフィールドを自動入力できます。 また、プロンプトに追加した次の情報に基づいてフィールドを入力することもできます。
 
@@ -85,12 +95,13 @@ AIを活用して、入力したプロンプトに基づいてリクエストフ
 AIを活用したフォーム入力を使用して、プロンプトまたはドキュメントを使用してリクエストを入力するには、次のうち&#x200B;**すべてを**&#x200B;適用する必要があります。
 
 * 組織には、Select、Prime、Ultimate WorkfrontまたはWorkflow パッケージが必要です
-* アドビが署名済みの Adobe 生成 AI 契約を保存している必要があります。
+* 2026年9月にCX Coworkerを起動する前に、次の設定を有効にする必要があります。 以下の設定は使用できなくなりました。 自社で有効にする場合は、Workfrontの担当者にお問い合わせください。
+  * Workfront管理者がAdobe Gen AI契約書に署名している必要があります
 
-  契約書への署名について詳しくは、[Adobe Gen AI契約書への署名](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)を参照してください。
-* 組織のシステム設定で、AI アシスタントを有効にする必要があります。 これは、Workfront管理者が管理します。
+    契約書への署名について詳しくは、[Adobe Gen AI契約書への署名](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)を参照してください。
+  * Workfront管理者が、組織のシステム設定でAI アシスタントを有効にしている必要があります
 
-  システム設定でAI アシスタントを有効にする方法について詳しくは、[AI アシスタントを有効または無効にする](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md)を参照してください。
+    システム設定でAI アシスタントを有効にする方法について詳しくは、[AI アシスタントを有効または無効にする](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md)を参照してください。
 
 ## AIによるフォーム入力を使用する際の考慮事項
 

@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 82ebe4df89bd9db39629b36c31c0ae2a4e133838
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '2348'
+source-wordcount: '2354'
 ht-degree: 4%
 ---
 # Adobe Workfront Planning の無料体験版の使用を開始
@@ -289,7 +289,7 @@ Workfront Planningでの経験に関するフィードバックを送信する�
    >
    >標準ライセンス ユーザーは、**ワークスペース**&#x200B;領域に表示されるワークスペースを作成できます。
 
-1. 「**AIを使用して作成**」をクリックすると、AI アシスタントが仕様に基づいてワークスペースを作成できます。<!--(**********have they changed the button to Generate or is it Create???*********)-->
+1. 「**AIを使用して作成**」をクリックすると、Planning Designerが仕様に基づいてワークスペースを構築できるようになります。 この機能は現在Betaにあります。
 
    詳しくは、「[Adobe Workfront計画Designerの基本を学ぶ](/help/quicksilver/planning/general/planning-ai-designer.md)」を参照してください。
 
