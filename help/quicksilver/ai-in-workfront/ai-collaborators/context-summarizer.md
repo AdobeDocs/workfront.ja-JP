@@ -50,7 +50,7 @@ ht-degree: 12%
 
 * コンテキストサマライザーを使用する前に、このコンテキストサマライザーを有効にする必要があります。
 
-  手順については、[ レコードの接続](/help/quicksilver/planning/records/connect-records.md)を参照してください
+  手順については、[&#x200B; レコードの接続](/help/quicksilver/planning/records/connect-records.md)を参照してください
 * コンテキストサマライザーがレコードの変更でそのオブジェクトを更新する前に、Workfront オブジェクトをWorkfront計画レコードに接続する必要があります。
 * コンテキストサマライザーで使用される操作を実行するには、十分なCX Enterprise Coworker クレジットが必要です。
 
@@ -64,7 +64,7 @@ ht-degree: 12%
 1. 画面の右上隅にある「**新しい共同作業者**」をクリックします。
 1. **コラボレーターを追加** ページの&#x200B;**使用する準備ができました**&#x200B;領域で、**コンテキストサマライザー**&#x200B;の切り替えをオンにします。
 
-共同作業者の追加ページについて詳しくは、[ プレビュー環境での共同作業者の設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)を参照してください。
+共同作業者の追加ページについて詳しくは、[&#x200B; プレビュー環境での共同作業者の設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)を参照してください。
 
 ## コンテキストサマライザーの使用
 
