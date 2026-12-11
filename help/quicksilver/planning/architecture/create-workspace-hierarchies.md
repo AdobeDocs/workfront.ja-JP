@@ -28,7 +28,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
 source-wordcount: '973'
 ht-degree: 5%
@@ -51,9 +51,17 @@ Workspace Managerでは、Adobe Workfront Planningのレコードタイプ間に
 
 2つのレコードタイプ間の接続がまだ存在しない場合は、階層を設定するときに作成できます。 定義されると、階層は、ワークスペース内の関連するレコードタイプ間で構造化パスを確立します。
 
-階層は、ヘッダーに表示される各レコードのパンくずリストを生成します。 これにより、ユーザーはワークフローのどの段階においても、階層のどの段階にいるのかを把握できます。
+階層は、ヘッダーに表示される各レコードのパンくずリスト <!--<span class="preview"> and hierarchy maps </span>-->を生成します。 これにより、ユーザーはワークフローのどの段階においても、階層のどの段階にいるのかを把握できます。
 
 階層とパンくずリストの一般的な情報については、[階層とパンくずリストの概要](/help/quicksilver/planning/architecture/hierarchy-and-breadcrumb-overview.md)を参照してください。
+
+<!--
+<div class="preview">
+
+For information about record hierarchies, see [Manage the record page layout](/help/quicksilver/planning/records/manage-the-record-page.md). 
+
+</div>
+-->
 
 ## アクセス要件
 
@@ -122,7 +130,7 @@ Workfrontのアクセス要件について詳しくは、[Workfront ドキュメ
 
    ![&#x200B; フィールドが選択されていない新しい階層ボックス &#x200B;](assets/new-hierarchy-modal-without-connecte-fielf-selected.png)
 
-1. 「**接続フィールドを選択**」をクリックして、2つのオブジェクトを接続するフィールドを指定します。
+1. **Select接続フィールド**&#x200B;をクリックして、2つのオブジェクトを接続するフィールドを指定します。
 1. （条件付き）複数の接続フィールドがある場合は、リストから1つ選択し，
 
    または
@@ -138,14 +146,14 @@ Workfrontのアクセス要件について詳しくは、[Workfront ドキュメ
 1. （条件付き）新しい接続を追加する場合は、次の操作を行います。
 
    1. 接続されたフィールドの名前を&#x200B;**名前** ボックスに追加します。
-   1. 次の接続タイプから選択します。
+   1. 次の種類のSelectを使用します。
 
       * **多対多**
       * **1個から多数へ**
       * **多数から1個へ**
       * **1対1**
 
-   1. 次のいずれかの種類のレコードの表示を選択します。
+   1. Selectは、次の種類のレコード出演の1つです。
 
       * **名前と画像**
       * **名前**
@@ -175,6 +183,14 @@ Workfrontのアクセス要件について詳しくは、[Workfront ドキュメ
 
    * 階層がワークスペースの&#x200B;**階層** セクションに追加されます。
    * 接続フィールドに入力されたレコードには、レコードのページに移動すると、そのパンくずリスト内のすべての接続が表示されます。
+
+   <!--
+   <div class="preview">
+
+   * The hierarchy map is created for the record's Connections page. For information, see [Manage the record page layout](/help/quicksilver/planning/records/manage-the-record-page.md).
+   
+   </div>
+   -->
 
    >[!NOTE]
    >

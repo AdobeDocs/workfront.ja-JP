@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1791'
+source-wordcount: '1792'
 ht-degree: 6%
 ---
 
@@ -342,7 +342,7 @@ Old:
 
 
 1. すべてのフィールドを表示するには、ページビューのドロップダウンメニューを展開し、**すべてのフィールド**&#x200B;を選択します。
-1. （オプション）「**新しい詳細**」をクリックして新しいページを追加し、カスタマイズしてから、次の操作を行います。
+1. （オプション）「**新しい詳細**」をクリックして新しい詳細ページを追加し、カスタマイズしてから、次の操作を行います。
 
    1. **ビューを作成** ボックスで、新しい詳細ページビューの名前を追加し、**作成**&#x200B;をクリックします。
    1. ビューのフィールドにカーソルを合わせ、フィールドの左側にある&#x200B;**フィールドを非表示** アイコン ![&#x200B; フィールドを非表示アイコン &#x200B;](assets/hide-field-in-details-page-icon.png)をクリックして、フィールドを非表示にします。
@@ -440,9 +440,8 @@ To view connected records in the record hierarchy map:
 
 1. (Optional) Save or share the exported file.
 
--->
-
 </div>
+-->
 
 <!--
 

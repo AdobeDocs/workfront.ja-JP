@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '6329'
+source-wordcount: '6351'
 ht-degree: 33%
 ---
 <!--
@@ -185,6 +185,7 @@ Old:
 * 実稼動環境では、新しく追加されたフィールドが追加され、すべてのテーブルビューから表示されます。
 
   <span class="preview"> プレビュー環境では、新しく追加されたフィールドは、それらを含むすべてのテーブルビューで非表示フィールドとして追加されます。 新しいフィールドは、追加に使用するビューに表示されます。</span>
+* レコードフィールドに関する考慮事項の一覧については、[Workfront計画フィールドの概要](/help/quicksilver/planning/fields/fields-overview.md)を参照してください。
 
 ## レコードタイプを連結してフィールドを作成する
 
@@ -310,6 +311,10 @@ Workfrontからフィールドを読み込むと、Workfront計画レコード�
     -->
 
    >[!IMPORTANT]
+   >
+   >* フィールド名は、レコードタイプごとに一意である必要があります。
+   >
+   ><!--* <span class="preview">Field names cannot contain brackets, parentheses, colons, braces, or formula expressions.</span>-->
    >
    >* フィールドのフィールドタイプは、保存すると変更できません。
    >
@@ -807,7 +812,7 @@ Workfrontからフィールドを読み込むと、Workfront計画レコード�
      * **長い形式**：例：2023年5月16日
      * **ヨーロッパ式**：例：16/05/2023
      * **ISO**：例：2023-05-16
-   * **時刻を含める**: タイムスタンプを含める場合は、このオプションを選択します。 これはデフォルトでは選択されていません。 フィールドを保存した後は、時間を含めることはできません。
+   * **時刻を含める**: タイムスタンプを含める場合は、このオプションをSelectします。 これはデフォルトでは選択されていません。 フィールドを保存した後は、時間を含めることはできません。
 
      次のオプションから選択します。
 

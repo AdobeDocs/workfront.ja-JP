@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8e8deaaa9d038d89357106662ce041c56feb0b51
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1589'
+source-wordcount: '1585'
 ht-degree: 82%
 ---
 # 監査ログの概要
@@ -97,8 +97,8 @@ Adobe Workfront 管理者は、以下に説明する監査ログを使用して�
 * [重大度](#severity)
 * [ステータス](#status)
 * [タスクと問題の設定](#tasks-issues-preferences)
-* [ユーザー](#user)
-<!--* [Login Attempt](#login-attempt) -->
+* [&#x200B; ユーザー](#user)
+  <!--* [Login Attempt](#login-attempt)-->
 
 ### すべてのログタイプ
 

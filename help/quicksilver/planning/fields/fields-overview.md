@@ -23,10 +23,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '485'
-ht-degree: 71%
+source-wordcount: '542'
+ht-degree: 59%
 ---
 # Workfront計画フィールドの概要
 
@@ -53,9 +53,30 @@ ht-degree: 71%
   * [フィールド設定の編集](/help/quicksilver/planning/fields/edit-fields.md)
   * [フィールドを削除](/help/quicksilver/planning/fields/delete-fields.md)
 
+* フィールド名は、レコードタイプに対して一意です。
+
+<!--
+<div class="preview">
+
+* Field names have the following restrictions: 
+
+    * They cannot contain brackets, parentheses, colons, braces.
+    * They cannot contain formula expressions. For information, see [Formula fields](/help/quicksilver/planning/fields/formula-fields.md).
+
+</div>
+-->
+
 * レコードタイプに関連付けられたフィールドは、そのタイプのすべてのレコードに関連付けることができます。<!--will this change and will the fields be available for other record types, too?! Also, the next bullet might need to change too if this one changes -->
 
 * レコードタイプに関連付けられたフィールドは、別のレコードタイプに追加できません。<!-- this will change when they open the Field library tab when creating a field-->
+
+* グローバルレコードタイプに追加されたフィールドは、そのレコードタイプが以前に読み込まれたセカンダリワークスペースに自動的に追加されます。
+
+<div class="preview">
+
+* レコードタイプのセカンダリワークスペースに追加されたフィールドは、セカンダリワークスペースにのみ存在します。 グローバルレコードタイプのプライマリワークスペースには追加されません。
+
+</div>
 
 * 以下の方法で、手動または自動でフィールドを作成できます。
 
@@ -101,7 +122,7 @@ ht-degree: 71%
 
 * Workfront プランニングフィールドには Workfront からアクセスできません。
 
-* レコードタイプを Workfront オブジェクトタイプと関連付け、Workfront オブジェクトからリンクされたフィールドまたは参照フィールドを追加した場合にのみ、Workfront プランニングから Workfront フィールドにアクセスできます。 詳しくは、[レコードタイプの接続](/help/quicksilver/planning/architecture/connect-record-types.md)を参照してください。
+* Workfront オブジェクトのフィールドにWorkfront Planningからアクセスできるのは、レコードタイプをWorkfront オブジェクトタイプに接続し、Workfront オブジェクトからリンクまたはルックアップフィールドを追加する場合のみです。 詳しくは、[レコードタイプの接続](/help/quicksilver/planning/architecture/connect-record-types.md)を参照してください。
 
 * ワークスペースに対する管理権限と、そのフィールドが属するレコードタイプがある場合は、自分または他のユーザーが作成したフィールドの設定を表示および更新できます。
 

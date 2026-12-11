@@ -6,9 +6,9 @@ description: 事前構築済みのAI コラボレーターであるMetadata Mana
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
 workflow-type: tm+mt
-source-wordcount: '428'
+source-wordcount: '447'
 ht-degree: 7%
 ---
 # メタデータマネージャー
@@ -29,7 +29,7 @@ Metadata Managerは、マーケティング部門がプロセスの後半では�
  <tbody> 
   <tr> 
    <td>[!DNL Adobe Workfront] パッケージ</td> 
-   <td><p>Select、Prime、またはUltimate</p></td> 
+   <td><p>Select、Prime、Ultimate</p></td> 
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] ライセンス</td> 
@@ -50,6 +50,7 @@ Metadata Managerは、マーケティング部門がプロセスの後半では�
 
 * Metadata Managerを使用する前に、Workfront管理者がMetadata Managerを有効にする必要があります。
 * 組織は、新しいドキュメント エクスペリエンスを使用する必要があります。 詳しくは、[Adobe クラウドストレージの概要](/help/quicksilver/review-and-approve-work/esm-overview.md)を参照してください。
+* Adobe CX Coworkerを有効にする必要があります。 詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)を参照してください。
 * Metadata Managerで使用される操作を実行するのに十分なCX Enterprise Coworker クレジットが必要です。
 
 ## メタデータマネージャーの設定

@@ -22,9 +22,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1530'
+source-wordcount: '1523'
 ht-degree: 6%
 ---
 
@@ -187,7 +187,20 @@ Old:
 
     例えば、誰かがワークスペースに対してContribute権限を持っている場合、その権限を特定のレコードタイプに変更して「表示」することができます。 ただし、ワークスペースに対する表示権限を持っているユーザーには、任意のレコードタイプに対してContribute権限を付与することはできません。
 
-* ワークスペース内のユーザーのレコードタイプへのアクセスを削除することはできません。 誰もが、少なくともワークスペースに対する表示権限を持っている場合、すべてのレコードタイプに対する少なくとも表示権限を常に持っています。
+<!--
+* Depending on which environment you access record types, the following might be true: (***********and change indent below*******:)
+-->
+
+* &#x200B;<!--In the Production environment,--> ワークスペース内のユーザーのレコードタイプへのアクセスを削除することはできません。 誰もが、少なくともワークスペースに対する表示権限を持っている場合、すべてのレコードタイプに対する少なくとも表示権限を常に持っています。
+
+<!--
+
+<div class="preview">
+
+* In the Preview environment, you can restrict access to a record type from people that have permissions to access the workspace. 
+
+</div>
+-->
 
 * レコードタイプは、次のエンティティと社内で共有できます。
 
@@ -217,7 +230,11 @@ Old:
 
    ![継承された権限を持つレコードタイプの権限](assets/permissions-for-record-types-with-inherited-permissions-on.png)
 
-1. （オプション） **アクセス権を持つユーザー**&#x200B;領域で、**ワークスペース内のすべてのユーザーが** オプションをデフォルトで表示できます。  ワークスペースに対する表示権限またはそれ以上の権限を持つすべてのユーザーは、レコードタイプを表示できます。
+   <!--new screen shot above-->
+
+   ワークスペース内の&#x200B;**すべてのユーザーが表示できる** オプションがデフォルトで選択されています。  ワークスペースに対する表示権限またはそれ以上の権限を持つすべてのユーザーは、レコードタイプを表示できます。
+
+   <!--1. <span class="preview"> Expand the drop-down menu for granting access, and select Only invited people can access.</span>-->
 
 1. （オプション）「**継承された権限**」オプションの下にあるユーザー数をクリックして、ワークスペースから権限を継承するユーザー、チーム、グループ、企業、またはジョブロールを表示します。
 
@@ -225,9 +242,9 @@ Old:
    >
    >継承された権限リストから個々のエンティティを削除することはできません。
 
-1. （オプションおよび条件付き）レコードタイプを特定のエンティティと共有し、ワークスペースに対して既に持っているとは異なるレコードタイプへのアクセス権を与える場合は、次の操作を行います。
+1. （オプションおよび条件付き） <!--reword this when "Only invited people..." is added-->特定のエンティティとレコードタイプを共有し、ワークスペースに対して既に持っているとは異なるレコードタイプへのアクセス権を与える場合は、次の操作を行います。
 
-   1. 「**継承された権限**」ドロップダウンメニューから「**無効化**」を選択します。
+   1. Select **継承した権限** ドロップダウンメニューから&#x200B;**を無効にします。**
 
       >[!TIP]
       >
@@ -237,6 +254,8 @@ Old:
    1. （オプション）グループ、チーム、役割、または会社と共有する場合は、エンティティの名前にカーソルを合わせ、右向きの矢印をクリックして、権限を受け取っているユーザーのリストを展開します。
 
       ![&#x200B; レコードタイプをグループ &#x200B;](assets/share-record-type-with-group-expanding-arrow-highlighted.png)と共有
+
+      <!--new screen shot above-->
 
    1. 権限レベルの選択：
 

@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1283'
+source-wordcount: '1294'
 ht-degree: 13%
 ---
 # Adobe Workfront Planning へのアクセスの概要
@@ -176,13 +176,13 @@ Workfront Planningにアクセスするには、両方のライセンスタイ�
 
   >[!IMPORTANT]
   >
-  >プランニングライセンスとワークフローライセンスは連携して、ユーザーにWorkfrontへのアクセス権を付与します。
+  >* プランニングライセンスとワークフローライセンスは連携して、ユーザーにWorkfrontへのアクセス権を付与します。
   >
-  >ワークフローとプランニングの間で異なるレベルのアクセス権をユーザーに付与できますが、ワークフローライセンスをプランニングのライセンスより低くすることはできません。
+  >* ワークフローとプランニングの間で異なるレベルのアクセス権をユーザーに付与できますが、会社がWorkflowとプランニングのライセンスの同数を購入した場合、Workflowのライセンスをプランニングのライセンスより低くすることはできません。
   >
-  >例えば、組織がPlanningおよびWorkflowのライセンスを不一致数量で購入した場合、ユーザーにWorkflow StandardのライセンスとPlanning Contributorのライセンスを付与できますが、Workflow ContributorのライセンスとPlanning Standardのライセンスを付与することはできません。
+  >* 例えば、組織がPlanningとWorkflowのライセンスの一致する数量を購入した場合、ユーザーにWorkflow Standard ライセンスとPlanning Contributor ライセンスを付与できますが、Workflow Contributor ライセンスとPlanning Standard ライセンスを付与することはできません。
   >
-  >ユーザーがワークフローまたはプランニングにアクセスする必要がある場合、ワークフローライセンスタイプを空白にすることはできません。
+  >* ユーザーがワークフローまたはプランニングにアクセスする必要がある場合、ワークフローライセンスタイプを空白にすることはできません。
 
 詳しくは、「[Adobe Workfront Planningを使用する場合のライセンスタイプの概要](/help/quicksilver/planning/access/license-type-overview.md)」を参照してください。
 
