@@ -65,7 +65,7 @@ ht-degree: 7%
 1. 画面の右上隅にある「**新しい共同作業者**」をクリックします。
 1. **共同作業者を追加** ページの&#x200B;**使用の準備完了**&#x200B;領域で、**バージョン比較**&#x200B;切り替えをオンにします。
 
-共同作業者の追加ページについて詳しくは、[ プレビュー環境での共同作業者の設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)を参照してください。
+共同作業者の追加ページについて詳しくは、[&#x200B; プレビュー環境での共同作業者の設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)を参照してください。
 
 ## バージョン比較の使用
 
