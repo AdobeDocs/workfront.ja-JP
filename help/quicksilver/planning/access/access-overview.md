@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1283'
+source-wordcount: '1294'
 ht-degree: 13%
 ---
 # Adobe Workfront Planning へのアクセスの概要
@@ -53,9 +53,9 @@ ht-degree: 13%
 >
 >この記事では、WorkfrontまたはWorkflow パッケージも購入した場合のWorkfront計画に関する一般的な情報を説明します。
 >
->Adobe Workfront Planningのドキュメントを含む記事の一覧については、[Workfront Planningの一般情報と記事インデックス &#x200B;](/help/quicksilver/planning/planning-information.md)を参照してください。
+>Adobe Workfront Planningのドキュメントを含む記事の一覧については、[Workfront Planningの一般情報と記事インデックス ](/help/quicksilver/planning/planning-information.md)を参照してください。
 >
->スタンドアロン製品としてのWorkfront Planningについて詳しくは、[&#x200B; スタンドアロン製品としてのAdobe Workfront Planningの基本を学ぶ](/help/quicksilver/planning/planning-sta/planning-sta-overview.md)を参照してください。
+>スタンドアロン製品としてのWorkfront Planningについて詳しくは、[ スタンドアロン製品としてのAdobe Workfront Planningの基本を学ぶ](/help/quicksilver/planning/planning-sta/planning-sta-overview.md)を参照してください。
 
 ここでは、Workfront Planningの機能を使用するために必要なアクセス権と設定について説明します。
 
@@ -176,19 +176,19 @@ Workfront Planningにアクセスするには、両方のライセンスタイ�
 
   >[!IMPORTANT]
   >
-  >プランニングライセンスとワークフローライセンスは連携して、ユーザーにWorkfrontへのアクセス権を付与します。
+  >* プランニングライセンスとワークフローライセンスは連携して、ユーザーにWorkfrontへのアクセス権を付与します。
   >
-  >ワークフローとプランニングの間で異なるレベルのアクセス権をユーザーに付与できますが、ワークフローライセンスをプランニングのライセンスより低くすることはできません。
+  >* ワークフローとプランニングの間で異なるレベルのアクセス権をユーザーに付与できますが、会社がWorkflowとプランニングのライセンスの同数を購入した場合、Workflowのライセンスをプランニングのライセンスより低くすることはできません。
   >
-  >例えば、組織がPlanningおよびWorkflowのライセンスを不一致数量で購入した場合、ユーザーにWorkflow StandardのライセンスとPlanning Contributorのライセンスを付与できますが、Workflow ContributorのライセンスとPlanning Standardのライセンスを付与することはできません。
+  >* 例えば、組織がPlanningとWorkflowのライセンスの一致する数量を購入した場合、ユーザーにWorkflow Standard ライセンスとPlanning Contributor ライセンスを付与できますが、Workflow Contributor ライセンスとPlanning Standard ライセンスを付与することはできません。
   >
-  >ユーザーがワークフローまたはプランニングにアクセスする必要がある場合、ワークフローライセンスタイプを空白にすることはできません。
+  >* ユーザーがワークフローまたはプランニングにアクセスする必要がある場合、ワークフローライセンスタイプを空白にすることはできません。
 
 詳しくは、「[Adobe Workfront Planningを使用する場合のライセンスタイプの概要](/help/quicksilver/planning/access/license-type-overview.md)」を参照してください。
 
 ## アクセスレベルの設定
 
-Workfrontでのアクセス設定について詳しくは、[&#x200B; カスタムアクセスレベルの作成と変更](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md)を参照してください。
+Workfrontでのアクセス設定について詳しくは、[ カスタムアクセスレベルの作成と変更](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md)を参照してください。
 
 ## ユーザーへのライセンスの割り当て
 
@@ -259,7 +259,7 @@ Workfront インスタンスのユーザーにWorkfront計画領域を追加ま�
 
 1. **メインメニュー** > **セットアップ** > **インターフェイス** > **レイアウトテンプレート**&#x200B;に移動し、レイアウトテンプレートを開くか作成します。
 
-   レイアウトテンプレートのカスタマイズについて詳しくは、[&#x200B; レイアウトテンプレートの作成と管理](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/create-and-manage-layout-templates.md)を参照してください。
+   レイアウトテンプレートのカスタマイズについて詳しくは、[ レイアウトテンプレートの作成と管理](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/create-and-manage-layout-templates.md)を参照してください。
 
 1. Workfront プランニングへのアクセス権を付与するユーザーにレイアウトテンプレートを割り当てます。
 

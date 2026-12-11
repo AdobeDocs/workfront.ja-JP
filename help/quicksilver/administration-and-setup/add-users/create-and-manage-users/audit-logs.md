@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8e8deaaa9d038d89357106662ce041c56feb0b51
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1589'
+source-wordcount: '1585'
 ht-degree: 82%
 ---
 # 監査ログの概要
@@ -97,8 +97,8 @@ Adobe Workfront 管理者は、以下に説明する監査ログを使用して�
 * [重大度](#severity)
 * [ステータス](#status)
 * [タスクと問題の設定](#tasks-issues-preferences)
-* [ユーザー](#user)
-<!--* [Login Attempt](#login-attempt) -->
+* [ ユーザー](#user)
+  <!--* [Login Attempt](#login-attempt)-->
 
 ### すべてのログタイプ
 
@@ -141,7 +141,7 @@ Workfront管理者が別名でログインを使用すると、結果として�
 
 ### ビジネスルール
 
-ビジネスルールは、Ultimate Workfront パッケージを購入したお客様のみが使用できます。 詳しくは、[&#x200B; ビジネスルールの作成と編集](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/business-rules.md)を参照してください。
+ビジネスルールは、Ultimate Workfront パッケージを購入したお客様のみが使用できます。 詳しくは、[ ビジネスルールの作成と編集](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/business-rules.md)を参照してください。
 
 ユーザーが次のいずれかの操作を行うと、システムはビジネスルール監査ログエントリを生成します。
 
@@ -248,7 +248,7 @@ Workfront管理者が別名でログインを使用すると、結果として�
 * カスタムセクションの名前または説明を変更
 * カスタムセクションの削除
 
-カスタムフォームのカスタムセクションについて詳しくは、[&#x200B; カスタムフォームの作成](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)を参照してください。
+カスタムフォームのカスタムセクションについて詳しくは、[ カスタムフォームの作成](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)を参照してください。
 
 ### 為替レート {#exchange-rate}
 

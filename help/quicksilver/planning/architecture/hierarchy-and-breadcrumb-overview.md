@@ -23,9 +23,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1108'
+source-wordcount: '1130'
 ht-degree: 0%
 ---
 # 階層とパンくずリストの概要
@@ -42,7 +42,7 @@ Workspace Managerでは、Adobe Workfront Planningで、接続されたレコー
 
 階層とは、レコードタイプ間、またはレコードタイプとWorkfront プロジェクト間のつながりです。
 
-階層の作成について詳しくは、[&#x200B; ワークスペース階層の作成](/help/quicksilver/planning/architecture/create-workspace-hierarchies.md)を参照してください。
+階層の作成について詳しくは、[ ワークスペース階層の作成](/help/quicksilver/planning/architecture/create-workspace-hierarchies.md)を参照してください。
 
 ワークスペースで階層を使用する利点は次のとおりです。
 
@@ -55,6 +55,7 @@ Workspace Managerでは、Adobe Workfront Planningで、接続されたレコー
 
 * 1つのワークスペースに対して最大5つの階層を作成できます。
 * 1つの階層に接続できるレコードタイプとオブジェクトタイプは、最大4つまでです。
+* レコードタイプ間の接続は、それらのタイプのレコード間の接続にさらに転送されます。 パンくずリスト <!--<span class="preview">or the hierarchy map tab</span>-->でレコードの接続を表示できます。
 * ワークスペース階層内の次のオブジェクトタイプのみを接続できます。
   * 階層を作成するワークスペースに属するレコードタイプ。
   * Workfrontプロジェクト： Workfront プロジェクトは、他のレコードタイプの親として追加することはできません。 常に階層内の最後のオブジェクトタイプです。
@@ -105,7 +106,16 @@ Workspace Managerでは、Adobe Workfront Planningで、接続されたレコー
 
 例えば、階層を作成してCampaignsをTacticsで接続し、次にアクティビティを使用して、階層内で接続されているいずれかのタイプのレコードに移動すると、そのレコードが階層内のどこに配置されているかを表示できます。 レコードが複数のワークスペースに表示される場合は、各ワークスペースのパスをパンくずリストのワークスペース名で始めて表示できます。
 
-![&#x200B; パンくずリスト &#x200B;](assets/breadcrumbs-on-activities-planning-only.png)
+![ パンくずリスト ](assets/breadcrumbs-on-activities-planning-only.png)
+
+<!--
+<div class="preview">
+
+In addition, you can view connections between records in the hierarchy map on the Connections tab of a record. For information, see [Manage the record page](/help/quicksilver/planning/records/manage-the-record-page.md). 
+
+</div>
+
+-->
 
 次の点に注意してください。
 
@@ -116,5 +126,5 @@ Workspace Managerでは、Adobe Workfront Planningで、接続されたレコー
 
   例えば、Planning キャンペーンと戦術、およびWorkfront ポートフォリオとプログラムに関連するプロジェクトを見る場合、パンくずリストからPlanningとWorkfrontの両方のオブジェクトタイプを切り替えることができます。
 
-  詳しくは、[&#x200B; ワークスペース階層の作成](/help/quicksilver/planning/architecture/create-workspace-hierarchies.md)を参照してください。
+  詳しくは、[ ワークスペース階層の作成](/help/quicksilver/planning/architecture/create-workspace-hierarchies.md)を参照してください。
 * レコードを編集すると、レコードが含まれているすべてのワークスペースとすべての階層から変更内容が表示されます。

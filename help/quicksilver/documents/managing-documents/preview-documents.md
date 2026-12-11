@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '380'
-ht-degree: 37%
+source-wordcount: '453'
+ht-degree: 31%
 ---
 # ドキュメントのプレビュー
 
@@ -81,6 +81,8 @@ ht-degree: 37%
    * レビュー用にドキュメントを準備していない場合は、新しいブラウザータブに表示されます。
    * レビュー用にドキュメントを準備した場合は、プルーフビューアが開いて表示されます。
 
+   レビュー用に準備されていない.pdf ファイルは、新しいブラウザータブでプレビューできます。 代わりに、ブラウザーのPDF設定によってファイルがダウンロードされる場合があります。
+
    次のファイル形式はプレビューウィンドウに表示できません：
 
    * .mp4
@@ -89,13 +91,15 @@ ht-degree: 37%
    * .png
    * .tiff
    * .plain
-   * .pdf
+     <!--* .pdf - this Hub request asked for this to be removed: 29778450-->
 
 ## 新しいドキュメント領域でのドキュメントのプレビュー
 
 組織でAdobe クラウドストレージを使用している場合、Workfrontでドキュメントにアクセスすると、新しいドキュメント エリアが表示されます。 Adobe クラウドストレージについて詳しくは、[Adobe クラウドストレージの概要](/help/quicksilver/review-and-approve-work/esm-overview.md)を参照してください。
 
-一部のファイル形式はプレビューできません。
+&lt;!—! – 一部のファイル形式はプレビューできません。 — this Hub request asked for this to be removed: 29778450 — asked for this to be replaced by the statement below—>
+
+一部のファイル形式は、新しいドキュメント領域のプレビューウィンドウに表示できません。 これらの制限は、プレビューを使用してブラウザータブでドキュメントを開くこととは異なります。
 
 +++ドキュメントのプレビュー用にサポートされていないファイル形式を表示するには、を展開します。
 
@@ -171,6 +175,6 @@ ht-degree: 37%
 
 1. ドキュメントを含むプロジェクト、タスク、またはイシューに移動し、左側のパネルで「**ドキュメント**」を選択します。
 1. 必要なドキュメントを見つけて、ドキュメント名をクリックします。
-   ![&#x200B; ドキュメントのプレビュー](assets/preview-new-doc.png)
+   ![ ドキュメントのプレビュー](assets/preview-new-doc.png)
 
 

@@ -23,10 +23,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1479'
-ht-degree: 19%
+source-wordcount: '1587'
+ht-degree: 17%
 ---
 <!--over time, this article should look like this one does: https://eperienceleague.adobe.com/docs/workfront/using/basics/grant-request-object-permissions/sharing-permissions-on-objects-overview.html?lang=en-->
 
@@ -60,7 +60,7 @@ Workfront Planningでは、次のオブジェクトを手動で共有できま�
   * ワークスペースを共有すると、ワークスペースに関連付けられたすべてのレコードタイプ、レコード、フィールドも共有されます。
   * ワークスペースを共有する場合、ビューは共有されません。 ビューは個別に共有されます。
 
-  詳しくは、[&#x200B; ワークスペースの共有](/help/quicksilver/planning/access/share-workspaces.md)を参照してください
+  詳しくは、[ ワークスペースの共有](/help/quicksilver/planning/access/share-workspaces.md)を参照してください
 
 * レコードタイプ
 
@@ -68,7 +68,7 @@ Workfront Planningでは、次のオブジェクトを手動で共有できま�
   * ワークスペースに付与された権限レベルは、レコードタイプの継承された権限として表示されます。
   * ユーザーがワークスペース上で持つ権限レベルよりも高い権限レベルのレコードタイプを共有することはできません。
 
-  詳しくは、[&#x200B; レコードタイプの共有](/help/quicksilver/planning/access/share-record-types.md)を参照してください。
+  詳しくは、[ レコードタイプの共有](/help/quicksilver/planning/access/share-record-types.md)を参照してください。
 
 * レコード
 
@@ -76,30 +76,17 @@ Workfront Planningでは、次のオブジェクトを手動で共有できま�
   * ユーザーは、ワークスペースとレコードタイプから権限をデフォルトで継承します。
   * ユーザーの権限レベルがレコードタイプの権限レベルよりも高いレコードまたは低いレコードを共有することはできません。
 
-  詳しくは、[&#x200B; レコードの共有](/help/quicksilver/planning/access/share-records.md)を参照してください。
+  詳しくは、[ レコードの共有](/help/quicksilver/planning/access/share-records.md)を参照してください。
 
-<!--
-* Fields
+* フィールド
 
-    * In the Production environment, field permissions are inherited from record types. 
+  * 組織内のユーザー、グループ、チーム、企業、担当業務とフィールドを共有できます。
+  * フィールドへのアクセスは、次の設定を組み合わせることで可能になります。
 
-    * Field permissions grant access to field values, and not to field settings. 
-    * You must have both permissions to a record and to a field to see the values of that field for a record. 
+    * **継承された権限**: デフォルトでは、フィールドは、レコードタイプに対して誰かが持っているのと同じアクセス権を継承します。 継承された権限をオフにして、ユーザーにレコードタイプよりも低いアクセス権を与えることができます。
+    * レコードタイプにアクセスできる&#x200B;**すべてのユーザーが表示できます**&#x200B;または&#x200B;**招待されたユーザーのみが**&#x200B;の選択にアクセスできます。 ワークスペースに対する権限を持つ全員にフィールドの表示を許可するか、個々のエンティティにのみ権限を与えることができます。
 
-    <div class="preview">
-
-    * In the Preview environment, consider the following: 
-
-        * You can share fields inside your organization, with users, groups, teams, companies, and job roles. 
-        * Access to a field comes from combining the following settings:
-
-            * **Inherited permissions**: By default, a field inherits the same access someone has on the record type. You can turn off Inherited permissions and give users a lower access to the field than they have for the record type. 
-            * The **Everyone with access to the record type can view** or **Only invited people can access** selection. You can either allow everyone with permissions to the workspace to view the field or give permissions only to individual entities. 
-    
-    For more information, see [Share fields](/help/quicksilver/planning/access/share-fields.md). 
-
-    </div>
--->
+  詳しくは、[ フィールドの共有](/help/quicksilver/planning/access/share-fields.md)を参照してください。
 
 * ビュー
 
@@ -204,9 +191,10 @@ The following are the levels of permissions for record types:
 
 * ユーザーがワークスペースで持っているよりも高い権限をレコードタイプに付与します。
 * ワークスペースのマネージャーに、レコードタイプに対する低い権限を付与します。
-* レコードタイプの権限からユーザーを削除して、レコードタイプまたはワークスペースに対する表示権限を削除します。
+* レコードタイプの権限からユーザーを削除して、レコードタイプまたはワークスペースに対する表示権限を削除します。\
+  <!--* <span class="preview">In the Preview environment, you can give specific users permissions to a record type, regardless of their permission to the workspace. They would be able to access the record type directly from a link or through the API.</span>-->
 
-次のシナリオが存在します。
+次のシナリオが存在します：<!--will this table change with manual permissions to "only invited users"??-->
 
 | ワークスペース権限 | レコードタイプの自動継承された権限 | 継承された権限がオフになっている場合に可能なレコードタイプの権限（手動で付与） |
 |--------|--------|-------------|
@@ -216,7 +204,7 @@ The following are the levels of permissions for record types:
 
 >[!NOTE]
 >
->レコードタイプから権限を削除しても、ユーザーは、ワークスペースから権限を削除しない限り、ワークスペースとすべてのレコードタイプに対する表示権限を保持します。
+>* レコードタイプから権限を削除しても、ユーザーはワークスペースから権限を削除しない限り、ワークスペースとすべてのレコードタイプに対する表示権限を保持します。
 
 ### レコードへの権限
 
