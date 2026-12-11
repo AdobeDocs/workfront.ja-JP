@@ -72,7 +72,7 @@ Work Agentを設定する際に、事前構築済みのAI Collaboratorを設定�
 
 **コラボレーターを追加** ページから事前構築済みのAI コラボレーターを有効にします。 **Adobe Native Collaborators**&#x200B;の下で、**審査担当者を依頼**&#x200B;または&#x200B;**CX Coworker**&#x200B;など、設定する共同作業者をクリックします。 一部の事前構築済みの共同作業者は、**すぐに使用できる**&#x200B;の下にリストされ、切り替えスイッチを使用してオンにします。
 
-詳細とトリガー領域の手順については、[ プレビュー環境での共同作業者の設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)を参照してください。
+詳細とトリガー領域の手順については、[&#x200B; プレビュー環境での共同作業者の設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)を参照してください。
 
 </div>
 
@@ -117,7 +117,7 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 要件：Workfront プロジェクトとWorkfront計画プロジェクトは、計画レコードに接続する必要があります。 実行するには、コンテキストサマライザーをトリガーする必要があります。
 
-詳しくは、[ コンテキストサマライザー](/help/quicksilver/ai-in-workfront/ai-collaborators/context-summarizer.md)を参照してください。
+詳しくは、[&#x200B; コンテキストサマライザー](/help/quicksilver/ai-in-workfront/ai-collaborators/context-summarizer.md)を参照してください。
 
 ### 制作スペシャリスト {#production-specialist}
 
@@ -125,7 +125,7 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 要件：ユーザーは、実稼動スペシャリストをタスクまたはイシューに割り当てる必要があります。
 
-詳しくは、[実稼動スペシャリスト ](/help/quicksilver/ai-in-workfront/ai-collaborators/production-specialist.md)を参照してください。
+詳しくは、[実稼動スペシャリスト &#x200B;](/help/quicksilver/ai-in-workfront/ai-collaborators/production-specialist.md)を参照してください。
 
 ### バージョン比較 {#version-comparer}
 
@@ -133,7 +133,7 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 要件：ドキュメントには複数のバージョンが必要です。
 
-詳しくは、[ バージョン比較](/help/quicksilver/ai-in-workfront/ai-collaborators/version-comparer.md)を参照してください。
+詳しくは、[&#x200B; バージョン比較](/help/quicksilver/ai-in-workfront/ai-collaborators/version-comparer.md)を参照してください。
 
 ### メタデータマネージャー {#metadata-manager}
 
@@ -141,7 +141,7 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 要件：ドキュメントをアップロードするときにメタデータマネージャーを使用できます。 ユーザーはツールバーからトリガーする必要があります。
 
-詳しくは、[ メタデータマネージャー](/help/quicksilver/ai-in-workfront/ai-collaborators/metadata-manager.md)を参照してください。
+詳しくは、[&#x200B; メタデータマネージャー](/help/quicksilver/ai-in-workfront/ai-collaborators/metadata-manager.md)を参照してください。
 
 </div>
 
