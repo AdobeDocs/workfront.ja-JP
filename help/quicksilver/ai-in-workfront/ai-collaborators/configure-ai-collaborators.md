@@ -17,7 +17,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
 workflow-type: tm+mt
 source-wordcount: '2674'
 ht-degree: 2%
@@ -55,7 +55,7 @@ AI共同作業者が使用するライセンスには請求されません。 �
 <!--
 becky check me: Added the next section to describe the new Add Collaborator page, based on screenshots. Please check:
 1. The page title (Add Collaborator) and the three group names: Custom Collaborators, Adobe Native Collaborators, Ready to use.
-2. The card names: Review agent, Project coordinator, Intake coordinator, CX Coworker. The Production environment sections still use the names AI Reviewer, Work Agent, and Project Coordinator. Confirm the terms to use for each environment. Work Agent is not a term in Preview, so the Preview sections do not use it.
+2. The card names: Review agent, Project coordinator, Request Reviewer, CX Coworker. The Production environment sections still use the names AI Reviewer, Work Agent, and Project Coordinator. Confirm the terms to use for each environment. Work Agent is not a term in Preview, so the Preview sections do not use it.
 5. Added Production environment and Preview environment sections to each procedure, because the new UI is in Preview only. Confirm the heading names and that the Production steps still match the product.
 3. The Ready to use collaborators: Metadata Manager, Production Specialist, Version Comparer, Context Summarizer. Confirm whether these are live and whether more display below the screenshot (for example, Resource PTO Detector).
 4. What the Ready to use toggle does (creates the collaborator? requires a name, access level, and groups?). The screenshot shows only On/Off toggles.
@@ -66,7 +66,7 @@ becky check me: Added the next section to describe the new Add Collaborator page
 プレビュー環境では、**共同作業者の追加** ページが、共同作業者の種類（レビュー担当者、作業担当者、プロジェクトコーディネーター）の選択に代わり、実稼動環境で使用される&#x200B;**続行**&#x200B;が続きます。 このページでは、オプションを次の領域に整理します。
 
 * **カスタムコラボレーター**：別のプラットフォームからエージェントを接続するか（**サードパーティのエージェントを接続**）、Adobe Agent Builderで構築したエージェントを接続します（**カスタムエージェントを接続**）。
-* **Adobe ネイティブ共同作業者**: Selectは、Adobeが提供する共同作業者の1人です：**担当者のレビュー**、**プロジェクトコーディネーター**、**受注コーディネーター**、または&#x200B;**CX Coworker**。 各カードには、共同作業者が行う作業の種類（レビュー、プロジェクト、タスク/イシューなど）が表示されます。
+* **Adobe ネイティブ共同作業者**: Selectは、Adobeが提供する共同作業者の1人です：**担当者のレビュー**、**プロジェクトコーディネーター**、**レビュアーの依頼**、または&#x200B;**CX Coworker**。 各カードには、共同作業者が行う作業の種類（レビュー、プロジェクト、タスク/イシューなど）が表示されます。
 * **使用する準備ができました**: Metadata Manager、Production Specialist、Version Comparer、Context Summarizerなどの事前定義済みの共同作業者を切り替えスイッチでオンにします。
 
 事前構築済みの共同作業者について詳しくは、[事前構築済みのAI共同作業者の設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)を参照してください。
@@ -84,7 +84,7 @@ becky check me: Added the next section to describe the new Add Collaborator page
  <tbody> 
   <tr> 
    <td>[!DNL Adobe Workfront] パッケージ</td> 
-   <td><p>Select、Prime、またはUltimate</p></td> 
+   <td><p>Select、Prime、Ultimate</p></td> 
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] ライセンス</td> 
@@ -185,7 +185,7 @@ AI レビュー担当者は、Workfrontブランド、つまりAdobe Brand Intel
    >グループ管理者の場合、このフィールドには管理者であるグループのみが表示されます。 グループ管理者は、少なくとも1つのグループを選択する必要があります。
 
 1. **エージェントのオリジンを選択**&#x200B;領域で、Adobe Nativeを使用するか、Copilotなどの共通プラットフォームで作成されたエージェントを接続するか、カスタムエージェントを使用するかを選択します。
-1. （条件付き）Adobe Nativeを選択する場合は、使用する共同作業者（CX Enterprise Coworker共同作業者または受注コーディネーターなどの事前構築済みのAI共同作業者）を選択します。 説明を含む事前構築済みの共同作業者について詳しくは、[事前構築済みのAI共同作業者の設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)を参照してください。
+1. （条件付き）Adobe Nativeを選択する場合は、使用する共同作業者（CX Enterprise Coworker共同作業者またはリクエストレビュアーなどの事前構築済みのAI共同作業者）を選択します。 説明を含む事前構築済みの共同作業者について詳しくは、[事前構築済みのAI共同作業者の設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)を参照してください。
 
    >[!NOTE]
    >
@@ -224,7 +224,7 @@ AI レビュー担当者は、Workfrontブランド、つまりAdobe Brand Intel
 
    * Copilot Studio、Claude、OpenAI、IBM、Writerなどのプラットフォームからエージェントを接続するには、**カスタムコラボレーター**&#x200B;の下で、**サードパーティのエージェントを接続**&#x200B;をクリックします。
    * Adobe Agent Builderで構築したエージェントを接続するには、**カスタムコラボレーター**&#x200B;の下の「**カスタムエージェントを接続**」をクリックします。
-   * Adobeが提供する共同作業者を使用するには、**Adobe Native Collaborators**&#x200B;で、**CX Coworker**&#x200B;または&#x200B;**受注コーディネーター**&#x200B;をクリックします。
+   * Adobeが提供する共同作業者を使用するには、**Adobe Native Collaborators**&#x200B;の下で、**CX Coworker**&#x200B;または&#x200B;**審査担当者の依頼**&#x200B;をクリックします。
 
 1. 「AI共同作業者の名前」フィールドに、共同作業者の名前を入力します。 これは、タスクで使用可能な担当者のリストに表示される名前です。
 1. 「AI共同作業者の説明」フィールドに、共同作業者の目的または実行するアクションの説明を入力します。

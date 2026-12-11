@@ -5,7 +5,7 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
 workflow-type: tm+mt
 source-wordcount: '2796'
 ht-degree: 9%
@@ -238,9 +238,9 @@ ht-degree: 9%
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">受注コーディネーターの事前定義済みAI Collaboratorの設定</a></p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">審査担当者を依頼する事前構築済みのAI Collaboratorの設定</a></p>
                 <p>[!BADGE Concurrent release]{type=Neutral}</p>
-                <p>管理者は、AI共同作業者として事前に構築された受注コーディネーターを作業エージェントとして設定し、問題が見つからない、不明確な、または一貫性のない情報をチェックできるようになりました。</p>
+                <p>管理者は、事前に構築されたAI共同作業者であるリクエストレビュアーを作業エージェントとして設定し、問題が見つからない、不明確な、または一貫性のない情報をチェックできるようになりました。</p>
             </td>
             <td><p>2026年11月12日（PT）</p></td>
             <td><p>2026年11月12日（PT）</p></td>
