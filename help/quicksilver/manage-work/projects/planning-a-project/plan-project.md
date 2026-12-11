@@ -64,7 +64,7 @@ ht-degree: 75%
 
 プロジェクトの作成について詳しくは、[プロジェクトの作成](../../../manage-work/projects/create-projects/create-project.md)の記事を参照してください。
 
-プロジェクト要求の作成について詳しくは、[ プロジェクトの要求](/help/quicksilver/manage-work/projects/create-projects/request-project.md)を参照してください。
+プロジェクト要求の作成について詳しくは、[&#x200B; プロジェクトの要求](/help/quicksilver/manage-work/projects/create-projects/request-project.md)を参照してください。
 
 プロジェクトを計画する前に、次の質問について検討します。
 
@@ -117,7 +117,7 @@ Workfront インスタンスで複数のスケジュールを作成し、すべ�
 プロジェクトの主な目標を決定し、プロジェクトが追求する価値があると判断した後、各目標のタイムラインを計算する必要があります。 各目標は、プロジェクトのタスクの 1 つになることができます。
 
 これは、目標を優先し、それに応じて作業分割構造を計画するのに役立ちます。 作業分割構造は、プロジェクトのタイムラインを定義します。\
-プロジェクトでのタスクの作成について詳しくは、この記事の「[ タスクを定義](#define-tasks)」の節を参照してください。
+プロジェクトでのタスクの作成について詳しくは、この記事の「[&#x200B; タスクを定義](#define-tasks)」の節を参照してください。
 
 プロジェクトのタイムラインを構築する際は、次の点に注意してください。
 
@@ -194,11 +194,11 @@ Workfront インスタンスで複数のスケジュールを作成し、すべ�
 
   はいの場合は、この情報を保存できるプロジェクトまたはタスク用のカスタムフォームを作成します。
 
-  カスタムフォームの作成について詳しくは、[ カスタムフォームの作成](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)を参照してください。
+  カスタムフォームの作成について詳しくは、[&#x200B; カスタムフォームの作成](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)を参照してください。
 
 * プロセスを文書化する必要がありますか？また、日常業務の一部であるアセットを使用したり、プロジェクトの解決策を決定したりする必要がありますか？ はい場合は、ドキュメントを保存するシステムを作成します。
 
-  詳しくは、[文書：記事インデックス ](/help/quicksilver/documents/documents-overview.md)を参照してください。
+  詳しくは、[文書：記事インデックス &#x200B;](/help/quicksilver/documents/documents-overview.md)を参照してください。
 
 * プロジェクトの作業を続行する前に承認する必要がある承認チェックポイントはありますか。 「はい」の場合は、プロジェクトの構築中に使用できるプロジェクトやタスクの承認プロセスを作成し、作業を続行する前に承認する必要があるドキュメントやプルーフを調べます。
 
@@ -206,4 +206,4 @@ Workfront インスタンスで複数のスケジュールを作成し、すべ�
 
   * [作業項目の承認プロセスの作成](../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md)
   * [作業のレビューと承認](/help/quicksilver/review-and-approve-work/review-and-approve-work.md)
-  * [ ドキュメント承認で利用できる機能](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/asset-review-and-approval.md)
+  * [&#x200B; ドキュメント承認で利用できる機能](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/asset-review-and-approval.md)
