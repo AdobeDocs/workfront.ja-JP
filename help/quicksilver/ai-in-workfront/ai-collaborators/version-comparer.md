@@ -6,10 +6,10 @@ description: あらかじめ構築されたAI CollaboratorであるVersion Compa
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
 workflow-type: tm+mt
-source-wordcount: '347'
-ht-degree: 8%
+source-wordcount: '366'
+ht-degree: 7%
 ---
 # バージョン比較
 
@@ -29,7 +29,7 @@ ht-degree: 8%
  <tbody> 
   <tr> 
    <td>[!DNL Adobe Workfront] パッケージ</td> 
-   <td><p>Select、Prime、またはUltimate</p></td> 
+   <td><p>Select、Prime、Ultimate</p></td> 
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] ライセンス</td> 
@@ -50,6 +50,7 @@ ht-degree: 8%
 
 * バージョン比較を使用するには、Workfront管理者がバージョン比較を有効にする必要があります。
 * 組織は、新しいドキュメント エクスペリエンスを使用する必要があります。 詳しくは、[Adobe クラウドストレージの概要](/help/quicksilver/review-and-approve-work/esm-overview.md)を参照してください。
+* Adobe CX Coworkerを有効にする必要があります。 詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)を参照してください。
 * バージョン比較で使用される操作を実行するには、十分なCX Enterprise Coworker クレジットが必要です。
 
 ## バージョン比較の設定
@@ -64,7 +65,7 @@ ht-degree: 8%
 1. 画面の右上隅にある「**新しい共同作業者**」をクリックします。
 1. **共同作業者を追加** ページの&#x200B;**使用の準備完了**&#x200B;領域で、**バージョン比較**&#x200B;切り替えをオンにします。
 
-共同作業者の追加ページについて詳しくは、[&#x200B; プレビュー環境での共同作業者の設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)を参照してください。
+共同作業者の追加ページについて詳しくは、[ プレビュー環境での共同作業者の設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)を参照してください。
 
 ## バージョン比較の使用
 

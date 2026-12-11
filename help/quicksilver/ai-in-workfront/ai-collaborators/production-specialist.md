@@ -6,9 +6,9 @@ description: あらかじめ構築されたAI コラボレーターであるプ�
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
 workflow-type: tm+mt
-source-wordcount: '430'
+source-wordcount: '461'
 ht-degree: 8%
 ---
 # 制作スペシャリスト
@@ -48,8 +48,14 @@ ht-degree: 8%
 
 ## 前提条件
 
+<!--
+becky check me: Added the Firefly entitlement and credits and Coworker prerequisites from the Slack thread in #ai-collaborators (Dec 11). Confirm the wording of "Firefly entitlement and credits", which is not used elsewhere in the docs.
+-->
+
 * 実稼動スペシャリストを使用するには、Workfront管理者が実稼動スペシャリストを有効にする必要があります。
 * 組織は、新しいドキュメント エクスペリエンスを使用する必要があります。 詳しくは、[Adobe クラウドストレージの概要](/help/quicksilver/review-and-approve-work/esm-overview.md)を参照してください。
+* お客様の組織は、Adobe Fireflyの使用権限とAdobe Firefly クレジットを持っている必要があります。
+* Adobe CX Coworkerを有効にする必要があります。 詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)を参照してください。
 * 実稼動スペシャリストが使用するオペレーションを実行するには、十分なCX Enterprise Coworker クレジットが必要です。
 
 ## 実稼動スペシャリストの設定
@@ -62,7 +68,7 @@ ht-degree: 8%
 1. 画面の右上隅にある「**新しい共同作業者**」をクリックします。
 1. **コラボレーターを追加** ページの&#x200B;**使用の準備完了**&#x200B;領域で、**実稼動スペシャリスト**&#x200B;の切り替えをオンにします。
 
-共同作業者の追加ページについて詳しくは、[&#x200B; プレビュー環境での共同作業者の設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)を参照してください。
+共同作業者の追加ページについて詳しくは、[ プレビュー環境での共同作業者の設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)を参照してください。
 
 ## 実稼動スペシャリストの使用
 
