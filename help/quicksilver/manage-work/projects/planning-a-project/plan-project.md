@@ -37,11 +37,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 55a9d9feae8cc1128e3427a8874414ba734dd467
 workflow-type: tm+mt
-source-wordcount: 1676
+source-wordcount: '1676'
 ht-degree: 75%
-
 ---
-
 # プロジェクトの概要の計画
 
 <!--Audited: 12/2025-->
@@ -66,7 +64,7 @@ ht-degree: 75%
 
 プロジェクトの作成について詳しくは、[プロジェクトの作成](../../../manage-work/projects/create-projects/create-project.md)の記事を参照してください。
 
-プロジェクト要求の作成について詳しくは、[&#x200B; プロジェクトの要求](/help/quicksilver/manage-work/projects/create-projects/request-project.md)を参照してください。
+プロジェクト要求の作成について詳しくは、[ プロジェクトの要求](/help/quicksilver/manage-work/projects/create-projects/request-project.md)を参照してください。
 
 プロジェクトを計画する前に、次の質問について検討します。
 
@@ -119,11 +117,11 @@ Workfront インスタンスで複数のスケジュールを作成し、すべ�
 プロジェクトの主な目標を決定し、プロジェクトが追求する価値があると判断した後、各目標のタイムラインを計算する必要があります。 各目標は、プロジェクトのタスクの 1 つになることができます。
 
 これは、目標を優先し、それに応じて作業分割構造を計画するのに役立ちます。 作業分割構造は、プロジェクトのタイムラインを定義します。\
-プロジェクトでのタスクの作成について詳しくは、この記事の「[&#x200B; タスクを定義](#define-tasks)」の節を参照してください。
+プロジェクトでのタスクの作成について詳しくは、この記事の「[ タスクを定義](#define-tasks)」の節を参照してください。
 
 プロジェクトのタイムラインを構築する際は、次の点に注意してください。
 
-* より大きな目標を子タスクに分類し、開始日と終了日を定義します。
+* より大きな目標を子タスクに分割し、開始日と終了日を定義します。
 * タスクを個人またはチームに割り当て、その遂行の責任を誰が負うかを把握します。 タスクを担当業務に割り当てることができますが、タスクに割り当てることができる担当者がわからない場合は、プロジェクトの最初の計画フェーズにのみ割り当てることができます。 プロジェクトの開始後、担当業務をユーザーまたはチームの割り当てに置き換えることをお勧めします。
 * 目標が他の目標との依存関係を持っているかどうかを判断します。
 
@@ -175,11 +173,11 @@ Workfront インスタンスで複数のスケジュールを作成し、すべ�
 * 各タスクの完了を担当するユーザーまたはチームに各タスクを割り当てます。
 * タスクに割り当てるユーザーの可用性を確認します。 割り当てられたタスクを完了できるように、ユーザーが作業可能で、割り当て超過になっていないことを確認します。 ユーザーの割り当てが超過している場合や、スケジュールに休暇の予定がある場合は、次のいずれかを考慮します。
 
-   * 各タスクの予定時間数を短縮します。
-   * タスクに割り当てられた時間内にタスクを完了できるよう、タスクにユーザーを追加します。
-   * 他の制約を持たない使用可能なユーザーにタスクを再割り当てします。\
-     プロジェクトリソースの計画について詳しくは、[リソース計画：記事インデックス](../../../resource-mgmt/resource-planning/resource-planning-overview.md)を参照してください。\
-     プロジェクトで作業を達成するリソースのスケジュール設定について詳しくは、[ワークロードバランサーの概要](../../../resource-mgmt/workload-balancer/overview-workload-balancer.md)を参照してください。
+  * 各タスクの予定時間数を短縮します。
+  * タスクに割り当てられた時間内にタスクを完了できるよう、タスクにユーザーを追加します。
+  * 他の制約を持たない使用可能なユーザーにタスクを再割り当てします。\
+    プロジェクトリソースの計画について詳しくは、[リソース計画：記事インデックス](../../../resource-mgmt/resource-planning/resource-planning-overview.md)を参照してください。\
+    プロジェクトで作業を達成するリソースのスケジュール設定について詳しくは、[ワークロードバランサーの概要](../../../resource-mgmt/workload-balancer/overview-workload-balancer.md)を参照してください。
 
 ## プロジェクトの計画に必要な追加情報を管理 {#manage-additional-information-needed-for-planning-the-project}
 
@@ -196,16 +194,16 @@ Workfront インスタンスで複数のスケジュールを作成し、すべ�
 
   はいの場合は、この情報を保存できるプロジェクトまたはタスク用のカスタムフォームを作成します。
 
-  カスタムフォームの作成について詳しくは、[&#x200B; カスタムフォームの作成](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)を参照してください。
+  カスタムフォームの作成について詳しくは、[ カスタムフォームの作成](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)を参照してください。
 
 * プロセスを文書化する必要がありますか？また、日常業務の一部であるアセットを使用したり、プロジェクトの解決策を決定したりする必要がありますか？ はい場合は、ドキュメントを保存するシステムを作成します。
 
-  詳しくは、[文書：記事インデックス &#x200B;](/help/quicksilver/documents/documents-overview.md)を参照してください。
+  詳しくは、[文書：記事インデックス ](/help/quicksilver/documents/documents-overview.md)を参照してください。
 
 * プロジェクトの作業を続行する前に承認する必要がある承認チェックポイントはありますか。 「はい」の場合は、プロジェクトの構築中に使用できるプロジェクトやタスクの承認プロセスを作成し、作業を続行する前に承認する必要があるドキュメントやプルーフを調べます。
 
   承認について詳しくは、次の記事を参照してください。
 
-   * [作業項目の承認プロセスの作成](../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md)
-   * [作業のレビューと承認](/help/quicksilver/review-and-approve-work/review-and-approve-work.md)
-   * [&#x200B; ドキュメント承認で利用できる機能](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/asset-review-and-approval.md)
+  * [作業項目の承認プロセスの作成](../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md)
+  * [作業のレビューと承認](/help/quicksilver/review-and-approve-work/review-and-approve-work.md)
+  * [ ドキュメント承認で利用できる機能](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/asset-review-and-approval.md)

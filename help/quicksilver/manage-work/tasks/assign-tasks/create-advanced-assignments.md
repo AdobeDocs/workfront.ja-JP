@@ -38,11 +38,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 1e6380b0422efdd98449ab1e74cadb4f330917f1
 workflow-type: tm+mt
-source-wordcount: 3361
-ht-degree: 32%
-
+source-wordcount: '3507'
+ht-degree: 31%
 ---
-
 # 高度な割り当てを作成
 
 <!-- Audited: 11/2025-->
@@ -117,7 +115,7 @@ Workfront の次の領域でも、高度な割り当てをおこなうことが�
 * リストとレポート（割り当てフィールドがビューに表示されている場合）。
 * タスクの編集時の「割り当て」セクション。
 
-。 詳しくは、[&#x200B; タスクの編集](../../../manage-work/tasks/manage-tasks/edit-tasks.md)を参照してください。<!--When we remove the old/ new experience: take this bullet out completely; in the new Edit Task experience, this is no longer possible-->
+。 詳しくは、[ タスクの編集](../../../manage-work/tasks/manage-tasks/edit-tasks.md)を参照してください。<!--When we remove the old/ new experience: take this bullet out completely; in the new Edit Task experience, this is no longer possible-->
 * 割り当て領域のタスクまたはイシューのヘッダー。
 * ワークロードバランサー内 （詳しくは、[ワークロードバランサーを使用した手動による作業の割り当て](../../../resource-mgmt/workload-balancer/assign-work-in-workload-balancer-manually.md)を参照してください）
 
@@ -129,7 +127,7 @@ Workfront の次の領域でも、高度な割り当てをおこなうことが�
 
 >[!NOTE]
 >
->古い高度な割り当てエクスペリエンスがデフォルトです。「詳細割り当て」ウィンドウの右上にあるボタンを使用して、新しいエクスペリエンスを手動でオンにする必要があります。
+>古い高度な割り当てエクスペリエンスがデフォルトです。 「詳細割り当て」ウィンドウの右上にあるボタンを使用して、新しいエクスペリエンスを手動でオンにする必要があります。
 >古いエクスペリエンスについて詳しくは、この記事の「[他のすべてのパッケージの高度な割り当てを作成](#create-advanced-assignments-for-all-other-packages)」の節を参照してください。
 
 1. タスクを割り当てるプロジェクトに移動します。
@@ -137,8 +135,8 @@ Workfront の次の領域でも、高度な割り当てをおこなうことが�
 
    >[!TIP]
    >
-   >タスクリストで直接高度な割り当てをおこなうことができます。タスクと同じ行の&#x200B;**割り当て** フィールド内をクリックし、リストの下部にある&#x200B;**詳細**、または割り当てボックスの右上隅にある&#x200B;**人物アイコン**&#x200B;をクリックして、「詳細な割り当て」ウィンドウを開きます。手順5にスキップして、高度な割り当ての作成を続行します。
-   >![詳細または人物アイコンをクリック &#x200B;](assets/access-aa-from-lists.png)
+   >タスクリストで直接高度な割り当てをおこなうことができます。 タスクと同じ行の&#x200B;**割り当て** フィールド内をクリックし、リストの下部にある&#x200B;**詳細**、または割り当てボックスの右上隅にある&#x200B;**人物アイコン**をクリックして、「詳細な割り当て」ウィンドウを開きます。 高度な割り当ての作成を続行するには、手順 5 に進んでください。
+   >![詳細または人物アイコンをクリック ](assets/access-aa-from-lists.png)
 
 1. タスクのヘッダーの「**割り当て**」フィールドで「**割り当て**」をクリックします
 
@@ -148,25 +146,25 @@ Workfront の次の領域でも、高度な割り当てをおこなうことが�
 
 1. 「**詳細**」をクリックします。
 
-   ![詳細をクリック &#x200B;](assets/assignments-from-task-header-0825.png)
+   ![詳細をクリック ](assets/assignments-from-task-header-0825.png)
 
    「詳細割り当て」ウィンドウが開きます。
 
-   ![高度な割り当てウィンドウ &#x200B;](assets/advanced-assignments-031826.png)
+   ![高度な割り当てウィンドウ ](assets/advanced-assignments-031826.png)
 
 1. 必要に応じて、タスク期間の情報を確認します。 これらのフィールドはすべて高度な割り当てからの表示専用であり、タスクで更新できます。
 
-   タスク期間、期間タイプ、時間単位、予定時間数について詳しくは、[&#x200B; タスク期間と期間タイプの概要](/help/quicksilver/manage-work/tasks/taskdurtn/task-duration-and-duration-type.md)を参照してください。
+   タスク期間、期間タイプ、時間単位、予定時間数について詳しくは、[ タスク期間と期間タイプの概要](/help/quicksilver/manage-work/tasks/taskdurtn/task-duration-and-duration-type.md)を参照してください。
 
    >[!NOTE]
    >
-   >表示するデータ列が表示されない場合は、追加できます。 以下の高度な割り当てリスト [&#128279;](#add-and-remove-columns-on-the-advanced-assignments-list)の列の追加と削除を参照してください。
+   >表示するデータ列が表示されない場合は、追加できます。 以下の高度な割り当てリスト ](#add-and-remove-columns-on-the-advanced-assignments-list)の[列の追加と削除を参照してください。
 
-1. （オプション）割り当てを表示するには、**時間**、**FTE**&#x200B;または&#x200B;**パーセンテージ**&#x200B;を選択します。
+1. （オプション）割り当てを表示するためのSelect **時間**、**FTE**、または&#x200B;**パーセンテージ**。
 
    ユーザーが割り当てられている時間を、計画時間、キャパシティに対する割合、またはFTE （フルタイム当量、0 ～ 1 スケール）で確認できます。 デフォルト設定は時間数です。
 
-   FTEについて詳しくは、[&#x200B; リソース管理の環境設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-resource-mgmt-preferences.md)を参照してください。
+   FTEについて詳しくは、[ リソース管理の環境設定](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-resource-mgmt-preferences.md)を参照してください。
 
 1. タスクに割り当てを追加するには、**新しい行**&#x200B;をクリックします。
 
@@ -221,7 +219,7 @@ Workfront の次の領域でも、高度な割り当てをおこなうことが�
 
    >[!IMPORTANT]
    >
-   >Workfront 管理者またはグループ管理者がプロジェクトの環境設定をどのように指定したかに応じて、複数のユーザーがタスクに割り当てられている場合、Workfront はタスク所有者のスケジュールを使用してタスクのタイムラインを計算する場合があります。 複数のタスク担当者について詳しくは、記事[&#x200B; タスクの割り当て](../../../manage-work/tasks/assign-tasks/assign-tasks.md)の「[担当業務、チーム、ユーザーへの複数の割り当てに関する考慮事項](/help/quicksilver/manage-work/tasks/assign-tasks/assign-tasks.md#considerations-for-multiple-assignments-to-job-roles-teams-and-users)」を参照してください。
+   >Workfront 管理者またはグループ管理者がプロジェクトの環境設定をどのように指定したかに応じて、複数のユーザーがタスクに割り当てられている場合、Workfront はタスク所有者のスケジュールを使用してタスクのタイムラインを計算する場合があります。 複数のタスク担当者について詳しくは、記事[ タスクの割り当て](../../../manage-work/tasks/assign-tasks/assign-tasks.md)の「[担当業務、チーム、ユーザーへの複数の割り当てに関する考慮事項](/help/quicksilver/manage-work/tasks/assign-tasks/assign-tasks.md#considerations-for-multiple-assignments-to-job-roles-teams-and-users)」を参照してください。
 
 1. 「**担当者**」列で、ユーザーごとに次の情報を指定します。
 
@@ -241,7 +239,7 @@ Workfront の次の領域でも、高度な割り当てをおこなうことが�
      >
      >タスクの割り当ての配分を手動で変更すると、タスクの予定時間数がそれに応じて更新される場合があります。 タスクに割り当てられたチームの割り当てを手動で変更することはできません。 詳しくは、[計画時間の概要](/help/quicksilver/manage-work/tasks/task-information/planned-hours.md)記事内の[ユーザー割り当て管理時のタスクの予定時間数の更新](/help/quicksilver/manage-work/tasks/task-information/planned-hours.md#update-task-planned-hours-when-managing-user-allocations)の節を参照してください。
 
-   * **属性**: ユーザーで使用可能なすべての属性が、属性フィールドに表示されます。 管理者は属性を設定し、属性をユーザープロファイルに追加するか、レートカードの担当業務に関連付けます。 詳しくは、[&#x200B; レート属性の定義](/help/quicksilver/administration-and-setup/manage-enterprise-operations/define-rate-attributes.md)および[&#x200B; ユーザーのプロファイルの編集](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md)を参照してください。
+   * **属性**: ユーザーで使用可能なすべての属性が、属性フィールドに表示されます。 管理者は属性を設定し、属性をユーザープロファイルに追加するか、レートカードの担当業務に関連付けます。 詳しくは、[ レート属性の定義](/help/quicksilver/administration-and-setup/manage-enterprise-operations/define-rate-attributes.md)および[ ユーザーのプロファイルの編集](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md)を参照してください。
 
      属性は現在、ユーザー割り当てでは読み取り専用です。 担当業務に対して編集できます。
 
@@ -249,7 +247,7 @@ Workfront の次の領域でも、高度な割り当てをおこなうことが�
 
    * （オプション） **請求率**：請求率は、レートカードなど、システムの他の領域から取得できます。 詳しくは、[収益とコスト階層の概要](/help/quicksilver/manage-work/projects/project-finances/overview-revenue-cost-hierarchy.md)を参照してください。 このフィールドでは、この特定の割り当ての請求レートを手動で上書きできます。また、収益の計算では、ユーザーのその他のすべてのレートが上書きされます。
    * （オプション） **コスト率**：コスト率は、システムの他の領域から取得できます。 詳しくは、[収益とコスト階層の概要](/help/quicksilver/manage-work/projects/project-finances/overview-revenue-cost-hierarchy.md)を参照してください。 このフィールドでは、この特定の割り当てのコストレートを手動で上書きできます。また、コスト計算でユーザーのその他のすべてのレートを上書きします。
-   * **は請求可能です**：財務計算に割り当てを含めるには、このオプションを選択します。 財務計算から割り当てを除外するには、このオプションをオフにします。
+   * **は請求可能です**：財務計算に割り当てを含めるには、このオプションをSelectします。 財務計算から割り当てを除外するには、このオプションをオフにします。
 
      このフィールドは、タスクに収益タイプがある場合、すべての割り当てに対してデフォルトでオンになっています。
 
@@ -265,7 +263,7 @@ Workfront の次の領域でも、高度な割り当てをおこなうことが�
 
    ![高度な割り当て列マネージャー](assets/aa-column-manager.png)
 
-1. 追加するフィールドのタイプを選択するには、「**プロパティ**」タブまたは「**KPI**」タブを選択します。
+1. 「**プロパティ**」タブまたは「**KPI**」タブをSelectして、追加するフィールドのタイプを選択します。
 
    場所やコストセンターなどのプロパティは、コンテクスト情報を提供します。 収益やコストなどの時間段階のKPIは、期間ごとの値を示します。
 
@@ -296,16 +294,16 @@ Workfront の次の領域でも、高度な割り当てをおこなうことが�
 1. 詳細検索ウィンドウを開くには、次のいずれかの操作を行います。
 
    * 「詳細割り当て」ウィンドウの右上にある「**詳細検索**」をクリックします。
-   * 割り当て行を選択し、詳細割り当てウィンドウの下部にあるアクションバーの&#x200B;**詳細検索**&#x200B;をクリックします。 これにより、特定の割り当てに自動的に適用されるフィルターを含む高度な検索が開きます。
+   * 割り当て行をSelectし、詳細割り当てウィンドウの下部にあるアクションバーの&#x200B;**詳細検索**&#x200B;をクリックします。 これにより、特定の割り当てに自動的に適用されるフィルターを含む高度な検索が開きます。
 
-1. 詳細検索ウィンドウの「ユーザー」タブまたは「担当業務」タブを選択します。
+1. 詳細検索ウィンドウの「ユーザー」タブまたは「担当業務」タブをSelectします。
 1. 必要に応じてフィルターを適用します。
 
    1. リストの上にある&#x200B;**フィルター**&#x200B;をクリックします。
    1. フィルターボックスで、**条件を追加**&#x200B;をクリックします。
-   1. フィルタリングするフィールドを選択します。
-   1. 「次のいずれかを持つ」、「次のいずれも持たない」、「次の前にある」、「次の後にある」などのフィルター修飾子を選択します。 修飾子オプションは、フィルタリングするフィールドのタイプによって異なります。
-   1. フィールドの値を選択します。 フィルタリングするフィールドタイプに応じて、リストから項目を選択するか、検索するか、カレンダーを使用して日付範囲を選択するように求められることがあります。
+   1. フィルターを適用するフィールドをSelectします。
+   1. Select フィルター修飾子（「次のいずれかを持つ」、「次のいずれかを持たない」、「次の前にある」、「次の後にある」など）。 修飾子オプションは、フィルタリングするフィールドのタイプによって異なります。
+   1. フィールド値をSelectします。 フィルタリングするフィールドタイプに応じて、リストから項目を選択するか、検索するか、カレンダーを使用して日付範囲を選択するように求められることがあります。
 
    フィルターは自動的にリストに適用されます。 フィルターについて詳しくは、[拡張リストの使用](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md)を参照してください。
 
@@ -313,8 +311,8 @@ Workfront の次の領域でも、高度な割り当てをおこなうことが�
 
    担当業務の割り当てに一致するユーザーを検索する場合、完全一致（担当業務とすべての属性）のみが表示されます。
 
-1. **+**&#x200B;をクリックして、列をテーブルに追加します。 詳細については、[高度な割り当てリスト &#x200B;](#add-and-remove-columns-on-the-advanced-assignments-list)の列の追加と削除を参照してください。
-1. 1人以上のユーザーまたは担当業務を選択し、ウィンドウ下部のアクションバーで「**ユーザーを追加**」または「**役割を追加**」をクリックします。
+1. **+**&#x200B;をクリックして、列をテーブルに追加します。 詳細については、[高度な割り当てリスト ](#add-and-remove-columns-on-the-advanced-assignments-list)の列の追加と削除を参照してください。
+1. 1人以上のユーザーまたは担当業務をSelectし、ウィンドウ下部のアクションバーで「**ユーザーを追加**」または「**役割を追加**」をクリックします。
 
    割り当ては、「詳細割り当て」ウィンドウに追加されます。
 
@@ -336,7 +334,7 @@ Workfront の次の領域でも、高度な割り当てをおこなうことが�
 
 割り当てデータは、単一のユーザーまたは役割の日付によってのみ表示できます。
 
-1. ユーザーまたは役割のテーブル行を選択し、詳細割り当てウィンドウの下部にあるアクションバーの&#x200B;**日付で表示**&#x200B;をクリックします。
+1. ユーザーまたはロールのテーブル行をSelectし、詳細割り当てウィンドウの下部にあるアクションバーの&#x200B;**日付で表示**&#x200B;をクリックします。
 
    **日別に表示** ウィンドウが表示されます。 データは読み取り専用です。
 
@@ -355,8 +353,8 @@ Workfront の次の領域でも、高度な割り当てをおこなうことが�
 
    >[!TIP]
    >
-   >タスクまたはイシューのリストで直接高度な割り当てをおこなうことができます。タスクまたは問題と同じ行の&#x200B;**割り当て** フィールド内をクリックし、リストの下部にある&#x200B;**詳細**、または割り当てボックスの右上隅にある&#x200B;**人アイコン**&#x200B;をクリックして、「詳細な割り当て」ウィンドウを開きます。手順5にスキップして、高度な割り当ての作成を続行します。
-   >![詳細または人物アイコンをクリック &#x200B;](assets/access-aa-from-lists.png)
+   >タスクまたはイシューのリストで直接高度な割り当てをおこなうことができます。 タスクまたは問題と同じ行の&#x200B;**割り当て** フィールド内をクリックし、リストの下部にある&#x200B;**詳細**、または割り当てボックスの右上隅にある&#x200B;**人アイコン**をクリックして、「詳細な割り当て」ウィンドウを開きます。 高度な割り当ての作成を続行するには、手順 5 に進んでください。
+   >![詳細または人物アイコンをクリック ](assets/access-aa-from-lists.png)
 
 1. タスクまたはイシューのヘッダーにある&#x200B;**割り当て**&#x200B;フィールドの「**割り当て先**」をクリックします。
 
@@ -366,7 +364,7 @@ Workfront の次の領域でも、高度な割り当てをおこなうことが�
 
 1. 「**詳細**」をクリックします。
 
-   ![詳細をクリック &#x200B;](assets/assignments-from-task-header-0825.png)
+   ![詳細をクリック ](assets/assignments-from-task-header-0825.png)
 
 1. **ユーザー、役割、チームを検索** フィールドで、ユーザー、役割、またはチームの名前を入力し始め、ドロップダウンリストに表示されたら、名前をクリックします。
 
@@ -397,7 +395,7 @@ Workfront の次の領域でも、高度な割り当てをおこなうことが�
 
      >[!IMPORTANT]
      >
-     >Workfront 管理者またはグループ管理者がプロジェクトの環境設定をどのように指定したかに応じて、複数のユーザーがタスクに割り当てられている場合、Workfront はタスク所有者のスケジュールを使用してタスクのタイムラインを計算する場合があります。 複数のタスク担当者について詳しくは、記事[&#x200B; タスクの割り当て](../../../manage-work/tasks/assign-tasks/assign-tasks.md)の「[担当業務、チーム、ユーザーへの複数の割り当てに関する考慮事項](/help/quicksilver/manage-work/tasks/assign-tasks/assign-tasks.md#considerations-for-multiple-assignments-to-job-roles-teams-and-users)」を参照してください。
+     >Workfront 管理者またはグループ管理者がプロジェクトの環境設定をどのように指定したかに応じて、複数のユーザーがタスクに割り当てられている場合、Workfront はタスク所有者のスケジュールを使用してタスクのタイムラインを計算する場合があります。 複数のタスク担当者について詳しくは、記事[ タスクの割り当て](../../../manage-work/tasks/assign-tasks/assign-tasks.md)の「[担当業務、チーム、ユーザーへの複数の割り当てに関する考慮事項](/help/quicksilver/manage-work/tasks/assign-tasks/assign-tasks.md#considerations-for-multiple-assignments-to-job-roles-teams-and-users)」を参照してください。
 
    * **割り当て**: タスクの期間タイプが「シンプル」の場合、各ユーザーまたはジョブロールがタスクに割り当てる時間数を指定します。 各ユーザーに割り当てられたすべての時間の合計は、「配分」列の下部にある&#x200B;**予定時間数**&#x200B;フィールドの数値と等しくなります。 それ以外の場合はすべて、担当者がタスクや問題の解決に費やす時間（または割り当て）の割合を指定します。
 

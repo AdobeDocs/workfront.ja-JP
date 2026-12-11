@@ -34,11 +34,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
 workflow-type: tm+mt
-source-wordcount: 1755
+source-wordcount: '1755'
 ht-degree: 97%
-
 ---
-
 # プロジェクト内の作業分割構造の決定
 
 プロジェクトの作業分割構造（WBS）の定義は、プロジェクト計画の概要を最終的に示す一連のアクティビティです。 WBS は、プロジェクトの成果を管理可能な作業要素に分割し、これを使用して、マイルストーンを定義し作業の割り当てを整理することができます。

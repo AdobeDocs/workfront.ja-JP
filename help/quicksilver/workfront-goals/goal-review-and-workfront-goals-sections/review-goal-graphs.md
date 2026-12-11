@@ -28,11 +28,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 55a9d9feae8cc1128e3427a8874414ba734dd467
 workflow-type: tm+mt
-source-wordcount: 913
+source-wordcount: '913'
 ht-degree: 85%
-
 ---
-
 # グラフを確認して Adobe Workfront Goals の目標進捗の傾向を理解する
 
 <!--Audited for P&P only: 4/2025-->
@@ -186,7 +184,7 @@ Workfront Goals エリアが開きます。
 
 1. 左側のパネルで「**グラフ**」をクリックします。
 
-   ![左側のパネルのグラフ &#x200B;](assets/graphs-in-left-panel.png)
+   ![左側のパネルのグラフ ](assets/graphs-in-left-panel.png)
 
    「グラフ」セクションが表示されます。
 
@@ -205,7 +203,7 @@ Workfront Goals エリアが開きます。
 
 1. 以下の表の情報を確認し、目標のヘルスチャートを確認してください。
 
-   ![&#x200B; ゲージグラフ &#x200B;](assets/gauge-graph-wf-align-350x230.png)
+   ![ ゲージグラフ ](assets/gauge-graph-wf-align-350x230.png)
 
    | 目標の合計数 | チャートの下部にある数は、選択した期間内のすべての目標の数を、選択したすべてのステータスで示します。 |
    |---|---|
@@ -215,7 +213,7 @@ Workfront Goals エリアが開きます。
 
 1. 目標進捗チャートを確認する際に、以下の表の情報を確認してください。
 
-   ![折れ線グラフ &#x200B;](assets/line-graph-wf-align-350x161.png)
+   ![折れ線グラフ ](assets/line-graph-wf-align-350x161.png)
 
    <table style="table-layout:auto"> 
     <col> 
