@@ -70,7 +70,7 @@ ht-degree: 17%
 
 詳しくは、[優先度の概要](/help/quicksilver/workfront-basics/priorities/get-started-with-priorities.md)を参照してください
 
-[この機能のデモ動画を見る](https://video.tv.adobe.com/v/3434848/){target=_blank}
+[この機能のデモ動画を見る](https://video.tv.adobe.com/v/3510316?captions=jpn){target=_blank}
 
 ## 24.10での従来のHome エクスペリエンスの廃止
 

@@ -39,12 +39,12 @@ ht-degree: 99%
 [!DNL Adobe Workfront] は、本番環境の大規模なアップデートを定期的にリリースしています。 [!DNL Workfront] 管理者には、組織が [!DNL Workfront] 製品の新しいバージョンにスムーズに移行できるようにする機会があります。
 
 <!--
-[Watch a video about ways you can prepare for an [!DNL Adobe Workfront] quarterly release.](https://video.tv.adobe.com/v/3413544){target=_blank}
+[Watch a video about ways you can prepare for an [!DNL Adobe Workfront] quarterly release.](https://video.tv.adobe.com/v/3451249?captions=jpn){target=_blank}
 -->
 
 [!DNL Adobe Workfront] リリースの準備方法については、以下のビデオをご覧ください。
 
->[!VIDEO](https://video.tv.adobe.com/v/3413544/?quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3451249/?captions=jpn&quality=12)
 
 ## [!DNL Workfront] リリースプロセスを理解する
 
