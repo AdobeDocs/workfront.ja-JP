@@ -9,9 +9,9 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
 workflow-type: tm+mt
-source-wordcount: '1037'
+source-wordcount: '1049'
 ht-degree: 3%
 ---
 <!--
@@ -35,6 +35,13 @@ recommendations: noDisplay, noCatalog
 >
 >Workfront Workflow パッケージと一緒に購入した場合のAdobe Workfront Planningについて詳しくは、[Adobe Workfront Planningの基本を学ぶ](/help/quicksilver/planning/general/planning-overview.md)を参照してください。
 
+<!--
+<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
+
+<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+-->
+
+
 ここでは、スタンドアロン製品としてのAdobe Workfront Planningのライセンス、アクセスレベル、およびユーザー機能について説明します。
 
 ## Workfront計画パッケージ
@@ -48,7 +55,7 @@ recommendations: noDisplay, noCatalog
 次の表に、各パッケージに含まれる内容を示します。
 
 | プランニング機能 | 選択 | Prime | Ultimate |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | プランニング、オーケストレーション、キャンペーン管理 | ✓ | ✓ | ✓ |
 | 無制限のワークスペース | ✓ | ✓ | ✓ |
 | ワークスペースあたりのレコード数 | 25,000 | 500,000 | 1,000,000 |
@@ -99,22 +106,22 @@ this is not available for Planning STA:
 次の表に、スタンドアロン製品として購入した場合のWorkfront Planningの各ライセンスの種類とその機能を示します。
 
 | 機能/ライセンスタイプ | 計画管理者 | 計画標準 |
-|---|---|---|
+| --- | --- | --- |
 | アクセスレベルの説明 | 完全なシステムアクセス | ワークスペースとコンテンツを管理し |
 | メインメニューのプランニングエリア | ✔ | ✔ |
 | メインメニューのユーザーエリア | ✔ | 表示のみ |
 | メインメニューのリクエスト領域 | ✔ | ✔ |
-| メインメニューの設定領域 | ✔ |   |
+| メインメニューの設定領域 | ✔ | |
 | ワークスペースとそのコンテンツの管理 | ✔ | ✔ |
 | プランニングデータをチームと共有する | ✔ | ✔ |
 | リクエストの送信 | ✔ | ✔ |
-| ユーザーの作成または編集 | ✔ |   |
+| ユーザーの作成または編集 | ✔ | |
 | ユーザーリストの表示 | ✔ | 表示のみ |
-| 設定/チーム | ✔ |   |
-| 設定/別名でログイン | ✔ |   |
-| 設定/カスタム四半期 | ✔ |   |
-| 設定/システム/顧客情報 | ✔ |   |
-| 設定/システム/環境設定 | ✔ |   |
+| 設定/チーム | ✔ | |
+| 設定/別名でログイン | ✔ | |
+| 設定/カスタム四半期 | ✔ | |
+| 設定/システム/顧客情報 | ✔ | |
+| 設定/システム/環境設定 | ✔ | |
 
 ユーザーのアクセスレベルの割り当てについて詳しくは、[Adobe Workfront Planningのユーザーの管理をスタンドアロン製品](/help/quicksilver/planning/planning-sta/manage-users-in-planning-sta.md)を参照してください。
 
@@ -182,7 +189,11 @@ Planning Standardのアクセス・レベルを持つユーザーには、次の
 
 ## スタンドアロン製品としてのPlanningのアクセス・レベルの設定
 
-アクセス・レベルは、スタンドアロン製品としてPlanningを購入する際に組み込まれたもので、Planning ユーザー用に設定することはできません。
+<!--In the Production environment,--> アクセス・レベルは、スタンドアロン製品としてPlanningを購入する際に組み込まれたもので、Planning ユーザー用に設定することはできません。
+
+<!--
+<span class="preview">In the Preview environment, you can configure custom access levels for users which you can assign.</span>
+-->
 
 Planning管理者としてユーザーにアクセス・レベルを割り当てるには、次の手順に従います。
 
@@ -191,9 +202,9 @@ Planning管理者としてユーザーにアクセス・レベルを割り当て
   次のシナリオが存在します。
 
   * 管理者としてAdobe Consoleに追加されたユーザーは、Workfront PlanningでPlanning Administratorのアクセスレベルを受け取ります。
-  * Adobe Consoleに追加されたユーザーは、Workfront PlanningでPlanning Standardのアクセスレベルを割り当てることができます。 これは、Workfront Planningの新規ユーザーにスタンドアロン製品として割り当てることができる唯一のアクセスです。
+  * Adobe Consoleに追加されたユーザーは、Workfront Planningのアクセスレベルに割り当てられたPlanning Standard ライセンスを持つことができます。 これは、Workfront Planningの新規ユーザーにスタンドアロン製品として割り当てることができる唯一のライセンスです。
 
-詳しくは、[&#x200B; ユーザーの管理](/help/quicksilver/planning/planning-sta/manage-users-in-planning-sta.md)を参照してください。
+詳しくは、「[Adobe Workfront Planningのユーザーをスタンドアロン製品として管理する](/help/quicksilver/planning/planning-sta/manage-users-in-planning-sta.md)」を参照してください。
 
 ## スタンドアロン製品としてのWorkfront Planningでの権限の付与
 

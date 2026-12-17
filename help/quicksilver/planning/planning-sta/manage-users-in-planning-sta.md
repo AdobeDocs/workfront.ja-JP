@@ -19,9 +19,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
 workflow-type: tm+mt
-source-wordcount: '835'
+source-wordcount: '850'
 ht-degree: 1%
 ---
 
@@ -80,10 +80,27 @@ Workfront as a スタンドアロンパッケージに必要なアクセスに�
 
 Workfront Planningをスタンドアロン製品として使用する場合は、次の点を考慮してください。
 
+<!--* In the Production environment: modify indent here*******-->
+
 * Workfront Planningでは、アクセスレベルを作成または変更することはできません。 それらは事前設定されています。
 
-* Workfront製品の管理者としてAdobe Admin Consoleにユーザーを追加すると、ユーザーはWorkfront Planningでこのアクセスレベルに自動的に割り当てられ、そのアクセスレベルはPlanningで編集できません。
-* Planning Standardのアクセスレベルは、ユーザーをAdmin Consoleに追加した後にのみ、Planningのユーザーに割り当てることができます。 これは、ユーザーに手動で割り当てることができる唯一のアクセスレベルです。
+* ユーザーをAdobe Admin Consoleに追加すると、ユーザーはWorkfront Planningでこのアクセスレベルに自動的に割り当てられ、そのアクセスレベルはPlanningで編集できません。 ユーザーをAdobe Admin Console as a Administratorに追加すると、ユーザーは自動的にPlanningのSystem Administratorとして割り当てられます。
+* Planning Standardのアクセスレベルは、Admin Consoleにユーザーを追加した後にのみ、Planningのユーザーに割り当てることができます。 これは、ユーザーに手動で割り当てることができる唯一のアクセスレベルです。
+
+<!--
+<div class="preview">
+
+* In the Preview environment:
+
+    * You can configure and assign custom access levels in Workfront Planning. 
+
+    * After you add a user to the Adobe Admin Console, you can assign them a custom access level in Planning. 
+    * You can only assign a Planning Standard license to an access level in Planning. This is the only license available to assign to an access level in Planning when purchased as a standalone product. 
+
+        For information, see [Manage your instance of Adobe Workfront Planning as a standalone product](/help/quicksilver/planning/planning-sta/manage-planning-sta-instance.md). 
+
+</div>
+-->
 
 ## Workfront Planningのユーザーをスタンドアロン製品として管理する
 
@@ -113,7 +130,7 @@ Workfront Planningをスタンドアロン製品として使用する場合は�
    * **姓**: Admin Consoleに追加した名前と同じです。
    * **電子メールアドレス（ユーザー名）**:Admin Consoleに追加した電子メールと同じ電子メール。
    * **ユーザーがアクティブです**：ユーザーがアクティブであり、Workfront Planningにログインでき、レコードに割り当てることができることを示すには、設定をオンにします。
-   * **アクセスレベル**：管理者以外のユーザーのPlanning Standardを選択します。 それが唯一の選択肢です。
+   * **アクセスレベル**：管理者以外のユーザーのSelect Planning Standard。 それが唯一の選択肢です。
 
      >[!TIP]
      >
@@ -131,16 +148,16 @@ Workfront Planningをスタンドアロン製品として使用する場合は�
 1. （オプション）既存のユーザーを編集するには、次のいずれかの操作を行います。
 
    * リスト内のユーザー名にカーソルを合わせ、**詳細** メニュー![詳細メニュー](assets/more-menu.png) > **ユーザーの編集**&#x200B;をクリックします
-   * リストでユーザーを選択し、ページ下部の青いツールバーの「**ユーザーを編集**」をクリックします。
+   * リスト内のユーザーをSelectしてから、ページ下部にある青いツールバーの「**ユーザーを編集**」をクリックします。
 1. （オプション）ユーザーを削除するには、次のいずれかの操作を行います。
 
    * リスト内のユーザー名にカーソルを合わせ、**詳細** メニュー![詳細メニュー](assets/more-menu.png) > **ユーザーの削除**&#x200B;をクリックします
-   * リストでチームを選択し、ページ下部の青いツールバーの&#x200B;**ユーザーの削除**&#x200B;をクリックします
+   * リスト内のチームをSelectしてから、ページ下部にある青いツールバーの&#x200B;**Delete User**&#x200B;をクリックします
 1. 「**削除**」をクリックして確認します。
 1. （オプション）ユーザーを非アクティブ化するには、次のいずれかの操作を行います。
 
    * リスト内のユーザー名にカーソルを合わせ、**詳細** メニュー![詳細メニュー](assets/more-menu.png) > **非アクティブ化**&#x200B;をクリックします
-   * リストでチームを選択し、ページ下部の青いツールバーの&#x200B;**無効化**&#x200B;をクリックします
+   * リスト内のチームをSelectしてから、ページ下部にある青いツールバーの&#x200B;**無効化**&#x200B;をクリックします
 1. 「**非アクティブ化**」をクリックして確認します。
 
    作業履歴を保存するには、ユーザーを削除するのではなく、非アクティブにすることをお勧めします。
