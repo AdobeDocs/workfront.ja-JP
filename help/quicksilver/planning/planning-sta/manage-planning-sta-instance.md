@@ -96,7 +96,7 @@ Workfront Planningをスタンドアロン製品として設定することは�
 </tbody> 
 </table>
 
-Workfront as a スタンドアロンパッケージに必要なアクセスについて詳しくは、[ スタンドアロン製品としてのAdobe Workfront Planningに必要なアクセス ](/help/quicksilver/planning/planning-sta/access-needed-for-planning-sta.md)を参照してください。
+Workfront as a スタンドアロンパッケージに必要なアクセスについて詳しくは、[&#x200B; スタンドアロン製品としてのAdobe Workfront Planningに必要なアクセス &#x200B;](/help/quicksilver/planning/planning-sta/access-needed-for-planning-sta.md)を参照してください。
 +++    
 
 ## 別のユーザーとしてのログイン
@@ -106,7 +106,7 @@ Planning管理者は、別のユーザーとしてログインして、問題を
 別のユーザーとしてログインするには：
 
 1. Workfront Planningにシステム管理者としてログインします。
-1. **メインメニュー** アイコン ![ メインメニュー](assets/main-menu-shell.png)をクリックします。
+1. **メインメニュー** アイコン ![&#x200B; メインメニュー](assets/main-menu-shell.png)をクリックします。
 1. 「**別名でログイン**」をクリックします。
 
 詳しくは、[別のユーザーとしてのログイン](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/log-in-as-another-user.md)を参照してください。
@@ -119,7 +119,7 @@ Planning管理者は、別のユーザーとしてログインして、問題を
 カスタム四半期、週、祝日およびイベントを設定するには：
 
 1. Workfront Planningにシステム管理者としてログインします。
-1. **メインメニュー** アイコン ![ メインメニュー](assets/main-menu-shell.png)をクリックします。
+1. **メインメニュー** アイコン ![&#x200B; メインメニュー](assets/main-menu-shell.png)をクリックします。
 1. 「**日付とイベント**」をクリックし、次のいずれかを選択します。
 
    * **カスタム四半期**：組織の四半期がカレンダー日以外の特定の基準（営業日や買い物日など）に基づいている場合は、カスタム四半期を作成することをお勧めします。
@@ -234,7 +234,7 @@ Adobe Workfront Planning製品の設定の一環として、設定の「顧客�
 Workfront Planningの「顧客情報」セクションの設定は、Workfrontでの設定と同様です。
 
 1. Workfront Planningにシステム管理者としてログインします。
-1. **メインメニュー** アイコン ![ メインメニュー](assets/main-menu-shell.png)をクリックします。
+1. **メインメニュー** アイコン ![&#x200B; メインメニュー](assets/main-menu-shell.png)をクリックします。
 1. 「**システム**」をクリックし、「**顧客情報**」をクリックします。
 
    詳しくは、[システムの基本情報の設定](/help/quicksilver/administration-and-setup/get-started-wf-administration/configure-basic-info.md)を参照してください。
@@ -251,8 +251,8 @@ Workfront計画中にシステム環境設定をスタンドアロン製品の�
 Workfront計画システム環境設定の設定は、Workfrontでの設定と同様です。
 
 1. Workfront Planningにシステム管理者としてログインします。
-1. **メインメニュー** アイコン ![ メインメニュー](assets/main-menu-shell.png)をクリックします。
+1. **メインメニュー** アイコン ![&#x200B; メインメニュー](assets/main-menu-shell.png)をクリックします。
 1. 「**システム**」をクリックし、「**環境設定**」をクリックします。
 
-   詳しくは、[ システム環境設定の設定](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md)を参照してください。
+   詳しくは、[&#x200B; システム環境設定の設定](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md)を参照してください。
 
