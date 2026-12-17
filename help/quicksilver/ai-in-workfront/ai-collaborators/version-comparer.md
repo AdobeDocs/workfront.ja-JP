@@ -1,21 +1,21 @@
 ---
 user-type: administrator
 product-area: system-administration;setup
-title: バージョン比較
-description: あらかじめ構築されたAI CollaboratorであるVersion Comparerが、ドキュメントの2つのバージョンとコメントを比較し、変更された内容の概要を表示する方法を説明します。
+title: バージョン比較機能
+description: ビルド済みのAI共同作業者であるバージョン比較機能が、ドキュメントの最新バージョンを以前のバージョンと比較し、変更内容の概要にコメントを追加する方法について説明します。
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '366'
-ht-degree: 7%
+source-wordcount: '378'
+ht-degree: 8%
 ---
-# バージョン比較
+# バージョン比較機能
 
 <div class="preview">このページに記載されている情報は、まだ一般に利用できない機能を指します。 すべてのユーザーのプレビュー環境でのみ使用できます。</div>
 
-バージョン比較機能は、あらかじめ用意されたAI共同作業機能で、ドキュメントの2つのバージョンを比較し、プロジェクトチームが手作業で違いを見つけることなく、より迅速にコンテンツを移動できるようにします。 変更された内容の簡単な概要をコメントします。
+バージョン比較機能は、あらかじめ用意されたAI共同作業機能で、ドキュメントの2つのバージョンを比較し、プロジェクトチームが手作業で違いを見つけることなく、より迅速にコンテンツを移動できるようにします。 最新のドキュメントのバージョンと以前のバージョンを比較し、コメントと変更の概要を示します。
 
 事前構築済みのAI コラボレーターについて詳しくは、[事前構築済みのAI コラボレーターの設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)を参照してください。
 
@@ -29,7 +29,7 @@ ht-degree: 7%
  <tbody> 
   <tr> 
    <td>[!DNL Adobe Workfront] パッケージ</td> 
-   <td><p>Select、Prime、Ultimate</p></td> 
+   <td><p>Select、Prime、またはUltimate</p></td> 
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] ライセンス</td> 

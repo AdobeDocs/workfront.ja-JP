@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '2796'
+source-wordcount: '2793'
 ht-degree: 9%
 ---
 
@@ -240,7 +240,7 @@ ht-degree: 9%
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">審査担当者を依頼する事前構築済みのAI Collaboratorの設定</a></p>
                 <p>[!BADGE Concurrent release]{type=Neutral}</p>
-                <p>管理者は、事前に構築されたAI共同作業者であるリクエストレビュアーを作業エージェントとして設定し、問題が見つからない、不明確な、または一貫性のない情報をチェックできるようになりました。</p>
+                <p>管理者は、事前に構築されたAI共同作業者であるリクエストレビュアーを作業エージェントとして設定し、情報が欠落したり、一貫性がなかったりする問題をチェックできるようになりました。</p>
             </td>
             <td><p>2026年11月12日（PT）</p></td>
             <td><p>2026年11月12日（PT）</p></td>
@@ -260,7 +260,7 @@ ht-degree: 9%
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Work Agents:Adobe ネイティブサポート</a></p>
                 <p>[!BADGE Concurrent release]{type=Neutral}</p>
-                <p>外部プラットフォームを設定したり、外部資格情報を入力したりすることなく、CX Enterprise Coworker Agent Orchestratorを搭載したCX Enterprise Coworker エージェントであるAdobe Collaboratorを使用する作業エージェントを作成できるようになりました。</p>
+                <p>外部プラットフォームを設定したり、外部の資格情報を入力したりすることなく、Adobe CX Enterprise Coworkerを使用して作業リクエストを処理するCX Enterprise Coworker共同作業者を使用する作業エージェントを作成できるようになりました。</p>
             </td>
             <td><p>2026年11月12日（PT）</p></td>
             <td><p>2026年11月12日（PT）</p></td>

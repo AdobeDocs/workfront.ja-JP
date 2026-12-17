@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: コンテキストサマライザー
-description: 事前構築済みのAI コラボレーターであるContext Summarizerが、Workfront計画レコードを要約し、その要約を接続されたWorkfront オブジェクトの更新として投稿する方法を説明します。
+description: 事前構築済みのAI コラボレーターであるContext Summarizerが、Workfront プランニングレコードへの変更を要約し、そのレコードの接続されたプロジェクトに要約を投稿する方法を説明します。
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '388'
+source-wordcount: '386'
 ht-degree: 11%
 ---
 # コンテキストサマライザー
 
 <div class="preview">このページに記載されている情報は、まだ一般に利用できない機能を指します。 すべてのユーザーのプレビュー環境でのみ使用できます。</div>
 
-コンテキストサマライザーは、Workfront計画レコードを要約し、その要約を接続されたWorkfront オブジェクトに更新として投稿する事前構築済みのAI コラボレーターです。 プランニング レコードを集計するたびに、接続されたオブジェクトは、変更に関する更新を受け取ります。 これにより、Workfront PlanningとWorkfrontの間でコンテキストが失われないように、概要データが下流に流れるようにします。
+コンテキストサマライザーは、Workfront計画レコードへの変更を要約し、そのレコードの接続されたプロジェクトに要約を投稿する、事前構築済みのAI コラボレーターです。 プランニング レコードを集計するたびに、接続されたオブジェクトは、変更に関する更新を受け取ります。 これにより、Workfront PlanningとWorkfrontの間でコンテキストが失われないように、概要データが下流に流れるようにします。
 
 事前構築済みのAI コラボレーターについて詳しくは、[事前構築済みのAI コラボレーターの設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)を参照してください。
 
