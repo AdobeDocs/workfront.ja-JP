@@ -74,7 +74,7 @@ ht-degree: 5%
    >
    >リクエストレビュアーに外部プラットフォームの資格情報を指定する必要はありません。 オンにすると、プロビジョニングに約30秒かかります。 共同作業者の準備が整うまで、スピナーが表示されます。
 
-共同作業者の追加ページとその他の種類の共同作業者について詳しくは、[ プレビュー環境での共同作業者の設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)を参照してください。
+共同作業者の追加ページとその他の種類の共同作業者について詳しくは、[&#x200B; プレビュー環境での共同作業者の設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)を参照してください。
 
 ## リクエストレビュアーの使用
 
