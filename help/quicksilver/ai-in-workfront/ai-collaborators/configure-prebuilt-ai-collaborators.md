@@ -6,9 +6,9 @@ description: Adobe Workfront管理者は、ユーザーがタスクとイシュ�
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 8efc808098eab9ae86e792dbbac00430121616d8
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '746'
+source-wordcount: '756'
 ht-degree: 5%
 ---
 # 事前定義済みのAI共同作業者の設定
@@ -33,7 +33,7 @@ Work Agentsおよびその他のAI コラボレーターの種類について詳
  <tbody> 
   <tr> 
    <td>[!DNL Adobe Workfront] パッケージ</td> 
-   <td><p>Select、Prime、またはUltimate</p></td> 
+   <td><p>Select、Prime、Ultimate</p></td> 
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] ライセンス</td> 
@@ -70,9 +70,9 @@ Work Agentを設定する際に、事前構築済みのAI Collaboratorを設定�
 
 <div class="preview">
 
-**コラボレーターを追加** ページから事前構築済みのAI コラボレーターを有効にします。 **Adobe Native Collaborators**&#x200B;の下で、**審査担当者を依頼**&#x200B;または&#x200B;**CX Coworker**&#x200B;など、設定する共同作業者をクリックします。 一部の事前構築済みの共同作業者は、**すぐに使用できる**&#x200B;の下にリストされ、切り替えスイッチを使用してオンにします。
+**コラボレーターを追加** ページから事前構築済みのAI コラボレーターを有効にします。 **Adobe Native Collaborators**&#x200B;で、**レビューアーを依頼**&#x200B;または&#x200B;**CX Enterprise Coworker**&#x200B;など、設定する共同作業者をクリックします。 一部の事前構築済みの共同作業者は、**すぐに使用できる**&#x200B;の下にリストされ、切り替えスイッチを使用してオンにします。
 
-詳細とトリガー領域の手順については、[&#x200B; プレビュー環境での共同作業者の設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)を参照してください。
+詳細とトリガー領域の手順については、[ プレビュー環境での共同作業者の設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)を参照してください。
 
 </div>
 
@@ -82,13 +82,13 @@ Work Agentを設定する際に、事前構築済みのAI Collaboratorを設定�
 
 ### CX Enterprise Coworker {#cx-enterprise-coworker}
 
-Adobe Agent Orchestratorを活用したCX Enterprise Coworkerエージェント。
+Adobe CX Enterprise Coworkerを使用して作業リクエストを処理します。
 
 詳しくは、[WorkfrontでのCX Enterprise Coworkerの概要](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)を参照してください。
 
 ### 審査担当者を依頼 {#request-reviewer}
 
-リクエストレビュー担当者は、リクエストの詳細、カスタムフォーム、添付ファイルを確認し、情報が見つからない、不明確な、一貫性のない情報を確認します。 フィードバックを投稿したり、ユーザーの承認にもとづいて変更を加えたりします。
+リクエストレビュー担当者は、リクエストの詳細、カスタムフォーム、添付ファイルを確認し、情報が不足しているか、一貫性がないかを確認します。 フィードバックを投稿したり、ユーザーの承認にもとづいて変更を加えたりします。
 
 詳しくは、[審査担当者の依頼](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md)を参照してください。
 
@@ -113,35 +113,35 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 ### コンテキストサマライザー {#context-summarizer}
 
-コンテキストサマライザーは、キャンペーンを要約し、接続されたプロジェクトに関する更新として概要を投稿します。 コンテンツが散在しないようにすることで、簡単な情報が下流に流れるようにします。 キャンペーンマネージャーやプロジェクトマネージャーは、レポートを作成することなく、プロジェクトチームを最新の状態に保つことができます。
+コンテキストサマライザーは、Workfront計画レコードへの変更を要約し、そのレコードの接続されたプロジェクトに要約を投稿します。 コンテンツが散在しないようにすることで、簡単な情報が下流に流れるようにします。 レコードマネージャーやプロジェクトマネージャーは、レポートを作成することなく、プロジェクトチームを最新の状態に保つことができます。
 
 要件：Workfront プロジェクトとWorkfront計画プロジェクトは、計画レコードに接続する必要があります。 実行するには、コンテキストサマライザーをトリガーする必要があります。
 
-詳しくは、[&#x200B; コンテキストサマライザー](/help/quicksilver/ai-in-workfront/ai-collaborators/context-summarizer.md)を参照してください。
+詳しくは、[ コンテキストサマライザー](/help/quicksilver/ai-in-workfront/ai-collaborators/context-summarizer.md)を参照してください。
 
 ### 制作スペシャリスト {#production-specialist}
 
-プロダクションスペシャリストは、必要なあらゆるサイズの画像を作成するので、デザイナーが手動でサイズを変更する必要はありません。 タスクリストのサイズに合わせてサイズ変更されたバージョンが作成されます。
+プロダクションスペシャリストは、必要なあらゆるサイズの画像を作成するので、デザイナーが手動でサイズを変更する必要はありません。 アップロードした画像のサイズは、タスクの説明の仕様に合わせて変更されます。
 
 要件：ユーザーは、実稼動スペシャリストをタスクまたはイシューに割り当てる必要があります。
 
-詳しくは、[実稼動スペシャリスト &#x200B;](/help/quicksilver/ai-in-workfront/ai-collaborators/production-specialist.md)を参照してください。
+詳しくは、[実稼動スペシャリスト ](/help/quicksilver/ai-in-workfront/ai-collaborators/production-specialist.md)を参照してください。
 
-### バージョン比較 {#version-comparer}
+### バージョン比較機能 {#version-comparer}
 
-バージョン比較ツールは、1つのドキュメントのふたつのバージョンを比較し、プロジェクトチームが手作業で違いを見つけるのではなく、より迅速にコンテンツを移動できるようにします。 変更された内容の簡単な概要をコメントします。
+バージョン比較ツールは、1つのドキュメントのふたつのバージョンを比較し、プロジェクトチームが手作業で違いを見つけるのではなく、より迅速にコンテンツを移動できるようにします。 最新のドキュメントのバージョンと以前のバージョンを比較し、コメントと変更の概要を示します。
 
 要件：ドキュメントには複数のバージョンが必要です。
 
-詳しくは、[&#x200B; バージョン比較](/help/quicksilver/ai-in-workfront/ai-collaborators/version-comparer.md)を参照してください。
+詳しくは、[ バージョン比較](/help/quicksilver/ai-in-workfront/ai-collaborators/version-comparer.md)を参照してください。
 
 ### メタデータマネージャー {#metadata-manager}
 
-メタデータマネージャーは、マーケティング部門が、プロセスの後半ではなく、作業中にドキュメントを検索、タグ付け、ラベル付けするのに役立ちます。 検索可能な画像メタデータを提案し、適用する前に確認します。
+メタデータマネージャーは、マーケティング部門が、プロセスの後半ではなく、作業中にドキュメントを検索、タグ付け、ラベル付けするのに役立ちます。 検索可能な画像メタデータを提案し、ユーザーの承認後に適用します。
 
 要件：ドキュメントをアップロードするときにメタデータマネージャーを使用できます。 ユーザーはツールバーからトリガーする必要があります。
 
-詳しくは、[&#x200B; メタデータマネージャー](/help/quicksilver/ai-in-workfront/ai-collaborators/metadata-manager.md)を参照してください。
+詳しくは、[ メタデータマネージャー](/help/quicksilver/ai-in-workfront/ai-collaborators/metadata-manager.md)を参照してください。
 
 </div>
 

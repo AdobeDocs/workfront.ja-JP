@@ -2,11 +2,11 @@
 user-type: administrator
 product-area: system-administration;setup
 title: 制作スペシャリスト
-description: あらかじめ構築されたAI コラボレーターであるプロダクションスペシャリストが、タスクリストのサイズに合わせて画像のサイズを変更したバージョンをどのように作成するかをご確認ください。
+description: AI共同作業者であるプロダクションスペシャリストが、アップロードされた画像をタスクの説明の仕様に合わせてサイズ変更する方法について説明します。
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
 source-wordcount: '461'
 ht-degree: 8%
@@ -15,7 +15,7 @@ ht-degree: 8%
 
 <div class="preview">このページに記載されている情報は、まだ一般に利用できない機能を指します。 すべてのユーザーのプレビュー環境でのみ使用できます。</div>
 
-プロダクションスペシャリストは、必要なあらゆるサイズの画像を作成できる事前構築済みのAI コラボレーターなので、デザイナーは手動でサイズを変更する必要はありません。 タスクリストのサイズに合わせてサイズ変更されたバージョンが作成されます。
+プロダクションスペシャリストは、必要なあらゆるサイズの画像を作成できる事前構築済みのAI コラボレーターなので、デザイナーは手動でサイズを変更する必要はありません。 アップロードした画像のサイズは、タスクの説明の仕様に合わせて変更されます。
 
 事前構築済みのAI コラボレーターについて詳しくは、[事前構築済みのAI コラボレーターの設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)を参照してください。
 
@@ -29,7 +29,7 @@ ht-degree: 8%
  <tbody> 
   <tr> 
    <td>[!DNL Adobe Workfront] パッケージ</td> 
-   <td><p>Select、Prime、Ultimate</p></td> 
+   <td><p>Select、Prime、またはUltimate</p></td> 
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] ライセンス</td> 
@@ -68,7 +68,7 @@ becky check me: Added the Firefly entitlement and credits and Coworker prerequis
 1. 画面の右上隅にある「**新しい共同作業者**」をクリックします。
 1. **コラボレーターを追加** ページの&#x200B;**使用の準備完了**&#x200B;領域で、**実稼動スペシャリスト**&#x200B;の切り替えをオンにします。
 
-共同作業者の追加ページについて詳しくは、[&#x200B; プレビュー環境での共同作業者の設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)を参照してください。
+共同作業者の追加ページについて詳しくは、[ プレビュー環境での共同作業者の設定](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)を参照してください。
 
 ## 実稼動スペシャリストの使用
 
