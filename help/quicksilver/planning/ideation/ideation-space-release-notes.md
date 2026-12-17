@@ -12,10 +12,10 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: ea962a3458b52b2bd7f18f5922930b4929dd9440
+source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
 workflow-type: tm+mt
-source-wordcount: '239'
-ht-degree: 5%
+source-wordcount: '377'
+ht-degree: 3%
 ---
 
 # Adobe Workfront計画リリースアクティビティのアイデア創出スペース
@@ -26,7 +26,24 @@ ht-degree: 5%
 
 この記事では、**アイデア創出スペース Beta**&#x200B;期間中にWorkfront計画のアイデア創出スペース用にリリースされる機能について説明します。 「Open Beta for Ideation」は、2026年11月12日から2027年2月1日の間に開催予定です。
 
-Adobe Workfront Planning リリースについては、[Adobe Workfront Planning リリースアクティビティ：記事インデックス &#x200B;](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md)を参照してください。
+Adobe Workfront Planning リリースについては、[Adobe Workfront Planning リリースアクティビティ：記事インデックス ](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md)を参照してください。
+
+## 新デザインのアイデア創出スペースのホームページ
+
+>[!NOTE]
+>
+>アイデア立案スペースベータ版のお客様のプレビューおよび実稼動環境で利用可能：2026年12月16日
+
+アイデア創出スペースのホームページに新しいレイアウトが追加されました。 次の更新が含まれています。
+
+* キャンバスを作成する際に、アイデア出しスペースの使用方法を示す短いデモ動画が再生されます。
+* 「新規キャンバスを作成」タイルが「最近のキャンバス」の左側に表示され、中央の「新規キャンバスを起動」ボタンが置き換えられるようになりました。
+* ページタイトルと説明が左揃えになりました。
+* 「すべてのキャンバス」リストには、項目数も表示され、フィルターオプションも追加されます。 新しい「接続済み」列と「共有済み」列が追加されたので、どのキャンバスがレコードにリンクされているか、誰と共有されているかを確認できます。
+* 「サイズ」列が「すべてのキャンバス」リストから削除されました。
+
+詳しくは、「[ アイデア創出スペースで概要を作成する](/help/quicksilver/planning/ideation/create-briefs-in-ideation-space.md)」を参照してください。
+
 
 ## Adobe Workfront計画のアイデア創出スペースの新しいホームエリア
 
@@ -36,4 +53,4 @@ Adobe Workfront Planning リリースについては、[Adobe Workfront Planning
 
 Workfrontのワッフルメニューからアイデア創出スペースにアクセスすると、アイデア創出スペースのホームエリアが開きます。 ここから、既存のカンバスを再度開いたり、作成したりできるので、既存のカンバスに移動するために空白のカンバスから始める必要はありません。 ホーム領域には、最近のキャンバスがタイルとして表示され、画面の下部に他のすべてのキャンバスが一覧表示され、検索ボックスが含まれます。 キャンバス内で作業している場合は、新しいホームボタンを使用して、アイデア創出スペースのホームエリアに戻ります。
 
-詳しくは、「[&#x200B; アイデア創出スペースで概要を作成する](/help/quicksilver/planning/ideation/create-briefs-in-ideation-space.md)」を参照してください。
+詳しくは、「[ アイデア創出スペースで概要を作成する](/help/quicksilver/planning/ideation/create-briefs-in-ideation-space.md)」を参照してください。
