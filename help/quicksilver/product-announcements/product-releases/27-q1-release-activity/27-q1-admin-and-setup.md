@@ -4,9 +4,9 @@ description: 2027年第1四半期：管理者の機能強化
 author: Becky
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: a4449aa9bb4f50e8bb84d12d8ff79b0bed36a141
+source-git-commit: 19024c853245ac50d6935ecb999ba611ee5db091
 workflow-type: tm+mt
-source-wordcount: '1119'
+source-wordcount: '1179'
 ht-degree: 3%
 ---
 
@@ -129,6 +129,19 @@ For more information, see [Share a company](/help/quicksilver/workfront-basics/g
 管理者は、計算フィールドで参照できるグローバルに定義された再利用可能な式である数式定数を作成できるようになりました。 **設定** > **カスタム Forms** > **数式定数**&#x200B;で式を1回定義し、計算ロジックを複製することなく、複数のカスタムフォームの計算フィールドで{CONST:constantName}構文で参照します。 数式定数は、他の数式定数を参照することもできます。
 
 <!-- NEEDS HELP LINK: the CSV release note has an empty link "For more information, see []()." Add the article before publishing. -->
+
+## タイムシート プロファイルと時間タイプ リストのインターフェイスの更新
+
+>[!NOTE]
+>
+>プレビュー：2026年11月19日（PT）
+>プロダクション高速リリース：2026年11月19日（PT）
+>すべての人のための制作：2026年11月19日
+>[!BADGE スケジュール外]{type=Neutral}
+
+「設定」セクションのタイムシートプロファイルと時間タイプのリストのルックアンドフィールを更新し、強化リストに変換しました。
+
+詳しくは、[拡張リストの使用](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md)を参照してください。
 
 ## Workfront計画で利用可能な環境プロモーション
 

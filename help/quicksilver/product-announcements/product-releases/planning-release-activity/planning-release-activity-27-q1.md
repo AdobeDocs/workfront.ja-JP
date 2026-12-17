@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 19024c853245ac50d6935ecb999ba611ee5db091
 workflow-type: tm+mt
-source-wordcount: '4014'
+source-wordcount: '4108'
 ht-degree: 2%
 ---
 # Adobe Workfront Planningの2027年第1四半期のリリースアクティビティ
@@ -28,6 +28,18 @@ ht-degree: 2%
 この記事では、2027年第1四半期リリース中にWorkfront Planningでリリースされる機能について説明します。
 
 Adobe Workfront計画でリリースされたすべての機能の一覧については、[Adobe Workfront計画リリースアクティビティ：記事インデックス &#x200B;](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md)を参照してください。
+
+## レコードコメントスレッドのピン留めと解決
+
+>[!NOTE]
+>
+>プレビュー：2026年12月16日（PT）
+>プロダクション高速リリース：2027年1月20日（PT）
+>すべての人のための制作：2027年1月21日
+
+Planningでコメントスレッドを固定して解決できるようになりました。 スレッドをピン留めして更新領域の上部に置くか、上部のメッセージの「その他」メニューから解決して、すべてのビューアのコメントストリームから隠します。 解決されたスレッドは、解決を解除するまで読み取り専用です。また、「更新」タブのフィルターを使用して表示できます。
+
+詳しくは、[&#x200B; レコードコメントの管理](/help/quicksilver/planning/records/manage-record-comments.md)を参照してください。
 
 ## リクエストフォームのタイトルと説明をフォームビルダーで直接編集できます
 

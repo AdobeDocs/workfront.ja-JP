@@ -28,22 +28,22 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
+source-git-commit: 273457594a82375d699e8cfccf5e2db8b788b66e
 workflow-type: tm+mt
-source-wordcount: '884'
-ht-degree: 51%
+source-wordcount: '1080'
+ht-degree: 44%
 ---
 # レコードのコメントの管理
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">このページでハイライト表示されている情報は、まだ一般に利用できない機能を示します。 すべてのユーザーのプレビュー環境でのみ使用できます。 リリースからプレビューの後、高速リリースを有効にしたお客様は、同じ機能を毎月実稼動環境でも使用できます。</span>
+
+<span class="preview">迅速リリースについて詳しくは、[組織での迅速リリースを有効または無効にする](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)を参照してください。</span>
+
 
 {{planning-important-intro}}
 
-レコードの右側のパネルにコメントや返信を追加することで、Adobe Workfront プランニングレコードに関する共同作業を行うことができます。 また、レコードに加えられた他の変更やシステムにより記録された他の変更を、このエリアに表示することもできます。
+レコードの右側のパネルにコメントや返信を追加することで、Adobe Workfront Planning レコードに関する共同作業を行うことができます。 また、レコードに加えられた他の変更やシステムにより記録された他の変更を、このエリアに表示することもできます。
 
 レコードの右側のパネルには、次のセクションが表示されます。
 
@@ -238,15 +238,18 @@ Old:
 
    ![&#x200B; テーブルビューの新しいコメントアイコン &#x200B;](assets/new-comment-icon-in-table-view-highlighted.png)
 
-   <!--
-   1. <span class="preview">(Optional) To organize comments, click the **More** icon ![More menu icon](assets/more-menu.png) to the right of the comment, then click one of the following:</span>
-      * <span class="preview">**Pin**: Pinned threads display at the top of the Comments area. Only the original comment in a thread can be pinned.</span>
-      * <span class="preview">**Resolve**: Resolved comments are hidden from the Comments area. You cannot edit, delete, like, or pin comments that are marked as Resolved.</span>
-      * <span class="preview">**Unresolve**: This is available only when you previously resolved a comment.</span>
-      * <span class="preview">**Unpin thread**: This is available only when you previously pinned a thread.</span>
-   1. <span class="preview">(Optional and conditional) If you marked comments as resolved but you consider that there needs to be more interaction on them, click the **Filter** icon in the upper-right corner of the **Comments** area and deselect the **Hide resolved comments** setting.</span>
-      <span class="preview">For more information, see [Update work](/help/quicksilver/workfront-basics/updating-work-items-and-viewing-updates/update-work.md).</span>
-   -->
+
+1. <span class="preview"> （オプション）コメントを整理するには、コメントの右側にある&#x200B;**詳細** アイコン ![詳細メニューアイコン &#x200B;](assets/more-menu.png)をクリックし、次のいずれかをクリックします。</span>
+
+   * <span class="preview">**ピン**：ピン留めされたスレッドがコメント領域の上部に表示されます。 スレッド内の元のコメントのみをピン留めできます。</span>
+   * <span class="preview">**解決**：解決されたコメントはコメント領域から非表示になります。 解決済みとしてマークされたコメントを編集、削除、いいね、固定することはできません。</span>
+   * <span class="preview">**未解決**：これは、以前にコメントを解決した場合にのみ使用できます。</span>
+   * <span class="preview">**スレッドのピン留めを解除**：これは、以前にスレッドをピン留めした場合にのみ使用できます。</span>
+
+1. <span class="preview"> （オプションおよび条件付き）コメントを「解決済み」としてマークした場合、さらに操作が必要と考えられる場合は、**コメント**&#x200B;領域の右上隅にある&#x200B;**フィルター** アイコンをクリックし、**解決済みコメントを非表示**&#x200B;設定の選択を解除します。</span>
+
+   <span class="preview">詳細については、[作業の更新](/help/quicksilver/workfront-basics/updating-work-items-and-viewing-updates/update-work.md)を参照してください。</span>
+
 
 1. （オプション）コメントの右上隅にある&#x200B;**詳細** アイコン ![詳細メニュー](assets/more-menu.png)をクリックし、**削除**&#x200B;をクリックしてコメントを削除します。
 1. （オプション）「**コメントを非表示**」アイコン「![&#x200B; コメントを非表示にする](assets/hide-comments-icon.png)」をクリックして、右側のパネルを閉じます。
