@@ -12,7 +12,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
+source-git-commit: 4957f3f7f5c299a052244809ed80d805a24c2a99
 workflow-type: tm+mt
 source-wordcount: '377'
 ht-degree: 3%
@@ -26,7 +26,22 @@ ht-degree: 3%
 
 この記事では、**アイデア創出スペース Beta**&#x200B;期間中にWorkfront計画のアイデア創出スペース用にリリースされる機能について説明します。 「Open Beta for Ideation」は、2026年11月12日から2027年2月1日の間に開催予定です。
 
-Adobe Workfront Planning リリースについては、[Adobe Workfront Planning リリースアクティビティ：記事インデックス &#x200B;](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md)を参照してください。
+Adobe Workfront Planning リリースについては、[Adobe Workfront Planning リリースアクティビティ：記事インデックス ](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md)を参照してください。
+
+<!--
+
+## Brief on canvas 
+
+>[!NOTE]
+>
+>Preview and Production environments for Ideation space beta customers: January 7, 2027
+>
+
+An Ideation space brief now displays as a first-class artifact on the canvas with a persistent panel in the lower-left corner.  
+
+For information, see [Create briefs in the Ideation space](/help/quicksilver/planning/ideation/create-briefs-in-ideation-space.md).  
+
+-->
 
 ## 新デザインのアイデア創出スペースのホームページ
 
@@ -42,7 +57,7 @@ Adobe Workfront Planning リリースについては、[Adobe Workfront Planning
 * 「すべてのキャンバス」リストには、項目数も表示され、フィルターオプションも追加されます。 新しい「接続済み」列と「共有済み」列が追加されたので、どのキャンバスがレコードにリンクされているか、誰と共有されているかを確認できます。
 * 「サイズ」列が「すべてのキャンバス」リストから削除されました。
 
-詳しくは、「[&#x200B; アイデア創出スペースで概要を作成する](/help/quicksilver/planning/ideation/create-briefs-in-ideation-space.md)」を参照してください。
+詳しくは、「[ アイデア創出スペースで概要を作成する](/help/quicksilver/planning/ideation/create-briefs-in-ideation-space.md)」を参照してください。
 
 
 ## Adobe Workfront計画のアイデア創出スペースの新しいホームエリア
@@ -53,4 +68,4 @@ Adobe Workfront Planning リリースについては、[Adobe Workfront Planning
 
 Workfrontのワッフルメニューからアイデア創出スペースにアクセスすると、アイデア創出スペースのホームエリアが開きます。 ここから、既存のカンバスを再度開いたり、作成したりできるので、既存のカンバスに移動するために空白のカンバスから始める必要はありません。 ホーム領域には、最近のキャンバスがタイルとして表示され、画面の下部に他のすべてのキャンバスが一覧表示され、検索ボックスが含まれます。 キャンバス内で作業している場合は、新しいホームボタンを使用して、アイデア創出スペースのホームエリアに戻ります。
 
-詳しくは、「[&#x200B; アイデア創出スペースで概要を作成する](/help/quicksilver/planning/ideation/create-briefs-in-ideation-space.md)」を参照してください。
+詳しくは、「[ アイデア創出スペースで概要を作成する](/help/quicksilver/planning/ideation/create-briefs-in-ideation-space.md)」を参照してください。
