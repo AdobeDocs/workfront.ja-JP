@@ -92,7 +92,7 @@ Adobe Workfront 管理者は、以下に説明する監査ログを使用して�
 * [為替レート](#exchange-rate)
 * [グループ](#group)
 * [担当業務](#job-role)
-* [Portfolio コンバージョン ](#portfolio-conversion)
+* [Portfolio コンバージョン &#x200B;](#portfolio-conversion)
 * [プライマリフォルダー](#primary-folder)
 * [優先度](#priority)
 * [プロジェクト環境設定](#project-preference)
@@ -100,7 +100,7 @@ Adobe Workfront 管理者は、以下に説明する監査ログを使用して�
 * [ステータス](#status)
 * [サンドボックスの更新](#sandbox-refresh)
 * [タスクと問題の設定](#tasks-issues-preferences)
-* [ ユーザー](#user)
+* [&#x200B; ユーザー](#user)
   <!--* [Login Attempt](#login-attempt)-->
 
 ### すべてのログタイプ
@@ -144,7 +144,7 @@ Workfront管理者が別名でログインを使用すると、結果として�
 
 ### ビジネスルール
 
-ビジネスルールは、Ultimate Workfront パッケージを購入したお客様のみが使用できます。 詳しくは、[ ビジネスルールの作成と編集](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/business-rules.md)を参照してください。
+ビジネスルールは、Ultimate Workfront パッケージを購入したお客様のみが使用できます。 詳しくは、[&#x200B; ビジネスルールの作成と編集](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/business-rules.md)を参照してください。
 
 ユーザーが次のいずれかの操作を行うと、システムはビジネスルール監査ログエントリを生成します。
 
@@ -251,7 +251,7 @@ Workfront管理者が別名でログインを使用すると、結果として�
 * カスタムセクションの名前または説明を変更
 * カスタムセクションの削除
 
-カスタムフォームのカスタムセクションについて詳しくは、[ カスタムフォームの作成](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)を参照してください。
+カスタムフォームのカスタムセクションについて詳しくは、[&#x200B; カスタムフォームの作成](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)を参照してください。
 
 ### 為替レート {#exchange-rate}
 
