@@ -22,9 +22,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 19e1a78a32429ddba173583bf56af8acc5d72eb0
+source-git-commit: 96f041052606397bfb36b715ee358a66671d74b8
 workflow-type: tm+mt
-source-wordcount: '1073'
+source-wordcount: '1169'
 ht-degree: 0%
 ---
 # Adobe Cloud Driveのトラブルシューティング
@@ -85,6 +85,22 @@ Adobe Cloud Driveの操作について詳しくは、[Adobe Cloud Driveの使用
 
 * **Mac:** Cmdを押したまま、既存のメニューバーアイコンをドラッグして並べ替えまたは削除し、Adobe Cloud Drive アイコンのスペースを作成します。
 * **Windows:** タスクバーの上向き矢印（**非表示アイコンを表示**）をクリックして、Adobe Cloud Drive アイコンを見つけ、表示領域にドラッグします。
+
+### Finderの「場所」にAdobe Cloud Driveが表示されない（Macのみ）
+
+**考えられる原因：**
+
+* Adobe Cloud Driveに対して&#x200B;**サイドバーから削除**&#x200B;が選択されました。
+* **クラウドストレージ**&#x200B;は、Finderのサイドバー設定でオフになっています。
+
+**解決策：**
+
+1. **Finder** ウィンドウを開き、メニューバーから&#x200B;**Finder > Settings...** （または以前のmacOS バージョンでは&#x200B;**Preferences...**）を選択します。
+1. **サイドバー** タブをSelectします。
+1. **場所**&#x200B;で、**クラウドストレージ**&#x200B;の横にあるチェックボックスをオンにします。
+1. **クラウドストレージ**&#x200B;が既にチェックされている場合は、チェックを外してから数秒待ってから、再度チェックしてサイドバーを更新します。
+1. 新しいFinder ウィンドウを開き、**場所**&#x200B;の下に&#x200B;**Adobe Cloud Drive**&#x200B;が表示されるかどうかを確認します。
+
 
 ### プロジェクトが表示されない、または一部のプロジェクトが見つからない
 
