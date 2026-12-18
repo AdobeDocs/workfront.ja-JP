@@ -21,9 +21,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: eb8e99bec12b161958e9127e28ef208de7a0c2cf
 workflow-type: tm+mt
-source-wordcount: '532'
+source-wordcount: '552'
 ht-degree: 6%
 ---
 # Adobe Cloud Driveのインストール
@@ -83,7 +83,7 @@ Adobe Cloud Driveをインストールする前に、次の点を確認してく
 * 初期設定と同期のためのインターネット接続
 * パフォーマンスに推奨される安定した接続
 
-Adobe Cloud Driveが依存するサービスに確実にアクセスできるようにするには、[Adobe ネットワークエンドポイント &#x200B;](https://helpx.adobe.com/in/enterprise/kb/network-endpoints.html)にリストされているネットワークエンドポイントを許可します。
+Adobe Cloud Driveが依存するサービスに確実にアクセスできるようにするには、[Adobe ネットワークエンドポイント ](https://helpx.adobe.com/in/enterprise/kb/network-endpoints.html)にリストされているネットワークエンドポイントを許可します。
 
 ## インストーラーのダウンロード
 
@@ -91,7 +91,7 @@ Adobe Cloud Driveが依存するサービスに確実にアクセスできるよ
 
 1. Adobe ID を使用してログインします。
 1. **一般** ダウンロード リストで、**Adobe Cloud Drive**&#x200B;を見つけます。
-1. オペレーティングシステムのインストーラーを選択します。
+1. お使いのオペレーティングシステムのインストーラーはSelectです。
 
    * **macOS:** Adobe Cloud Drive for Mac （ARM64またはIntel）
    * **Windows:** Windows用Adobe Cloud Drive （x64またはARM64）
@@ -131,6 +131,11 @@ Adobe Cloud Driveが依存するサービスに確実にアクセスできるよ
 
 * **macOS:** **場所**&#x200B;の下のFinder サイドバーに、**Adobe Cloud Drive**&#x200B;として表示されます。
 * **Windows:** In File Explorer under **このPC**, as **Adobe Cloud Drive**.
+
+>[!NOTE]
+>
+>Macでは、初めてインストール後に「場所」で「Adobe Cloud Drive」を選択したときに、「Finderで有効にする」をクリックする必要があります。
+
 
 Adobe クラウドストレージプロジェクトがドライブ内にフォルダーとして表示されます。
 
