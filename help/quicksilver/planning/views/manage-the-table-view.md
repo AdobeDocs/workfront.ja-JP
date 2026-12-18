@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
+source-git-commit: d6b8847675bdda4450ffbd635019881090626e4c
 workflow-type: tm+mt
-source-wordcount: '4450'
+source-wordcount: '4451'
 ht-degree: 35%
 ---
 # テーブルビューの管理
@@ -362,7 +362,7 @@ Old:
      * 最終変更者
      * レコード ID
    * 数式フィールドと検索フィールドには、フィールド形式に対応する集計が含まれています。
-   * <span class="preview">列の下部に集計を適用した後、グループ化が適用されている場合、集計は列全体の値（テーブルの下部）と各グループ化の下部に適用されます。</span>
+   * <span class="preview">列の下部に集計器を適用すると、グループ化が適用されている場合、集計器は列全体（テーブルの下部）およびグループ化と同じ行に適用されます。</span>
    * 列レベル <span class="preview">またはグループレベル </span>のアグリゲーターは、画面に読み込まれたすべてのレコードを計算する際に結果を表示します。使用可能なすべてのレコードを計算するわけではありません。
 
 
@@ -415,7 +415,7 @@ FROM LISA: This is the old section. I commented it out vs deleting.
    >![&#x200B; テーブルビューの新しいコメントアイコン &#x200B;](assets/new-comment-icon-in-table-view-highlighted.png)
 
 
-1. （オプション） 1つまたは複数のレコードまたは行を選択し、**ハンドル** アイコン ![&#x200B; ハンドルアイコン &#x200B;](assets/handle-icon.png)をレコードの左側にドラッグ&amp;ドロップして、行を並べ替えます。
+1. （オプション） 1つまたは複数のレコードまたは行をSelectしてから、**ハンドル** アイコン ![&#x200B; ハンドルアイコン &#x200B;](assets/handle-icon.png)をレコードの左側にドラッグ&amp;ドロップして、行を並べ替えます。
 
    >[!NOTE]
    >

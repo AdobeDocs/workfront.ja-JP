@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: d6b8847675bdda4450ffbd635019881090626e4c
 workflow-type: tm+mt
-source-wordcount: '1788'
+source-wordcount: '1790'
 ht-degree: 4%
 ---
 <!--add also Group and Company when they are available-->
@@ -346,7 +346,7 @@ Workfront オブジェクトのPlanning Connection フィールドからWorkfron
 Workfront計画レコードの詳細プレビューボックスが開きます。
 1. レコードに関する情報を確認または編集するか、**新しいタブで開く** アイコン ![新しいタブでレコードを開く](assets/open-details-in-a-new-tab-icon.png)をクリックして、レコードの詳細ページを開きます。
 
-1. （オプション）Workfrontのカスタムフォームから、レコードの&#x200B;**Remove** アイコン ![Remove icon](assets/remove-icon.png)をクリックして、Planning connection フィールドから削除し、Workfront オブジェクトから切断します。
+1. （オプション）Workfrontのカスタムフォームから、レコード名の横にある&#x200B;**Remove** アイコン ![Remove icon](assets/remove-icon.png)をクリックして、Planning connection フィールドからレコードを削除し、Workfront オブジェクトから切断します。
 Workfront オブジェクトがPlanning レコードから切断され、Workfrontからのルックアップ情報がレコードから削除されます。
 
 1. 「**変更を保存**」をクリックして、カスタムフォームと、Workfront オブジェクトに加えた他の変更を保存します。

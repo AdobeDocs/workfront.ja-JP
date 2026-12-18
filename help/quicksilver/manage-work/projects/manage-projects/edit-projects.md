@@ -35,9 +35,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 473ca817dc86415a268b95428abe20f34539c8c9
+source-git-commit: d6b8847675bdda4450ffbd635019881090626e4c
 workflow-type: tm+mt
-source-wordcount: '8298'
+source-wordcount: '8290'
 ht-degree: 86%
 ---
 # プロジェクトの編集
@@ -205,7 +205,7 @@ Old:
 
    または
 
-   プロジェクトのリストから、1つまたは複数のプロジェクトを選択し、リストの上部にある&#x200B;**編集** アイコン ![編集アイコン &#x200B;](assets/edit-icon.png)をクリックします。
+   プロジェクトのリストから、1つまたは複数のプロジェクトを選択し、**編集** ![編集アイコン &#x200B;](assets/edit-icon.png)をクリックします。
 
    プロジェクトを一括編集する方法について詳しくは、この記事の[プロジェクトの一括編集](#edit-projects-in-bulk)の節を参照してください。
 
