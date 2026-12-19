@@ -62,9 +62,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: 4957f3f7f5c299a052244809ed80d805a24c2a99
 workflow-type: tm+mt
-source-wordcount: '22041'
+source-wordcount: '22070'
 ht-degree: 97%
 ---
 # [!DNL Adobe Workfront] の用語集
@@ -1788,6 +1788,15 @@ The designated full time equivalency for users. A full-time user should have 100
    <p>イシューをタスクまたはプロジェクトに変換する場合、イシューの [!UICONTROL Primary Contact] として指定されたユーザーが、プロジェクトまたはタスクの [!UICONTROL Converted Issue Originator] になります。 イシューの変換後にイシューの [!UICONTROL Primary Contact] が更新された場合、[!UICONTROL Converted Issue Originator] は、変換が行われた時点のイシューの [!UICONTROL Primary Contact] として保持されます。 この記事の [!UICONTROL Converted Issue Originator] も参照してください。</p> 
    </td> 
   </tr>
+<tr>
+<td>
+<p>[!UICONTROL プライマリフォルダー]</p>
+</td>
+<td>
+<p>タスクに関連付けられているメインのドキュメントフォルダーで、Adobe クラウドストレージドキュメントを格納するイシューのプロジェクト。</p>
+<p>監査ログには、プライマリフォルダーに対する変更が記録されます。</p>
+</td>
+</tr>
   <tr> 
    <td>[!UICONTROL Priority]</td> 
    <td>タスク、イシューまたはプロジェクトに割り当てて、その重要度を指定できる値です。 </td> 

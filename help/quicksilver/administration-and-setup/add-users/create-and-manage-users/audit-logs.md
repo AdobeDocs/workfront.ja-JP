@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
+source-git-commit: 4957f3f7f5c299a052244809ed80d805a24c2a99
 workflow-type: tm+mt
-source-wordcount: '1585'
-ht-degree: 82%
+source-wordcount: '1661'
+ht-degree: 79%
 ---
 # 監査ログの概要
 
@@ -92,10 +92,13 @@ Adobe Workfront 管理者は、以下に説明する監査ログを使用して�
 * [為替レート](#exchange-rate)
 * [グループ](#group)
 * [担当業務](#job-role)
+* [Portfolio コンバージョン &#x200B;](#portfolio-conversion)
+* [プライマリフォルダー](#primary-folder)
 * [優先度](#priority)
 * [プロジェクト環境設定](#project-preference)
 * [重大度](#severity)
 * [ステータス](#status)
+* [サンドボックスの更新](#sandbox-refresh)
 * [タスクと問題の設定](#tasks-issues-preferences)
 * [&#x200B; ユーザー](#user)
   <!--* [Login Attempt](#login-attempt)-->
@@ -292,6 +295,17 @@ Workfront管理者が別名でログインを使用すると、結果として�
 
 担当業務の設定について詳しくは、[担当業務の作成と管理](../../../administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md)を参照してください。
 
+### ポートフォリオ変換
+
+ポートフォリオがエンタープライズストレージを使用するように変換されたときの記録。
+
+詳しくは、[Adobe クラウドストレージの概要](/help/quicksilver/review-and-approve-work/esm-overview.md)を参照してください。
+
+### プライマリフォルダー
+
+Adobe クラウドストレージドキュメントを格納するタスク、イシューのプロジェクトに関連付けられているメインドキュメントフォルダーに対する変更の作成、名前変更、移動、削除、および共有を記録します。
+
+
 <!--
 
 ### Login Attempt {#login-attempt}
@@ -391,6 +405,10 @@ When a Workfront administrator uses Log In As, the resulting login audit entry d
 * イシューの重大度の削除
 
 担当業務の設定について詳しくは、[イシューの重要度を作成またはカスタマイズ](../../../administration-and-setup/customize-workfront/creating-custom-status-and-priority-labels/create-customize-issue-severities.md)を参照してください。
+
+### サンドボックスの更新
+
+サンドボックス更新のスケジュールとキャンセルを記録します。 更新の完了は記録されません。
 
 ### ステータス {#status}
 
