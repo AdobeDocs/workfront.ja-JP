@@ -215,4 +215,4 @@ ht-degree: 56%
 
 >[!NOTE]
 >
->サンドボックス環境でスケジュールされたレポート配信を設定し、環境プロモーションを使用して別の環境に移動できます。 サンドボックス環境から直接配信用のレポートを送信することはできません。 詳しくは、[Workfront環境間でのオブジェクトの移動の概要（環境プロモーション） ](/help/quicksilver/administration-and-setup/set-up-workfront/workfront-testing-environments/environment-promotion-in-wf.md)を参照してください。
+>サンドボックス環境でスケジュールされたレポート配信を設定し、環境プロモーションを使用して別の環境に移動できます。 サンドボックス環境から直接配信用のレポートを送信することはできません。 詳しくは、[Workfront環境間でのオブジェクトの移動の概要（環境プロモーション） &#x200B;](/help/quicksilver/administration-and-setup/set-up-workfront/workfront-testing-environments/environment-promotion-in-wf.md)を参照してください。
