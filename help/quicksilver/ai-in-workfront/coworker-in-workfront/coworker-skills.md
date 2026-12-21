@@ -1,7 +1,7 @@
 ---
-title: CX Enterprise CoworkerでのWorkfrontのスキル
+title: CX Enterprise Coworkerに関するWorkfrontのスキルと能力
 content-type: reference
-description: Adobe WorkfrontでCoworkerに使用できるスキルについて説明します。
+description: Adobe WorkfrontでCoworkerに使用できるスキルと機能について説明します。
 author: Becky
 feature: Get Started with Workfront
 product_v2:
@@ -10,26 +10,54 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 67d5ab98bdddbf4ed82724c2c0138d70ee3d2793
 workflow-type: tm+mt
-source-wordcount: '462'
-ht-degree: 4%
+source-wordcount: '672'
+ht-degree: 3%
 ---
-# CX Enterprise CoworkerでのWorkfrontのスキル
+# CX Enterprise Coworkerに関するWorkfrontのスキルと能力
 
 >[!IMPORTANT]
 >
 >AI アシスタントは、2027年4月15日以降ご利用いただけなくなります。
 
-この記事では、WorkfrontのCX Enterprise Coworkerで現在利用可能なスキルを紹介します。
+この記事では、WorkfrontのCX Enterprise Coworkerで現在利用可能な機能とスキルを示します。
+
+## 機能
+
+WorkfrontのCoworkerの一般的な機能を次に示します。 Coworkerにステップバイステップのプランを提案してもらい、承認を一時停止して機能する前に、チャット入力ボックスで「プラン」モードをオンにします。
+
+* **作業の検索とレポート。** プロジェクト、タスク、イシュー、ユーザー、ポートフォリオをわかりやすい言語で検索し、一覧表示できます。
+* **作業を要約します。** 「このプロジェクトの最終週」など、プロジェクト、タスク、問題を要約します。
+* **作業の作成と管理。** テンプレートから構築されたプロジェクトを含む、プロジェクト、タスク、割り当てを作成、更新、削除します。
+* **承認を管理します。** 参加者とステージの追加または削除、期限の設定、リマインダーの送信、承認テンプレートの作成または適用を行います。
+<!--
+Pushed to the Jan 7 release. Uncomment at release.
+* **Make approval decisions.** Approve or reject approvals on your behalf.
+* **Manage grouped approvals.** Create and update grouped approvals.
+-->
+* **Workfront計画の操作。** Planning Designerを含め、レコード、レコードタイプ、ビューに対してクエリを実行し、管理できます。
+* **アイデア創出スペース （ベータ版）を使用します。** アイデアをブレインストーミングし、キャンペーンブリーフを作成し、調査を実施します。
+* **製品に関する質問に回答します。** Workfront ドキュメントから手順と参照情報を取得します。
+* **Adobe全体で作業します。** 右側のパネルから他のAdobe製品にアクセスするか、Coworkerのインターフェイス全体に移動できます。
+* **権限を尊重します。** Workfrontでは、デフォルトで読み取り専用アクセスが許可されており、アクションを許可されているアクションに制限できます。
+
+## スキル
 
 これらのスキルでカバーされている能力は、Coworkerで会話型インターフェイスを通じて利用でき、これらのスキルを直接呼び出す必要はありません。 ただし、スキルを直接呼び出す場合は、共同作業者パネルでスラッシュ `/`を入力し、スキルの名前を入力します。
 
 プロンプトの例については、[Adobe Workfront MCP サーバーの使用](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md)の記事のプロンプトを参照してください。
 
-## Workfront計画に必要なスキル
+* [Workfront計画に必要なスキル](#workfront-planning-skills)
+* [Workfrontのスキル](#workfront-skills)
 
-### Workfront Planning Solution Architect
+### Workfront計画に必要なスキル
+
+* [Workfront Planning Solution Architect](#workfront-planning-solution-architect)
+* [Workfront計画の管理](#manage-workfront-planning)
+* [アイデア創出スペース（ベータ版）スキル](#ideation-space-beta-skills)
+
+#### Workfront Planning Solution Architect
 
 名前：`wf-planning-solution-architect`
 
@@ -45,7 +73,7 @@ ht-degree: 4%
 * 統合
 * 価格帯による製品の制限
 
-### Workfront計画の管理
+#### Workfront計画の管理
 
 名前：`manage-workfront-planning`
 
@@ -59,7 +87,7 @@ ht-degree: 4%
 * レコード
 * ビジネスルール
 
-### アイデア創出スペース（ベータ版）スキル
+#### アイデア創出スペース（ベータ版）スキル
 
 >[!NOTE]
 >
@@ -81,9 +109,12 @@ ht-degree: 4%
 * スタータープロンプト – アイデアの立案やアイデアの拡張に役立つプロンプトを提案できます。
 * Open canvas — Ideation Space キャンバスを起動またはジャンプします（アプリ外の通常のチャットから開始する場合に使用します）。
 
-## Workfrontのスキル
+### Workfrontのスキル
 
-### Workfront オブジェクトの管理
+* [Workfront オブジェクトの管理](#manage-workfront-objects)
+* [Workfront Dataのクエリ](#query-workfront-data)
+
+#### Workfront オブジェクトの管理
 
 名前：`manage-workfront-objects`
 
@@ -94,7 +125,7 @@ ht-degree: 4%
 * 予定日の設定
 * タスクの割り当て
 
-### Workfront Dataのクエリ
+#### Workfront Dataのクエリ
 
 名前：`query-workfront-data`
 
@@ -105,5 +136,6 @@ ht-degree: 4%
 * イシュー
 * ユーザー
 * ポートフォリオ
+
 
 
