@@ -28,9 +28,9 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d8cde4790120ba508fc1745ff720964f00e45082
+source-git-commit: 0c10377909ac1dce486e39ac532611d26d9254cd
 workflow-type: tm+mt
-source-wordcount: '1582'
+source-wordcount: '1558'
 ht-degree: 93%
 ---
 # レポート配信の概要
@@ -45,8 +45,8 @@ ht-degree: 93%
 
 レポートの配信設定の詳細については、[自動レポート配信のスケジュールを設定](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-automatic-report-delivery.md)の記事を参照してください。
 
-プレビューサンドボックス環境では、レポートの配信をスケジュールしたり、手動で配信したりすることはできません。 プレビューサンドボックスについて詳しくは、記事[Adobe Workfront プレビューサンドボックス環境](../../../administration-and-setup/set-up-workfront/workfront-testing-environments/wf-preview-sandbox-environment.md)を参照してください。\
-プレビューサンドボックス環境でのレポートの配信について詳しくは、記事[プレビューサンドボックス環境でレポートを送信](../../../reports-and-dashboards/reports/creating-and-managing-reports/send-report-preview-sandbox-environment.md)を参照してください。
+プレビューサンドボックス環境では、レポートの配信をスケジュールしたり、手動で配信したりすることはできません。 プレビューサンドボックスについて詳しくは、記事[Adobe Workfront プレビューサンドボックス環境](../../../administration-and-setup/set-up-workfront/workfront-testing-environments/wf-preview-sandbox-environment.md)を参照してください。
+
 
 ## レポートの配信制限
 
@@ -58,7 +58,7 @@ ht-degree: 93%
 
 * 任意のレポートに対して、最大 10 回の繰り返しレポート配信をスケジュールできます。
 * レポートの作成者である場合のみ、レポートの配信をスケジュールできます。 作成していないレポートを送信する必要がある場合は、手動で送信できます。
-* <span class="preview"> プレビューでは、スケジュールされたレポート配信ごとに定義された終了日が必要です。 以前に配信が「なし」に設定されていた場合、Workfrontは、レポートが送信された次の日から13か月に終了日を自動的に設定します。</span>
+* スケジュールされたレポートの配信には、定義された終了日が必要です。 以前に配信が「なし」に設定されていた場合、Workfrontは、レポートが送信された次の日付から13か月に終了日を自動的に設定します。
 
 ## 書き出し制限
 

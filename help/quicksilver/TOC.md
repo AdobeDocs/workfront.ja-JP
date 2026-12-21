@@ -3,9 +3,9 @@ user-guide-title: Workfront ガイド
 user-guide-description: 組織で Adobe Workfront を実装し、効果的に使用する方法を学ぶには、本ドキュメント、チュートリアル、その他のリソースを使用します。
 role: User
 feature-set: Workfront
-source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
+source-git-commit: 0c10377909ac1dce486e39ac532611d26d9254cd
 workflow-type: tm+mt
-source-wordcount: '14833'
+source-wordcount: '14825'
 ht-degree: 90%
 ---
 # Workfront ガイド {#using}
@@ -1114,7 +1114,7 @@ ht-degree: 90%
     * [審査担当者を依頼](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md)
     * [コンテキストサマライザー](/help/quicksilver/ai-in-workfront/ai-collaborators/context-summarizer.md)
     * [制作スペシャリスト](/help/quicksilver/ai-in-workfront/ai-collaborators/production-specialist.md)
-    * [バージョン比較](/help/quicksilver/ai-in-workfront/ai-collaborators/version-comparer.md)
+    * [バージョン比較機能](/help/quicksilver/ai-in-workfront/ai-collaborators/version-comparer.md)
     * [メタデータマネージャー](/help/quicksilver/ai-in-workfront/ai-collaborators/metadata-manager.md)
 * アジャイル {#agile}
   * [アジャイル](agile/agile.md)
@@ -1725,7 +1725,6 @@ ht-degree: 90%
       * [レポートの自動配信のスケジュール設定](reports-and-dashboards/reports/creating-and-managing-reports/set-up-automatic-report-delivery.md)
       * [Adobe Workfront でのレポートの共有](reports-and-dashboards/reports/creating-and-managing-reports/share-report.md)
       * [別のユーザーのアクセス権を持つレポートを実行および配信する](reports-and-dashboards/reports/creating-and-managing-reports/run-deliver-report-access-rights-another-user.md)
-      * [The projects are imported as new initiatives.プレビューサンドボックス環境でのレポートの送信](reports-and-dashboards/reports/creating-and-managing-reports/send-report-preview-sandbox-environment.md)
       * [レポート内のカスタムフォームの参照](reports-and-dashboards/reports/creating-and-managing-reports/reference-custom-form-report.md)
       * [データの書き出し](reports-and-dashboards/reports/creating-and-managing-reports/export-data.md)
       * [独自の為替レートを使用した財務データレポートの作成](reports-and-dashboards/reports/creating-and-managing-reports/create-financial-data-reports-unique-exchange-rates.md)

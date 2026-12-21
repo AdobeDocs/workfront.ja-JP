@@ -22,9 +22,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ea962a3458b52b2bd7f18f5922930b4929dd9440
+source-git-commit: 4cf202e9fcb76213cce2c7d3bc1f2db38149ac92
 workflow-type: tm+mt
-source-wordcount: '974'
+source-wordcount: '977'
 ht-degree: 8%
 ---
 
@@ -122,7 +122,12 @@ Light/TeamおよびFree ユーザーはフォームを作成できません。
 | カスタムフォーム | |
 | 優先度 | |
 
-> **注：** **アクション**&#x200B;を変更すると、既に設定されているフィールドがクリアされ、新しい選択範囲のフィールドのみが表示されます。 他の設定を入力する前に、アクションを選択します。
+> **注意：** アクションを「単一のタスクを作成」と「単一の問題を作成」に切り替えると、互換性のある共有フィールド（親プロジェクト、担当者、優先度）が意図的に保持され、ターゲットオブジェクトタイプに対して無効なフィールドのみがクリアされます。<!--from Clint G in slack: https://workfront.slack.com/archives/C0CSDVBLXV3/p1797287893591089-->
+
+<!--
+Old, not accurate: 
+Changing the **Action** clears any fields you already configured and shows only the fields for the new selection. Choose the action before you fill in the other settings.
+-->
 
 ## &#x200B;4. フォームを共有
 

@@ -23,10 +23,10 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0c10377909ac1dce486e39ac532611d26d9254cd
 workflow-type: tm+mt
-source-wordcount: '131'
-ht-degree: 89%
+source-wordcount: '123'
+ht-degree: 88%
 ---
 # レポートを作成および管理する
 
@@ -45,8 +45,7 @@ ht-degree: 89%
 * [レポート配信の概要](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-report-deliveries.md)
 * [レポートの自動配信のスケジュール設定](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-automatic-report-delivery.md)
 * [Adobe Workfront でのレポートの共有](../../../reports-and-dashboards/reports/creating-and-managing-reports/share-report.md)
-* [別のユーザーのアクセス権限を使用したレポートの実行と配信](../../../reports-and-dashboards/reports/creating-and-managing-reports/run-deliver-report-access-rights-another-user.md)
-* [プレビューサンドボックス環境でのレポートの送信](../../../reports-and-dashboards/reports/creating-and-managing-reports/send-report-preview-sandbox-environment.md)
+* [別のユーザーのアクセス権を持つレポートを実行および配信する](../../../reports-and-dashboards/reports/creating-and-managing-reports/run-deliver-report-access-rights-another-user.md)
 * [レポートでのカスタムフォームの参照](../../../reports-and-dashboards/reports/creating-and-managing-reports/reference-custom-form-report.md)
 * [データの書き出し](../../../reports-and-dashboards/reports/creating-and-managing-reports/export-data.md)
 * [一意の為替レートを使用した財務データレポートの作成](../../../reports-and-dashboards/reports/creating-and-managing-reports/create-financial-data-reports-unique-exchange-rates.md)

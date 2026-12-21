@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3e9220d91f998644cd5b2a7e1ec83cdd903119af
+source-git-commit: 675f08797e28f3006fe11a0dec10e595d325d6b5
 workflow-type: tm+mt
-source-wordcount: '1355'
-ht-degree: 59%
+source-wordcount: '1424'
+ht-degree: 56%
 ---
 # レポートの自動配信のスケジュール設定
 
@@ -150,7 +150,7 @@ ht-degree: 59%
      </tr> 
      <tr> 
       <td role="rowheader"> <p>繰り返し</p> </td> 
-      <td> <p>レポートを日単位、週単位、月単位のいずれで配信するかを選択します。</p> </td> 
+      <td> <p>レポートを日単位、週単位、月単位のどちらで配信するかをSelectします。</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"> <p>繰り返す間隔</p> </td> 
@@ -209,25 +209,10 @@ ht-degree: 59%
 
 1. 「**削除**」をクリックして確定します。
 
-<!--
-## Video walk-through
+## サンドボックス環境で配信するレポートのスケジュール
 
-View the following video to learn how to schedule a report delivery. This video was recorded in Workfront Classic. However, the content also applies to the new Workfront experience.
+サンドボックス環境での配信に関するレポートのスケジュール設定は、実稼動環境でのレポートのスケジュール設定と同じです。
 
-[ ![Video walkthrough of report delivery](assets/video-walk-through--350x197.png)](https://workfront-video.wistia.com/medias/45jffmll62)
-
-
-<h2 data-mc-conditions="QuicksilverOrClassic.Draft mode">Additional information</h2>
--->
-
-<!--
-<p data-mc-conditions="QuicksilverOrClassic.Draft mode">See also:</p>
--->
-
-<!--
-  <li data-mc-conditions="QuicksilverOrClassic.Draft mode"><a href="https://one.workfront.com/s/learningpath2/workfront-reporting-20Y0z000000blhLEAQ" target="_blank">Learning Path for reports and dashboards</a> </li>
-  -->
-
-<!--
-  <p data-mc-conditions="QuicksilverOrClassic.Draft mode"><a href="https://one.workfront.com/s/basic-report-creation-program">Basic Report Creation Program for the new Workfront experience</a> </p>
-  -->
+>[!NOTE]
+>
+>サンドボックス環境でスケジュールされたレポート配信を設定し、環境プロモーションを使用して別の環境に移動できます。 サンドボックス環境から直接配信用のレポートを送信することはできません。 詳しくは、[Workfront環境間でのオブジェクトの移動の概要（環境プロモーション） &#x200B;](/help/quicksilver/administration-and-setup/set-up-workfront/workfront-testing-environments/environment-promotion-in-wf.md)を参照してください。
