@@ -18,10 +18,10 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 1dfe5e65561accf5232045ae70b43a03656f4e79
 workflow-type: tm+mt
-source-wordcount: '1003'
-ht-degree: 67%
+source-wordcount: '1106'
+ht-degree: 61%
 ---
 # ホームの基本を学ぶ
 
@@ -37,6 +37,9 @@ ht-degree: 67%
 >
 >この記事のコンテンツは、新しいホーム記事の開始からコンテンツに置き換えられました。 新しいホームはホームと呼ばれます。
 
+
+<div class="preview">このページで強調表示されている情報は、まだ一般に利用できない機能を指します。 すべてのユーザーのプレビュー環境でのみ使用できます。</div>
+
 Adobe Workfront の新しいホームエクスペリエンスは、現在のホームエクスペリエンスを改善すると共に、適切な作業に集中できるより柔軟な方法を提供することを目的としています。
 
 新しいホームは、作業を管理するための強力な新機能です。 この柔軟なスペースは、ユーザーにとって最も重要な作業を強調し、タスク、イシュー、リクエスト、承認の管理を合理化するためにカスタマイズできます。
@@ -44,6 +47,19 @@ Adobe Workfront の新しいホームエクスペリエンスは、現在のホ�
 ## 新しいホームのカスタマイズ
 
 新しいホームは、高度にカスタマイズ可能な設計になっており、最も重要な作業を追跡するウィジェットを選択したり、期限に応じてその作業の範囲をフィルタリングしたり、さらには色のスプラッシュを追加したりもできます。
+
+
+<div class="preview">
+
+### 共同作業プロンプトボックス {#coworker-prompt-box}
+
+ホームの上部、挨拶の下にあるプロンプトボックスを使用すると、ホームから離れることなくCX Enterprise Coworkerとの会話を開始できます。 質問、アイデア、またはタスクをボックスに入力するか、提案されたプロンプトのいずれかをクリックすると、サイドパネルにCoworkerが開き、プロンプトに応答します。
+
+このボックスが表示されない場合は、組織に対してCoworkerが有効になっていません。
+
+詳しくは、[WorkfrontでのCX Enterprise Coworkerの使用](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md)を参照してください。
+
+</div>
 
 ### ウィジェット
 
