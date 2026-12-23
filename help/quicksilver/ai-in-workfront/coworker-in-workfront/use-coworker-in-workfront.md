@@ -10,12 +10,14 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 24dc4011a3326821fde5dc955cdf13da46b0d2b8
 workflow-type: tm+mt
-source-wordcount: '518'
-ht-degree: 8%
+source-wordcount: '587'
+ht-degree: 6%
 ---
 # WorkfrontでのCX Enterprise Coworkerの使用
+
+<div class="preview">このページで強調表示されている情報は、まだ一般に利用できない機能を指します。 すべてのユーザーのプレビュー環境でのみ使用できます。</div>
 
 Workfront内からCX Enterprise Coworkerにアクセスできます。
 
@@ -62,8 +64,12 @@ Workfront以外でのCoworkerとその機能について詳しくは、[Adobe CX
 
 ## Workfrontでの共同作業の使用
 
-1. Workfront ページの上部で、同僚アイコン ![同僚アイコン &#x200B;](assets/coworker-icon.png)をクリックします。
-1. 質問を入力するか、画面の右側にあるパネルにプロンプトを表示します。
+1. 次のいずれかの操作を行います。
+
+   * Workfront ページの上部で、同僚アイコン ![同僚アイコン &#x200B;](assets/coworker-icon.png)をクリックします。
+   * <span class="preview"> ホームページで、ページの上部にある「**同僚に質問**」ボックスに質問またはプロンプトを入力するか、提案されたプロンプトをクリックします。 詳しくは、[&#x200B; ホームから同僚に質問](/help/quicksilver/workfront-basics/using-home/using-the-home-area/get-started-with-home.md#coworker-prompt-box)を参照してください。</span>
+
+1. （条件付き）同僚アイコンをクリックした場合は、画面の右側のパネルに質問またはプロンプトを入力します。
 
 1. Coworkerが必要な回答を提供しない場合は、プロンプトを調整して、もう一度試してください。
 
